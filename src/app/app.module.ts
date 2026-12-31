@@ -36,6 +36,7 @@ import { InvestorsComponent } from './investors/investors.component';
 import { ProductMf2Component } from './product-mf2/product-mf2.component';
 import { ProductTechnologyComponent } from './product-technology/product-technology.component';
 import { ProductComplianceComponent } from './product-compliance/product-compliance.component';
+import { ProductFeaturesComponent } from './product-features/product-features.component';
 
 @NgModule({
   declarations: [
@@ -68,7 +69,8 @@ import { ProductComplianceComponent } from './product-compliance/product-complia
     InvestorsComponent,
     ProductMf2Component,
     ProductTechnologyComponent,
-    ProductComplianceComponent
+    ProductComplianceComponent,
+    ProductFeaturesComponent
   ],
   imports: [
     BrowserModule,

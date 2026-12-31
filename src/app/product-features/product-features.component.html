@@ -1,0 +1,153 @@
+<div class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
+
+  <!-- HERO -->
+  <header appScrollReveal class="relative pt-36 pb-20 px-6 overflow-hidden">
+    <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[180px] rounded-full pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <nav class="text-[11px] font-cyber uppercase tracking-[0.3em] text-nav-grey mb-4">
+        <a routerLink="/" class="hover:text-cyber-cyan transition-colors">{{ 'NAV.HOME' | translate }}</a>
+        <span class="mx-2">›</span>{{ 'NAV.PRODUCT' | translate }}<span class="mx-2">›</span>{{ 'FEAT_PAGE.BREADCRUMB' | translate }}
+      </nav>
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'FEAT_PAGE.EYEBROW' | translate }}</div>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white">{{ 'FEAT_PAGE.HERO_TITLE' | translate }}</h1>
+      <p class="text-nav-grey text-base md:text-lg leading-relaxed mt-5 max-w-3xl">{{ 'FEAT_PAGE.HERO_LEAD' | translate }}</p>
+    </div>
+  </header>
+
+  <!-- LA GAMME -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'FEAT_PAGE.RANGE_EYEBROW' | translate }}</div>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'FEAT_PAGE.RANGE_TITLE' | translate }}</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let v of ['V1','V2','VP']" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6" [class.border-cyber-cyan]="v==='V2'" [class.border-2]="v==='V2'">
+          <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.'+v+'_KICKER' | translate }}</div>
+          <h3 class="text-xl font-cyber font-bold text-purple-900 dark:text-white mt-1">{{ 'FEAT_PAGE.'+v+'_NAME' | translate }}</h3>
+          <p class="text-nav-grey text-sm leading-relaxed mt-3">{{ 'FEAT_PAGE.'+v+'_DESC' | translate }}</p>
+          <div class="text-[11px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan mt-4">{{ 'FEAT_PAGE.'+v+'_AVAIL' | translate }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LE BOÎTIER -->
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'FEAT_PAGE.HW_EYEBROW' | translate }}</div>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'FEAT_PAGE.HW_TITLE' | translate }}</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5 mt-10">
+        <div *ngFor="let n of [1,2,3,4,5,6,7,8]" class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+          <div class="text-cyber-cyan text-lg mb-2">{{ 'FEAT_PAGE.HW'+n+'_ICON' | translate }}</div>
+          <b class="block text-sm">{{ 'FEAT_PAGE.HW'+n+'_T' | translate }}</b>
+          <p class="text-purple-100 text-xs leading-relaxed mt-1">{{ 'FEAT_PAGE.HW'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- V1 DÉTAIL -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.V1_HEAD_KICKER' | translate }}</div>
+      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.V1_HEAD_SUB' | translate }}</h2>
+
+      <div class="grid md:grid-cols-2 gap-6 mt-8">
+        <!-- Sécurité routière -->
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mb-4">{{ 'FEAT_PAGE.SEC_TITLE' | translate }}</h3>
+          <div *ngFor="let n of [1,2,3,4,5,6]" class="py-2.5 border-b border-slate-100 dark:border-white/5 last:border-0">
+            <b class="block text-purple-900 dark:text-white text-sm">{{ 'FEAT_PAGE.SEC'+n+'_T' | translate }}</b>
+            <p class="text-nav-grey text-sm mt-0.5">{{ 'FEAT_PAGE.SEC'+n+'_D' | translate }}</p>
+          </div>
+        </div>
+        <!-- Accidents et preuves -->
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mb-4">{{ 'FEAT_PAGE.ACC_TITLE' | translate }}</h3>
+          <div *ngFor="let n of [1,2,3,4]" class="py-2.5 border-b border-slate-100 dark:border-white/5 last:border-0">
+            <b class="block text-purple-900 dark:text-white text-sm">{{ 'FEAT_PAGE.ACC'+n+'_T' | translate }}</b>
+            <p class="text-nav-grey text-sm mt-0.5">{{ 'FEAT_PAGE.ACC'+n+'_D' | translate }}</p>
+          </div>
+        </div>
+        <!-- Télématique -->
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mb-4">{{ 'FEAT_PAGE.TEL_TITLE' | translate }}</h3>
+          <div *ngFor="let n of [1,2,3,4]" class="py-2.5 border-b border-slate-100 dark:border-white/5 last:border-0">
+            <b class="block text-purple-900 dark:text-white text-sm">{{ 'FEAT_PAGE.TEL'+n+'_T' | translate }}</b>
+            <p class="text-nav-grey text-sm mt-0.5">{{ 'FEAT_PAGE.TEL'+n+'_D' | translate }}</p>
+          </div>
+        </div>
+        <!-- Gestion de flotte -->
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mb-4">{{ 'FEAT_PAGE.FLEET_TITLE' | translate }}</h3>
+          <div *ngFor="let n of [1,2,3,4,5,6]" class="py-2.5 border-b border-slate-100 dark:border-white/5 last:border-0">
+            <b class="block text-purple-900 dark:text-white text-sm">{{ 'FEAT_PAGE.FLEET'+n+'_T' | translate }}</b>
+            <p class="text-nav-grey text-sm mt-0.5">{{ 'FEAT_PAGE.FLEET'+n+'_D' | translate }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- V2 & OPTIONS -->
+  <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.V2_HEAD_KICKER' | translate }}</div>
+      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.V2_HEAD_SUB' | translate }}</h2>
+      <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mt-6 mb-3">{{ 'FEAT_PAGE.ADV_TITLE' | translate }}</h3>
+      <div class="grid md:grid-cols-2 gap-x-8 gap-y-1">
+        <div *ngFor="let n of [1,2,3,4,5,6,7]" class="py-2.5 border-b border-slate-200 dark:border-white/5">
+          <b class="block text-purple-900 dark:text-white text-sm">{{ 'FEAT_PAGE.ADV'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm mt-0.5">{{ 'FEAT_PAGE.ADV'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+      <div class="rounded-2xl border-2 border-dashed border-slate-400 dark:border-white/20 p-6 mt-8">
+        <div class="text-[11px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan">{{ 'FEAT_PAGE.POIDS_KICKER' | translate }}</div>
+        <b class="block text-purple-900 dark:text-white mt-1">{{ 'FEAT_PAGE.POIDS_SUB' | translate }}</b>
+        <p class="text-nav-grey text-sm mt-2 leading-relaxed">{{ 'FEAT_PAGE.POIDS_D' | translate }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- USAGES -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'FEAT_PAGE.USE_TITLE' | translate }}</h2>
+      <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-[1.2fr_.8fr_2fr] gap-1 sm:gap-6 px-5 py-3 bg-slate-100 dark:bg-white/5 font-cyber uppercase text-xs tracking-wider text-nav-grey">
+          <div>{{ 'FEAT_PAGE.USE_COL_CLIENT' | translate }}</div><div>{{ 'FEAT_PAGE.USE_COL_VERSION' | translate }}</div><div>{{ 'FEAT_PAGE.USE_COL_FUNC' | translate }}</div>
+        </div>
+        <div *ngFor="let n of [1,2,3,4]" class="grid grid-cols-1 sm:grid-cols-[1.2fr_.8fr_2fr] gap-1 sm:gap-6 px-5 py-4 border-b border-slate-100 dark:border-white/5 last:border-0">
+          <div class="font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.USE'+n+'_CLIENT' | translate }}</div>
+          <div class="text-cyber-cyan-deep dark:text-cyber-cyan font-cyber">{{ 'FEAT_PAGE.USE'+n+'_VERSION' | translate }}</div>
+          <div class="text-nav-grey">{{ 'FEAT_PAGE.USE'+n+'_FUNC' | translate }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROTECTION DES CONDUCTEURS -->
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'FEAT_PAGE.PROT_EYEBROW' | translate }}</div>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'FEAT_PAGE.PROT_TITLE' | translate }}</h2>
+      <div class="grid sm:grid-cols-2 gap-5 mt-10">
+        <div *ngFor="let n of [1,2,3,4,5,6,7,8]" class="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+          <span class="text-cyber-cyan text-xl shrink-0">{{ 'FEAT_PAGE.PROT'+n+'_ICON' | translate }}</span>
+          <div><b class="block">{{ 'FEAT_PAGE.PROT'+n+'_T' | translate }}</b><p class="text-purple-100 text-sm mt-1 leading-relaxed">{{ 'FEAT_PAGE.PROT'+n+'_D' | translate }}</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section appScrollReveal class="py-20 px-6 text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.CTA_TITLE' | translate }}</h2>
+      <p class="text-nav-grey mt-3">{{ 'FEAT_PAGE.CTA_LEAD' | translate }}</p>
+      <div class="flex flex-wrap gap-3 justify-center mt-6">
+        <a routerLink="/offre-pilote" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'FEAT_PAGE.CTA_PILOT' | translate }}</a>
+        <a routerLink="/flottes" class="px-7 py-3 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[12px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'FEAT_PAGE.CTA_FLEET' | translate }}</a>
+      </div>
+    </div>
+  </section>
+</div>

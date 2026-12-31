@@ -26,6 +26,7 @@ import { InvestorsComponent } from './investors/investors.component';
 import { ProductMf2Component } from './product-mf2/product-mf2.component';
 import { ProductTechnologyComponent } from './product-technology/product-technology.component';
 import { ProductComplianceComponent } from './product-compliance/product-compliance.component';
+import { ProductFeaturesComponent } from './product-features/product-features.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, data: { titleKey: 'PAGE_TITLES.HOME', descriptionKey: 'PAGE_DESCRIPTIONS.HOME' } },
@@ -62,6 +63,7 @@ const routes: Routes = [
   { path: 'mf2', component: ProductMf2Component, data: { titleKey: 'PAGE_TITLES.MF2', descriptionKey: 'PAGE_DESCRIPTIONS.MF2' } },
   { path: 'technologie', component: ProductTechnologyComponent, data: { titleKey: 'PAGE_TITLES.TECHNOLOGY', descriptionKey: 'PAGE_DESCRIPTIONS.TECHNOLOGY' } },
   { path: 'conformite', component: ProductComplianceComponent, data: { titleKey: 'PAGE_TITLES.CONFORMITE', descriptionKey: 'PAGE_DESCRIPTIONS.CONFORMITE' } },
+  { path: 'fonctionnalites', component: ProductFeaturesComponent, data: { titleKey: 'PAGE_TITLES.FEATURES', descriptionKey: 'PAGE_DESCRIPTIONS.FEATURES' } },
 ];
 
 @NgModule({

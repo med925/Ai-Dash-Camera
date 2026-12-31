@@ -33,6 +33,7 @@ import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.componen
 import { CookiesComponent } from './cookies/cookies.component';
 import { PilotOfferComponent } from './pilot-offer/pilot-offer.component';
 import { InvestorsComponent } from './investors/investors.component';
+import { ProductMf2Component } from './product-mf2/product-mf2.component';
 
 @NgModule({
   declarations: [
@@ -62,7 +63,8 @@ import { InvestorsComponent } from './investors/investors.component';
     PrivacyPolicyComponent,
     CookiesComponent,
     PilotOfferComponent,
-    InvestorsComponent
+    InvestorsComponent,
+    ProductMf2Component
   ],
   imports: [
     BrowserModule,

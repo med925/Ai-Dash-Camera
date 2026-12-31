@@ -14,7 +14,7 @@
 <div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
 
   <!-- HERO -->
-  <header class="relative pt-36 pb-0 bg-purple-900 text-white overflow-hidden">
+  <header class="relative pt-36 pb-0 bg-purple-900 text-slate-50 overflow-hidden">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-[1.1fr_.9fr] gap-10 items-end">
       <div class="pb-16">
         <h1 class="text-4xl md:text-5xl font-cyber font-extrabold leading-tight">{{ 'PILOT.HERO_TITLE' | translate }}</h1>
@@ -61,12 +61,12 @@
   </section>
 
   <!-- CONFIDENTIALITÉ -->
-  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-white">
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-5xl mx-auto">
       <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.PRIV_TITLE' | translate }}</h2>
       <p class="text-purple-100 max-w-3xl">{{ 'PILOT.PRIV_LEAD' | translate }}</p>
       <div class="mt-6 rounded-2xl bg-white text-slate-800 overflow-hidden">
-        <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#2a1645] text-white font-cyber uppercase text-xs tracking-wider">
+        <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#2a1645] text-slate-50 font-cyber uppercase text-xs tracking-wider">
           <div>{{ 'PILOT.PRIV_COL1' | translate }}</div><div>{{ 'PILOT.PRIV_COL2' | translate }}</div>
         </div>
         <div *ngFor="let n of [1,2,3,4,5,6]" class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-4 border-b border-slate-100 last:border-0 text-sm">
@@ -124,7 +124,7 @@
         <p class="text-nav-grey leading-relaxed">{{ 'PILOT.PIL_P1' | translate }}</p>
         <p class="text-nav-grey leading-relaxed mt-3">{{ 'PILOT.PIL_P2' | translate }}</p>
       </div>
-      <div class="bg-purple-900 text-white rounded-[18px] p-8">
+      <div class="bg-purple-900 text-slate-50 rounded-[18px] p-8">
         <h3 class="text-cyber-cyan font-cyber text-xl mb-4">{{ 'PILOT.PIL_BOX_TITLE' | translate }}</h3>
         <div *ngFor="let n of [1,2,3,4]" class="flex justify-between gap-3 border-b border-purple-700/60 py-2.5">
           <span class="text-purple-100">{{ 'PILOT.PIL_R'+n+'_L' | translate }}</span><b class="text-cyber-cyan">{{ 'PILOT.PIL_R'+n+'_V' | translate }}</b>
@@ -161,7 +161,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section appScrollReveal id="ct" class="py-20 px-6 bg-purple-900 text-white">
+  <section appScrollReveal id="ct" class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-3xl mx-auto">
       <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.CT_TITLE' | translate }}</h2>
       <p class="text-purple-100">{{ 'PILOT.CT_LEAD' | translate }}</p>

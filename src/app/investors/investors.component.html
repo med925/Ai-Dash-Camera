@@ -1,0 +1,110 @@
+<!-- GATE accès réservé -->
+<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#3A2160] via-[#1E1133] to-[#160C26]">
+  <form (ngSubmit)="submit()" class="bg-white rounded-[18px] p-8 max-w-sm w-full text-center shadow-2xl">
+    <h1 class="text-lg font-bold text-purple-900 mb-1.5">{{ 'INVESTORS.GATE_TITLE' | translate }}</h1>
+    <p class="text-slate-500 text-sm mb-5">{{ 'INVESTORS.GATE_MSG' | translate }}</p>
+    <input [(ngModel)]="code" name="code" type="password" inputmode="numeric" autocomplete="off"
+           [placeholder]="'INVESTORS.GATE_PLACEHOLDER' | translate"
+           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center tracking-[0.3em] focus:outline-none focus:border-purple-700">
+    <p *ngIf="error" class="text-red-600 text-[13px] font-semibold mt-2.5">{{ 'INVESTORS.GATE_ERROR' | translate }}</p>
+    <button type="submit" class="mt-4 w-full px-6 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'INVESTORS.GATE_SUBMIT' | translate }}</button>
+  </form>
+</div>
+
+<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
+
+  <!-- HERO -->
+  <header class="relative pt-36 pb-16 bg-purple-900 text-white overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-[1.1fr_.9fr] gap-10 items-center">
+      <div>
+        <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-cyber-cyan/40 text-[10px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-5">{{ 'INVESTORS.EYEBROW' | translate }}</div>
+        <h1 class="text-4xl md:text-5xl font-cyber font-extrabold leading-tight">{{ 'INVESTORS.HERO_TITLE' | translate }}</h1>
+        <p class="text-lg text-purple-100 mt-5 max-w-xl">{{ 'INVESTORS.HERO_LEAD' | translate }}</p>
+        <div class="inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-full bg-cyber-cyan text-purple-900 font-cyber text-sm font-bold">{{ 'INVESTORS.HERO_BADGE' | translate }}</div>
+      </div>
+      <div class="bg-white rounded-[18px] p-8 text-center">
+        <img src="assets/product-mf2-device.png" alt="Boîtier Dashcam MF2 IA" class="w-full h-auto max-w-xs mx-auto">
+        <p class="text-slate-600 text-sm mt-3">{{ 'INVESTORS.HERO_PIC_CAPTION' | translate }}</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- LA THÈSE -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'INVESTORS.THESIS_EYEBROW' | translate }}</div>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-3">{{ 'INVESTORS.THESIS_TITLE' | translate }}</h2>
+      <p class="text-nav-grey max-w-3xl mb-8">{{ 'INVESTORS.THESIS_LEAD' | translate }}</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <div class="text-2xl mb-3">{{ 'INVESTORS.THESIS'+n+'_ICON' | translate }}</div>
+          <b class="block text-purple-900 dark:text-white mb-1.5">{{ 'INVESTORS.THESIS'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm leading-relaxed">{{ 'INVESTORS.THESIS'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBJECTIFS -->
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'INVESTORS.GOALS_EYEBROW' | translate }}</div>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'INVESTORS.GOALS_TITLE' | translate }}</h2>
+      <p class="text-purple-100 max-w-3xl mb-8">{{ 'INVESTORS.GOALS_NOTE' | translate }}</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div *ngFor="let n of [1,2,3,4]" class="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+          <div class="text-3xl font-cyber font-bold text-cyber-cyan leading-none">{{ 'INVESTORS.GOAL'+n+'_BIG' | translate }}</div>
+          <div class="text-sm text-purple-100 mt-2">{{ 'INVESTORS.GOAL'+n+'_LABEL' | translate }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LA LEVÉE -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'INVESTORS.RAISE_EYEBROW' | translate }}</div>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'INVESTORS.RAISE_TITLE' | translate }}</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl border-2 border-cyber-cyan bg-white dark:bg-white/[0.03] p-7">
+          <div class="text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'INVESTORS.RAISE1_KICKER' | translate }}</div>
+          <div class="text-3xl font-cyber font-bold text-purple-900 dark:text-cyber-cyan mt-1">{{ 'INVESTORS.RAISE1_BIG' | translate }}</div>
+          <p class="text-nav-grey text-sm leading-relaxed mt-3">{{ 'INVESTORS.RAISE1_D' | translate }}</p>
+        </div>
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-7">
+          <div class="text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'INVESTORS.RAISE2_KICKER' | translate }}</div>
+          <div class="text-xl font-cyber font-bold text-purple-900 dark:text-white mt-1">{{ 'INVESTORS.RAISE2_BIG' | translate }}</div>
+          <p class="text-nav-grey text-sm leading-relaxed mt-3">{{ 'INVESTORS.RAISE2_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDRIER -->
+  <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'INVESTORS.ROADMAP_EYEBROW' | translate }}</div>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'INVESTORS.ROADMAP_TITLE' | translate }}</h2>
+      <div class="space-y-4">
+        <div *ngFor="let n of [1,2,3,4]" class="flex gap-5 items-start rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-5">
+          <div class="shrink-0 text-sm font-cyber font-bold text-purple-900 dark:text-cyber-cyan w-28">{{ 'INVESTORS.RM'+n+'_DATE' | translate }}</div>
+          <div><b class="block text-purple-900 dark:text-white">{{ 'INVESTORS.RM'+n+'_T' | translate }}</b><p class="text-nav-grey text-sm mt-1">{{ 'INVESTORS.RM'+n+'_D' | translate }}</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-white text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'INVESTORS.CTA_TITLE' | translate }}</h2>
+      <p class="text-purple-100">{{ 'INVESTORS.CTA_LEAD' | translate }}</p>
+      <div class="flex flex-wrap gap-3 justify-center mt-6">
+        <a routerLink="/contact" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'INVESTORS.CTA_BTN' | translate }}</a>
+      </div>
+      <p class="text-purple-100 text-sm mt-6">
+        {{ 'INVESTORS.CTA_PILOT_BEFORE' | translate }}<a routerLink="/offre-pilote" class="text-cyber-cyan font-bold hover:underline">{{ 'INVESTORS.CTA_PILOT_LINK' | translate }}</a>
+      </p>
+    </div>
+  </section>
+</div>

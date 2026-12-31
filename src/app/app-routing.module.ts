@@ -22,6 +22,7 @@ import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
 import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.component';
 import { CookiesComponent } from './cookies/cookies.component';
 import { PilotOfferComponent } from './pilot-offer/pilot-offer.component';
+import { InvestorsComponent } from './investors/investors.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, data: { titleKey: 'PAGE_TITLES.HOME', descriptionKey: 'PAGE_DESCRIPTIONS.HOME' } },
@@ -54,6 +55,7 @@ const routes: Routes = [
   { path: 'politique-confidentialite', component: PrivacyPolicyComponent, data: { titleKey: 'PAGE_TITLES.PRIVACY_POLICY', descriptionKey: 'PAGE_DESCRIPTIONS.PRIVACY_POLICY' } },
   { path: 'cookies', component: CookiesComponent, data: { titleKey: 'PAGE_TITLES.COOKIES', descriptionKey: 'PAGE_DESCRIPTIONS.COOKIES' } },
   { path: 'offre-pilote', component: PilotOfferComponent, data: { titleKey: 'PAGE_TITLES.PILOT_OFFER', descriptionKey: 'PAGE_DESCRIPTIONS.PILOT_OFFER' } },
+  { path: 'investisseurs', component: InvestorsComponent, data: { titleKey: 'PAGE_TITLES.INVESTORS', descriptionKey: 'PAGE_DESCRIPTIONS.INVESTORS' } },
 ];
 
 @NgModule({

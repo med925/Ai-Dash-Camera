@@ -1,0 +1,198 @@
+<!-- GATE accès réservé -->
+<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#3A2160] via-[#1E1133] to-[#160C26]">
+  <form (ngSubmit)="submit()" class="bg-white rounded-[18px] p-8 max-w-sm w-full text-center shadow-2xl">
+    <h1 class="text-lg font-bold text-purple-900 mb-1.5">{{ 'PILOT.GATE_TITLE' | translate }}</h1>
+    <p class="text-slate-500 text-sm mb-5">{{ 'PILOT.GATE_MSG' | translate }}</p>
+    <input [(ngModel)]="code" name="code" type="password" inputmode="numeric" autocomplete="off"
+           [placeholder]="'PILOT.GATE_PLACEHOLDER' | translate"
+           class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center tracking-[0.3em] focus:outline-none focus:border-purple-700">
+    <p *ngIf="error" class="text-red-600 text-[13px] font-semibold mt-2.5">{{ 'PILOT.GATE_ERROR' | translate }}</p>
+    <button type="submit" class="mt-4 w-full px-6 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.GATE_SUBMIT' | translate }}</button>
+  </form>
+</div>
+
+<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
+
+  <!-- HERO -->
+  <header class="relative pt-36 pb-0 bg-purple-900 text-white overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-[1.1fr_.9fr] gap-10 items-end">
+      <div class="pb-16">
+        <h1 class="text-4xl md:text-5xl font-cyber font-extrabold leading-tight">{{ 'PILOT.HERO_TITLE' | translate }}</h1>
+        <p class="text-lg text-purple-100 mt-5 max-w-xl">{{ 'PILOT.HERO_LEAD' | translate }}</p>
+        <div class="flex flex-wrap gap-8 my-7">
+          <div><b class="block text-3xl font-cyber text-cyber-cyan">{{ 'PILOT.HERO_PRICE1' | translate }}</b><span class="text-sm text-purple-200">{{ 'PILOT.HERO_PRICE1_SUB' | translate }}</span></div>
+          <div><b class="block text-3xl font-cyber text-cyber-cyan">{{ 'PILOT.HERO_PRICE2' | translate }}</b><span class="text-sm text-purple-200">{{ 'PILOT.HERO_PRICE2_SUB' | translate }}</span></div>
+        </div>
+        <a href="#ct" class="inline-flex px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.HERO_CTA' | translate }}</a>
+        <p class="text-xs text-purple-200/80 mt-3">{{ 'PILOT.HERO_NOTE' | translate }}</p>
+      </div>
+      <div class="bg-white rounded-t-[18px] p-7 self-end">
+        <img src="assets/pilote-dashcam.png" alt="Dashcam MF2 IA — caméra route et cabine" class="w-full h-auto">
+        <p class="text-slate-600 text-sm mt-3 text-center">{{ 'PILOT.HERO_PIC_CAPTION' | translate }}</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROBLÈME -->
+  <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.PROB_TITLE' | translate }}</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <b class="block text-lg text-purple-900 dark:text-white mb-1.5">{{ 'PILOT.PROB'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm leading-relaxed">{{ 'PILOT.PROB'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÉNÉFICES -->
+  <section appScrollReveal id="offre" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.BEN_TITLE' | translate }}</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <span class="inline-block bg-cyber-cyan text-purple-900 font-bold rounded-lg px-2.5 py-0.5 text-sm mb-3">{{ 'PILOT.BEN'+n+'_TAG' | translate }}</span>
+          <b class="block text-lg text-purple-900 dark:text-white mb-1.5">{{ 'PILOT.BEN'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm leading-relaxed">{{ 'PILOT.BEN'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIDENTIALITÉ -->
+  <section appScrollReveal class="py-20 px-6 bg-purple-900 text-white">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.PRIV_TITLE' | translate }}</h2>
+      <p class="text-purple-100 max-w-3xl">{{ 'PILOT.PRIV_LEAD' | translate }}</p>
+      <div class="mt-6 rounded-2xl bg-white text-slate-800 overflow-hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#2a1645] text-white font-cyber uppercase text-xs tracking-wider">
+          <div>{{ 'PILOT.PRIV_COL1' | translate }}</div><div>{{ 'PILOT.PRIV_COL2' | translate }}</div>
+        </div>
+        <div *ngFor="let n of [1,2,3,4,5,6]" class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-4 border-b border-slate-100 last:border-0 text-sm">
+          <div class="font-bold text-purple-900">{{ 'PILOT.PRIV_R'+n+'_S' | translate }}</div><div>{{ 'PILOT.PRIV_R'+n+'_V' | translate }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.STEPS_TITLE' | translate }}</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let n of [1,2,3]" class="border-t-4 border-cyber-cyan pt-4">
+          <b class="block text-lg text-purple-900 dark:text-white mb-1.5">{{ 'PILOT.S'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm leading-relaxed">{{ 'PILOT.S'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIX -->
+  <section appScrollReveal id="prix" class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2">{{ 'PILOT.PRIX_TITLE' | translate }}</h2>
+      <p class="text-nav-grey max-w-3xl mb-8">{{ 'PILOT.PRIX_LEAD' | translate }}</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border-2 border-cyber-cyan bg-white dark:bg-white/[0.03] p-6">
+          <b class="block text-purple-900 dark:text-white font-cyber">{{ 'PILOT.PRIX1_T' | translate }}</b>
+          <div class="text-4xl font-cyber font-bold text-purple-900 dark:text-cyber-cyan mt-2 leading-none">{{ 'PILOT.PRIX1_BIG' | translate }}</div>
+          <div class="text-xs text-nav-grey mt-1">{{ 'PILOT.PRIX1_UNIT' | translate }}</div>
+          <ul class="list-disc pl-5 mt-4 space-y-1.5 text-sm text-nav-grey"><li>{{ 'PILOT.PRIX1_L1' | translate }}</li><li>{{ 'PILOT.PRIX1_L2' | translate }}</li><li>{{ 'PILOT.PRIX1_L3' | translate }}</li></ul>
+        </div>
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <b class="block text-purple-900 dark:text-white font-cyber">{{ 'PILOT.PRIX2_T' | translate }}</b>
+          <div class="text-4xl font-cyber font-bold text-purple-900 dark:text-cyber-cyan mt-2 leading-none">{{ 'PILOT.PRIX2_BIG' | translate }}</div>
+          <div class="text-xs text-nav-grey mt-1">{{ 'PILOT.PRIX2_UNIT' | translate }}</div>
+          <ul class="list-disc pl-5 mt-4 space-y-1.5 text-sm text-nav-grey"><li>{{ 'PILOT.PRIX2_L1' | translate }}</li><li>{{ 'PILOT.PRIX2_L2' | translate }}</li><li>{{ 'PILOT.PRIX2_L3' | translate }}</li></ul>
+        </div>
+        <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <b class="block text-purple-900 dark:text-white font-cyber">{{ 'PILOT.PRIX3_T' | translate }}</b>
+          <ul class="list-disc pl-5 mt-4 space-y-1.5 text-sm text-nav-grey"><li>{{ 'PILOT.PRIX3_L1' | translate }}</li><li>{{ 'PILOT.PRIX3_L2' | translate }}</li><li>{{ 'PILOT.PRIX3_L3' | translate }}</li></ul>
+        </div>
+      </div>
+      <p class="text-xs text-nav-grey mt-6">{{ 'PILOT.PRIX_NOTE' | translate }}</p>
+    </div>
+  </section>
+
+  <!-- PILOTE -->
+  <section appScrollReveal id="pilote" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-4">{{ 'PILOT.PIL_TITLE' | translate }}</h2>
+        <p class="text-nav-grey leading-relaxed">{{ 'PILOT.PIL_P1' | translate }}</p>
+        <p class="text-nav-grey leading-relaxed mt-3">{{ 'PILOT.PIL_P2' | translate }}</p>
+      </div>
+      <div class="bg-purple-900 text-white rounded-[18px] p-8">
+        <h3 class="text-cyber-cyan font-cyber text-xl mb-4">{{ 'PILOT.PIL_BOX_TITLE' | translate }}</h3>
+        <div *ngFor="let n of [1,2,3,4]" class="flex justify-between gap-3 border-b border-purple-700/60 py-2.5">
+          <span class="text-purple-100">{{ 'PILOT.PIL_R'+n+'_L' | translate }}</span><b class="text-cyber-cyan">{{ 'PILOT.PIL_R'+n+'_V' | translate }}</b>
+        </div>
+        <p class="text-xs text-purple-200/80 mt-4">{{ 'PILOT.PIL_NOTE' | translate }}</p>
+        <a href="#ct" class="inline-flex mt-5 px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.PIL_CTA' | translate }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUI SOMMES-NOUS -->
+  <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2">{{ 'PILOT.PROOF_TITLE' | translate }}</h2>
+      <p class="text-nav-grey max-w-3xl mb-8">{{ 'PILOT.PROOF_LEAD' | translate }}</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
+          <b class="block text-purple-900 dark:text-white text-lg mb-1">{{ 'PILOT.PROOF'+n+'_T' | translate }}</b>
+          <p class="text-nav-grey text-sm leading-relaxed">{{ 'PILOT.PROOF'+n+'_D' | translate }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section appScrollReveal class="py-20 px-6">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6">{{ 'PILOT.FAQ_TITLE' | translate }}</h2>
+      <details *ngFor="let n of [1,2,3,4,5]" class="border-b border-slate-300 dark:border-white/10 py-4">
+        <summary class="font-bold text-purple-900 dark:text-white cursor-pointer">{{ 'PILOT.FAQ_Q'+n | translate }}</summary>
+        <p class="text-nav-grey text-sm leading-relaxed mt-2.5">{{ 'PILOT.FAQ_A'+n | translate }}</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section appScrollReveal id="ct" class="py-20 px-6 bg-purple-900 text-white">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.CT_TITLE' | translate }}</h2>
+      <p class="text-purple-100">{{ 'PILOT.CT_LEAD' | translate }}</p>
+      <form (ngSubmit)="prepare()" class="grid sm:grid-cols-2 gap-4 mt-6">
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_NAME' | translate }}<input [(ngModel)]="nom" name="nom" required class="px-3 py-2.5 rounded-lg text-slate-800"></label>
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_COMPANY' | translate }}<input [(ngModel)]="entreprise" name="entreprise" required class="px-3 py-2.5 rounded-lg text-slate-800"></label>
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_COUNT' | translate }}
+          <select [(ngModel)]="nbVehicules" name="nb" class="px-3 py-2.5 rounded-lg text-slate-800">
+            <option>3 à 10</option><option>10 à 20</option><option>20 à 50</option><option>50 à 100</option><option>{{ 'PILOT.COUNT_100P' | translate }}</option>
+          </select>
+        </label>
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_TYPE' | translate }}
+          <select [(ngModel)]="typeVehicules" name="type" class="px-3 py-2.5 rounded-lg text-slate-800">
+            <option>{{ 'PILOT.TYPE_VU' | translate }}</option><option>{{ 'PILOT.TYPE_PL' | translate }}</option><option>{{ 'PILOT.TYPE_BOTH' | translate }}</option>
+          </select>
+        </label>
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_PHONE' | translate }}<input [(ngModel)]="tel" name="tel" type="tel" class="px-3 py-2.5 rounded-lg text-slate-800"></label>
+        <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_DEPT' | translate }}<input [(ngModel)]="dep" name="dep" class="px-3 py-2.5 rounded-lg text-slate-800"></label>
+        <div class="sm:col-span-2">
+          <button type="submit" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_PREPARE' | translate }}</button>
+        </div>
+      </form>
+      <div *ngIf="messageReady" class="bg-white text-slate-800 rounded-xl p-5 mt-5">
+        <p class="text-sm mb-2">{{ 'PILOT.FORM_READY' | translate }}</p>
+        <pre class="whitespace-pre-wrap text-sm bg-slate-100 p-3 rounded-lg">{{ composed }}</pre>
+        <div class="flex flex-wrap gap-3 mt-3">
+          <button type="button" (click)="copy()" class="px-5 py-2 rounded-full border border-slate-400 text-purple-900 font-cyber text-[11px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'PILOT.FORM_COPY' | translate }}</button>
+          <a [href]="mailtoHref" class="px-5 py-2 rounded-full bg-cyber-cyan text-black font-cyber text-[11px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_OPEN' | translate }}</a>
+        </div>
+      </div>
+      <p class="text-purple-100 text-sm mt-5">{{ 'PILOT.CT_CONTACT' | translate }}</p>
+    </div>
+  </section>
+</div>

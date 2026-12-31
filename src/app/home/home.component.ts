@@ -15,26 +15,26 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   carouselImages = [
     {
-      url: 'assets/dash-camera9.png',
-      alt: 'AI Dashcam with digital safety overlays',
+      url: 'assets/hero-adas-street.jpg',
+      alt: 'Détection ADAS en temps réel : piétons, véhicules et franchissement de ligne',
       titleKey: 'HOME.SAFETY_SLIDE_1_TITLE',
       textKey: 'HOME.SAFETY_SLIDE_1_TEXT'
     },
     {
-      url: 'assets/dash-camera7.jpg',
-      alt: 'Smart fleet management and road tracking',
+      url: 'assets/hero-driver.jpg',
+      alt: 'Conducteur équipé de la dashcam IA MF2 (mode boîte noire, conforme RGPD)',
       titleKey: 'HOME.SAFETY_SLIDE_2_TITLE',
       textKey: 'HOME.SAFETY_SLIDE_2_TEXT'
     },
     {
-      url: 'assets/home-carousel-slide-3.png',
-      alt: 'Smart fleet management and road tracking',
+      url: 'assets/hero-insurance.jpg',
+      alt: 'Données exploitables pour flottes et assureurs : scoring et analyse du risque',
       titleKey: 'HOME.SAFETY_SLIDE_3_TITLE',
       textKey: 'HOME.SAFETY_SLIDE_3_TEXT'
     },
     {
-      url: 'assets/home-carousel-slide-4.png',
-      alt: 'Smart fleet management and road tracking',
+      url: 'assets/hero-fleet-cabin.jpg',
+      alt: 'Une seule IA embarquée pour tous les métiers de la mobilité',
       titleKey: 'HOME.SAFETY_SLIDE_4_TITLE',
       textKey: 'HOME.SAFETY_SLIDE_4_TEXT'
     },

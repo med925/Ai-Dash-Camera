@@ -1,4 +1,5 @@
-<section class="scroll-section pt-36 pb-28 px-6 lg:px-20 relative overflow-hidden transition-colors">
+<!-- HERO -->
+<section class="scroll-section pt-36 pb-24 px-6 lg:px-20 relative overflow-hidden transition-colors">
   <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-500/5 dark:bg-cyber-cyan/5 blur-[160px] rounded-full pointer-events-none"></div>
 
   <div class="max-w-6xl mx-auto relative z-10">
@@ -20,7 +21,7 @@
             {{ 'HOME.REQUEST_INFO' | translate }} <span class="ml-1">→</span>
           </button>
           <button routerLink="/products" class="px-8 py-4 border border-purple-600 dark:border-cyber-cyan text-purple-700 dark:text-cyber-cyan font-bold font-cyber uppercase tracking-widest rounded-xl hover:bg-purple-600/5 dark:hover:bg-cyber-cyan/10 transition-all">
-            {{ 'NAV.PRODUCTS' | translate }}
+            {{ 'NAV.PRODUCT' | translate }}
           </button>
         </div>
       </div>
@@ -29,5 +30,50 @@
         <img *ngIf="image" [src]="image" [alt]="k('TITLE') | translate" class="w-full h-full object-cover aspect-[4/3]">
       </div>
     </div>
+  </div>
+</section>
+
+<!-- LES ENJEUX -->
+<section class="scroll-section py-20 px-6 lg:px-20 relative transition-colors">
+  <div class="max-w-6xl mx-auto relative z-10">
+    <div class="mb-12 space-y-3">
+      <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'SECTORS_COMMON.CHALLENGES_EYEBROW' | translate }}</span>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ k('CHALLENGE_TITLE') | translate }}</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-7">
+        <div class="w-10 h-10 rounded-full bg-purple-600/10 dark:bg-cyber-cyan/10 border border-purple-600/30 dark:border-cyber-cyan/30 flex items-center justify-center text-purple-700 dark:text-cyber-cyan font-cyber font-bold mb-5">{{ n }}</div>
+        <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ k('C' + n + '_T') | translate }}</h3>
+        <p class="text-slate-500 dark:text-nav-grey text-sm leading-relaxed">{{ k('C' + n + '_D') | translate }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CE QUE LA MF2 APPORTE -->
+<section class="scroll-section py-20 px-6 lg:px-20 relative overflow-hidden transition-colors">
+  <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_70%_30%,rgba(217,227,63,0.04)_0%,transparent_50%)] pointer-events-none"></div>
+  <div class="max-w-6xl mx-auto relative z-10">
+    <div class="mb-12 space-y-3">
+      <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'SECTORS_COMMON.BENEFITS_EYEBROW' | translate }}</span>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'SECTORS_COMMON.BENEFITS_TITLE' | translate }}</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-7 hover:-translate-y-1 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
+        <div class="w-10 h-10 rounded-full bg-cyber-cyan/20 border border-cyber-cyan/50 flex items-center justify-center text-purple-800 dark:text-cyber-cyan mb-5">✓</div>
+        <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ k('B' + n + '_T') | translate }}</h3>
+        <p class="text-slate-500 dark:text-nav-grey text-sm leading-relaxed">{{ k('B' + n + '_D') | translate }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="scroll-section py-20 px-6 lg:px-20 transition-colors">
+  <div class="max-w-5xl mx-auto rounded-3xl border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/5 p-10 lg:p-14 text-center">
+    <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6">{{ k('CTA_TITLE') | translate }}</h2>
+    <button routerLink="/contact" class="px-10 py-4 bg-cyber-cyan text-black font-bold font-cyber uppercase tracking-widest rounded-xl shadow-[0_0_30px_rgba(217,227,63,0.3)] hover:scale-105 transition-all">
+      {{ 'HOME.REQUEST_INFO' | translate }} <span class="ml-1">→</span>
+    </button>
   </div>
 </section>

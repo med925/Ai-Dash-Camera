@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var p=new URLSearchParams(location.search).get('theme');if(!p){try{p=localStorage.getItem('accent-theme');}catch(e){}}if(p==='light'||p==='dark'){document.documentElement.setAttribute('data-theme',p);}try{if(p)localStorage.setItem('accent-theme',p);}catch(e){}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investisseurs — ACCENT France (accès réservé)</title>
+<meta name="claude:search" content="Page Investisseurs du site ACCENT France (aperçu de refonte), protégée par un code d'accès. Présente la thèse d'investissement autour de la dashcam IA MF2, les objectifs de déploiement, la levée de fonds et le calendrier. Design violet et vert lime sur fond sombre.">
+<meta name="description" content="Espace investisseurs ACCENT France (accès réservé). Thèse d'investissement, objectifs de déploiement, levée de fonds et calendrier autour de la MF2 IA connectée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root, html[data-theme="dark"]{
+    --violet:#391F5C; --violet-900:#160C26; --violet-800:#1E1133; --violet-700:#2A1845;
+    --lime:#D2DB4E; --lime-deep:#B9C22F; --lavender:#EDE9F5; --paper:#FAF9FC;
+    --ink:#1C1530; --muted:#6E6589; --line:#E3DEEE;
+    --display:'Bricolage Grotesque',system-ui,sans-serif;
+    --body:'Hanken Grotesk',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
+    /* ===== tokens de thème (ajout) ===== */
+    --card:#fff; --kicker:var(--violet);
+    --panel:var(--violet-900); --on-panel:#fff; --on-panel-soft:#C9BEE1; --on-panel-dim:#A99EC4;
+    --panel-border:rgba(255,255,255,.1); --panel-border-lime:rgba(210,219,78,.3);
+    --header-bg:rgba(22,12,38,.9); --chip-bg:rgba(22,12,38,.6); --panel-accent:var(--lime);
+    --grad-cta:radial-gradient(120% 120% at 80% 0%,#3A2160,var(--violet-900));
+    --grad-hero:radial-gradient(120% 90% at 82% -10%,#3A2160 0%,var(--violet-800) 45%,var(--violet-900) 100%);
+    --grad-hero2:radial-gradient(120% 90% at 70% -10%,#2a1846,#0f0820);
+    --grad-dev:radial-gradient(90% 90% at 50% 40%,#2a1846,#160c26);
+    --grad-ihero:radial-gradient(110% 100% at 80% -10%,#241338 0%,#120a22 55%,#0b0518 100%);
+    --panel-card:linear-gradient(160deg,rgba(58,33,96,.5),rgba(22,12,38,.2));
+    --phero-ov:linear-gradient(100deg,rgba(22,12,38,.92) 30%,rgba(22,12,38,.45) 100%);
+
+  }
+
+  html[data-theme="light"]{
+    /* contenu (inversé) */
+    --paper:#160C26; --ink:#ffffff; --muted:#B6ABCF; --line:rgba(255,255,255,.12); --lavender:#241638;
+    --card:#1E1133; --kicker:var(--lime);
+    /* panneaux (deviennent clairs) */
+    --panel:#FAF9FC; --on-panel:#1C1530; --on-panel-soft:#4A4166; --on-panel-dim:#6E6589;
+    --panel-border:rgba(22,12,38,.12); --panel-border-lime:rgba(185,194,47,.55);
+    --header-bg:rgba(255,255,255,.96); --chip-bg:rgba(22,12,38,.08); --panel-accent:var(--violet);
+    --grad-cta:radial-gradient(120% 120% at 80% 0%,#ffffff,#EDE9F5);
+    --grad-hero:radial-gradient(120% 90% at 82% -10%,#ffffff 0%,#F3F0FA 45%,#EDE9F5 100%);
+    --grad-hero2:radial-gradient(120% 90% at 70% -10%,#ffffff,#EDE9F5);
+    --grad-dev:radial-gradient(90% 90% at 50% 40%,#ffffff,#EDE9F5);
+    --grad-ihero:radial-gradient(110% 100% at 80% -10%,#ffffff 0%,#F3F0FA 55%,#EDE9F5 100%);
+    --panel-card:linear-gradient(160deg,rgba(255,255,255,.9),rgba(237,233,245,.55));
+    --phero-ov:linear-gradient(100deg,rgba(250,249,252,.9) 30%,rgba(250,249,252,.4) 100%);
+  }
+  @media (prefers-color-scheme:light){:root:not([data-theme]){/* contenu (inversé) */
+    --paper:#160C26; --ink:#ffffff; --muted:#B6ABCF; --line:rgba(255,255,255,.12); --lavender:#241638;
+    --card:#1E1133; --kicker:var(--lime);
+    /* panneaux (deviennent clairs) */
+    --panel:#FAF9FC; --on-panel:#1C1530; --on-panel-soft:#4A4166; --on-panel-dim:#6E6589;
+    --panel-border:rgba(22,12,38,.12); --panel-border-lime:rgba(185,194,47,.55);
+    --header-bg:rgba(255,255,255,.96); --chip-bg:rgba(22,12,38,.08); --panel-accent:var(--violet);
+    --grad-cta:radial-gradient(120% 120% at 80% 0%,#ffffff,#EDE9F5);
+    --grad-hero:radial-gradient(120% 90% at 82% -10%,#ffffff 0%,#F3F0FA 45%,#EDE9F5 100%);
+    --grad-hero2:radial-gradient(120% 90% at 70% -10%,#ffffff,#EDE9F5);
+    --grad-dev:radial-gradient(90% 90% at 50% 40%,#ffffff,#EDE9F5);
+    --grad-ihero:radial-gradient(110% 100% at 80% -10%,#ffffff 0%,#F3F0FA 55%,#EDE9F5 100%);
+    --panel-card:linear-gradient(160deg,rgba(255,255,255,.9),rgba(237,233,245,.55));
+    --phero-ov:linear-gradient(100deg,rgba(250,249,252,.9) 30%,rgba(250,249,252,.4) 100%);}}
+  html, body, header, footer, .card, .mega, .btn-ghost, .band, .cta-band, .phero, .lhead, .ihero{transition:background-color .35s ease, color .35s ease, border-color .35s ease}
+  /* bascule de thème + logo adaptatif */
+  .nav-actions{display:flex;align-items:center;gap:12px}
+  .brand .logo-light{display:block}
+  .brand .logo-dark{display:none}
+  html[data-theme="light"] .brand .logo-light{display:none}
+  html[data-theme="light"] .brand .logo-dark{display:block}
+  .theme-tgl{width:40px;height:40px;border-radius:999px;border:1px solid var(--panel-border-lime);background:transparent;color:var(--on-panel);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:17px;line-height:1;transition:border-color .15s,color .15s,transform .12s;flex:none}
+  .theme-tgl:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-1px)}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .mono{font-family:var(--mono)}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+
+  header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(12px);border-bottom:1px solid rgba(210,219,78,.14)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand img{height:36px;width:auto;display:block}
+  .brand img{height:36px;width:auto;display:block}
+  .menu{display:flex;align-items:center;gap:26px}
+  .menu>li{list-style:none;position:relative}
+  .menu>li>a{display:flex;align-items:center;gap:6px;color:var(--on-panel-soft);font-size:15px;font-weight:500;transition:color .15s;height:68px}
+  .menu>li>a:hover,.menu>li>a.active{color:var(--on-panel)}
+  .menu .caret{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.7}
+  .lock{font-size:12px;opacity:.75}
+  .mega{position:absolute;top:64px;left:50%;transform:translateX(-50%) translateY(8px);background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -28px rgba(22,12,38,.5);padding:16px;opacity:0;visibility:hidden;transition:opacity .16s,transform .16s;min-width:300px}
+  .menu>li:hover .mega{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+  .mega.wide{min-width:560px}
+  .mcol-h{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-deep);padding:6px 10px 8px}
+  .mitem{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:11px;transition:background .14s}
+  .mitem:hover{background:var(--lavender)}
+  .mitem .ic{width:34px;height:34px;border-radius:9px;background:var(--violet);color:var(--lime);display:flex;align-items:center;justify-content:center;flex:none;font-size:16px}
+  .mitem b{font-family:var(--display);font-size:15px;color:var(--ink);display:block}
+  .mitem span{font-size:13px;color:var(--muted);display:block;margin-top:1px}
+  .mega-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+  .mega-sep{grid-column:1/-1;border-top:1px dashed var(--line);margin:8px 2px 2px}
+  .btn{font-family:var(--body);font-weight:600;font-size:15px;border-radius:999px;padding:11px 20px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,box-shadow .2s,background .2s}
+  .btn-lime{background:var(--lime);color:var(--violet-900)}
+  .btn-lime:hover{transform:translateY(-1px);box-shadow:0 8px 24px -8px rgba(210,219,78,.6)}
+  .btn-ghost{background:transparent;color:var(--on-panel);border:1px solid var(--panel-border)}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+
+  /* GATE */
+  #gate{position:fixed;inset:0;z-index:999;background:var(--grad-hero2);display:flex;align-items:center;justify-content:center;padding:24px}
+  #gate .card{max-width:420px;width:100%;text-align:center;color:#ffffff}
+  #gate img{height:44px;margin:0 auto 26px}
+  #gate h1{font-family:var(--display);font-weight:700;font-size:26px;margin-bottom:8px}
+  #gate p{color:var(--on-panel-soft);font-size:15px;margin-bottom:24px}
+  #gate .field{display:flex;gap:10px;justify-content:center}
+  #gate input{font-family:var(--mono);font-size:18px;letter-spacing:.3em;text-align:center;width:160px;padding:12px 14px;border-radius:12px;border:1px solid rgba(210,219,78,.3);background:var(--panel-border);color:#ffffff}
+  #gate input:focus{outline:none;border-color:var(--lime)}
+  #gate .err{color:#ff8f8f;font-size:13px;margin-top:14px;min-height:18px;font-family:var(--mono)}
+  body.locked{overflow:hidden}
+  #content{display:none}
+  body.unlocked #content{display:block}
+  body.unlocked #gate{display:none}
+
+  .ihero{position:relative;color:var(--on-panel);overflow:hidden;background:var(--grad-ihero)}
+  .ihero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(100% 80% at 75% 0%,#000 30%,transparent 75%);pointer-events:none}
+  .ihero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:70px 0 74px}
+  .crumb{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--on-panel-soft);margin-bottom:16px}
+  .ihero h1{font-family:var(--display);font-weight:700;font-size:clamp(33px,4.4vw,52px);line-height:1.04;letter-spacing:-.02em;margin:6px 0 16px}
+  .ihero .hl{color:var(--panel-accent)}
+  .ihero p{font-size:clamp(16px,1.5vw,18px);color:var(--on-panel-soft);max-width:42ch;margin-bottom:22px}
+  .raise-chip{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--on-panel);border:1px solid rgba(210,219,78,.4);border-radius:999px;padding:9px 16px}
+  .raise-chip b{color:var(--panel-accent)}
+  .devblk{position:relative;background:radial-gradient(85% 85% at 50% 42%,#231435,#0a0414);border-radius:20px;border:1px solid rgba(210,219,78,.18);padding:30px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+  .devblk img{margin:0 auto;max-height:230px;object-fit:contain;filter:drop-shadow(0 26px 34px rgba(0,0,0,.7))}
+  .devblk .tag{position:absolute;top:14px;left:16px;font-family:var(--mono);font-size:11px;color:var(--panel-accent);letter-spacing:.08em}
+
+  section{padding:72px 0}
+  .sec-head .eyebrow{color:var(--lime-deep)}
+  .sec-head h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.2vw,36px);line-height:1.07;letter-spacing:-.02em;margin:12px 0 12px}
+  .sec-head p{color:var(--muted);font-size:16px;max-width:66ch}
+
+  .thesis{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+  .th{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:26px 24px}
+  .th .ic{width:40px;height:40px;border-radius:10px;background:var(--lavender);color:var(--kicker);display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:14px}
+  .th h3{font-family:var(--display);font-size:18px;font-weight:700;margin-bottom:7px}
+  .th p{color:var(--muted);font-size:14.5px}
+
+  .mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+  .mc{border:1px solid var(--panel-border);border-radius:16px;padding:26px 22px;text-align:center;background:var(--panel-card)}
+  .mc .num{font-family:var(--display);font-weight:700;font-size:30px;color:var(--lime);line-height:1}
+  .mc .lbl{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--on-panel-soft);text-transform:uppercase;margin-top:10px}
+
+  .band{background:var(--panel);color:var(--on-panel)}
+  .band .sec-head .eyebrow{color:var(--panel-accent)}
+  .band .sec-head h2{color:var(--on-panel)}
+  .band .sec-head p{color:var(--on-panel-soft)}
+
+  .raise{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+  .rc{border:1px solid var(--panel-border);border-radius:18px;padding:30px 30px;background:var(--panel-card)}
+  .rc .k{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--lime);font-weight:600}
+  .rc h3{font-family:var(--display);font-size:22px;font-weight:700;margin:9px 0 10px}
+  .rc p{color:var(--on-panel-soft);font-size:15px}
+  .rc .big{font-family:var(--display);font-weight:700;font-size:34px;color:var(--on-panel);margin-bottom:6px}
+
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+  .tl{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:22px 20px;position:relative}
+  .tl .d{font-family:var(--mono);font-size:12px;color:var(--lime-deep);font-weight:600}
+  .tl b{font-family:var(--display);font-size:16px;display:block;margin:8px 0 4px}
+  .tl p{color:var(--muted);font-size:13.5px}
+
+  .cta-band{background:var(--grad-cta);color:var(--on-panel);text-align:center}
+  .cta-band h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.2vw,38px);letter-spacing:-.02em;margin-bottom:14px}
+  .cta-band p{color:var(--on-panel-soft);font-size:17px;max-width:52ch;margin:0 auto 26px}
+  .cta-band .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .offer-note{margin-top:18px;font-family:var(--mono);font-size:12.5px;color:var(--on-panel-dim)}
+
+  footer{background:var(--panel);color:var(--on-panel-soft);padding:60px 0 36px}
+  .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+  footer h5{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--panel-accent);margin-bottom:16px}
+  footer a{color:var(--on-panel-soft);font-size:14.5px;display:block;margin-bottom:10px;transition:color .14s}
+  footer a:hover{color:var(--on-panel)}
+  .fbrand .b1{font-family:var(--display);font-weight:800;font-size:20px;color:var(--on-panel)}
+  .fbrand p{font-size:14px;margin:14px 0;max-width:34ch;color:var(--on-panel-dim)}
+  .fbot{border-top:1px solid var(--panel-border);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--on-panel-dim)}
+
+  @media(max-width:920px){
+    .menu{display:none}
+    .ihero-grid,.raise{grid-template-columns:1fr;gap:28px}
+    .thesis{grid-template-columns:1fr}
+    .mgrid,.timeline{grid-template-columns:1fr 1fr}
+    .fgrid{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body class="locked">
+
+<!-- GATE -->
+<div id="gate">
+  <div class="card">
+    <img class="logo-light" src="images/logo-white.png" alt="ACCENT France"><img class="logo-dark" src="images/logo.png" alt="ACCENT France">
+    <h1>Espace investisseurs</h1>
+    <p>Accès réservé. Saisissez le code communiqué par ACCENT France.</p>
+    <div class="field">
+      <input id="code" type="password" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off">
+      <button class="btn btn-lime" id="unlock">Entrer</button>
+    </div>
+    <div class="err" id="err"></div>
+  </div>
+</div>
+
+<div id="content">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="images/logo-white.png" alt="ACCENT France"></a>
+    <ul class="menu">
+      <li>
+        <a href="#">Le produit <i class="caret"></i></a>
+        <div class="mega wide">
+          <div class="mega-grid">
+            <a class="mitem" href="/products"><span class="ic">▣</span><span><b>MF2 IA connectée</b><span>Le boîtier 5-en-1 — double caméra</span></span></a>
+            <a class="mitem" href="/products"><span class="ic">⚙</span><span><b>Fonctionnalités</b><span>V1 Essentiel · V2 Pack+ · MF2 Poids</span></span></a>
+            <a class="mitem" href="/products"><span class="ic">◎</span><span><b>Technologie &amp; IA souveraine</b><span>Edge, vision nocturne, détection</span></span></a>
+            <a class="mitem" href="/compliance"><span class="ic">✓</span><span><b>Conformité RGPD &amp; AI Act</b><span>Traitement local, anonymisation</span></span></a>
+          </div>
+        </div>
+      </li>
+      <li>
+        <a href="#">Nos solutions <i class="caret"></i></a>
+        <div class="mega wide">
+          <div class="mcol-h">Cibles prioritaires</div>
+          <div class="mega-grid">
+            <a class="mitem" href="/flottes"><span class="ic">🚚</span><span><b>Flottes (VUL &amp; PL)</b><span>Pilotage, sinistralité, scoring</span></span></a>
+            <a class="mitem" href="/auto-ecoles"><span class="ic">🎓</span><span><b>Auto-écoles</b><span>Preuve, pédagogie, protection</span></span></a>
+            <a class="mitem" href="/lld-loa"><span class="ic">🔑</span><span><b>LLD &amp; LOA</b><span>Restitution, état, valeur résiduelle</span></span></a>
+            <span></span>
+            <div class="mega-sep"></div>
+          </div>
+          <div class="mcol-h">Autres secteurs</div>
+          <div class="mega-grid">
+            <a class="mitem" href="/transport"><span class="ic">🚌</span><span><b>Transport en commun</b><span>Bus · autocar · scolaire</span></span></a>
+            <a class="mitem" href="/adr"><span class="ic">⚠</span><span><b>Marchandises dangereuses</b><span>Transport ADR</span></span></a>
+            <a class="mitem" href="/particuliers"><span class="ic">🚗</span><span><b>Particuliers</b><span>Novices &amp; malussés</span></span></a>
+            <a class="mitem" href="/taxis"><span class="ic">🚕</span><span><b>Taxis / VTC</b><span>Preuve &amp; sécurité</span></span></a>
+          </div>
+        </div>
+      </li>
+      <li><a href="/insurer">Assurance</a></li>
+      <li><a href="#" class="active">Investisseurs <span class="lock">🔒</span></a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions"><button class="theme-tgl" id="themeTgl" type="button" aria-label="Basculer le thème clair ou foncé" title="Thème clair / foncé">◐</button><a class="btn btn-lime" href="/contact">Nous contacter</a></div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="ihero">
+  <div class="wrap ihero-grid">
+    <div>
+      <div class="crumb"><a href="/">Accueil</a> › Investisseurs</div>
+      <div class="eyebrow" style="color:var(--panel-accent)">Espace investisseurs</div>
+      <h1>Investir dans la vision embarquée <span class="hl">souveraine.</span></h1>
+      <p>ACCENT France industrialise la MF2 — la dashcam IA 5-en-1 — et vise d'abord le marché des flottes. Conçue en France, pensée RGPD &amp; AI Act.</p>
+      <div class="raise-chip">Levée en cours · <b>180 K€</b> · UGFS</div>
+    </div>
+    <div class="devblk">
+      <span class="tag">MF2</span>
+      <img src="images/product-mf2-device.png" alt="Boîtier MF2">
+    </div>
+  </div>
+</div>
+
+<!-- THESE -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">La thèse</div>
+      <h2>Un produit souverain, un marché prioritaire</h2>
+      <p>Les flottes VUL et PL : notre marché prioritaire 2027. La MF2 y remplace cinq équipements et transforme la donnée en valeur, pour l'exploitant comme pour l'assureur.</p>
+    </div>
+    <div class="thesis">
+      <div class="th"><div class="ic">🚚</div><h3>Marché prioritaire</h3><p>Les flottes VUL &amp; PL d'abord, puis les auto-écoles et les loueurs.</p></div>
+      <div class="th"><div class="ic">▣</div><h3>Produit différenciant</h3><p>Un boîtier IA 5-en-1 à prix inférieur au marché, conçu par le groupe ACCENT.</p></div>
+      <div class="th"><div class="ic">◎</div><h3>Souveraineté &amp; R&amp;D</h3><p>Traitement à bord, conformité native, et R&amp;D menée avec l'URCA à Reims.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIFS -->
+<div class="band">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Objectifs de déploiement</div>
+        <h2>Une trajectoire de parc ambitieuse</h2>
+        <p>Objectifs de développement — à confirmer au fil des pilotes et du déploiement.</p>
+      </div>
+      <div class="mgrid">
+        <div class="mc"><div class="num">900</div><div class="lbl">Véhicules · 2027</div></div>
+        <div class="mc"><div class="num">16 600</div><div class="lbl">Abonnés · 2031</div></div>
+        <div class="mc"><div class="num">1 mois</div><div class="lbl">Déploiement</div></div>
+        <div class="mc"><div class="num">&lt; marché</div><div class="lbl">Prix</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- LA LEVEE -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">La levée</div>
+      <h2>180 K€ pour accélérer le lancement</h2>
+    </div>
+    <div class="raise" style="color:var(--on-panel)">
+      <div class="rc">
+        <div class="k">Tour en cours</div>
+        <div class="big">180 K€ · UGFS</div>
+        <p>Dans le cadre de la structuration du groupe : ACCENT France devient la société mère de l'ensemble.</p>
+      </div>
+      <div class="rc">
+        <div class="k">Complété par</div>
+        <h3>Bpifrance &amp; Région Grand Est</h3>
+        <p>Prêt d'amorçage et Bourse French Tech (Bpifrance), avec le soutien de la Région Grand Est.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDRIER -->
+<div class="band">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Calendrier</div>
+        <h2>Du pilote au lancement commercial</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl"><div class="d">Mars 2027</div><b>Pilotes flottes</b><p>Premiers déploiements terrain sur véhicules clients.</p></div>
+        <div class="tl"><div class="d">5 avril 2027</div><b>Lancement commercial</b><p>Ouverture commerciale de la MF2 V1.</p></div>
+        <div class="tl"><div class="d">2027</div><b>Montée en parc</b><p>Objectif de 900 véhicules équipés.</p></div>
+        <div class="tl"><div class="d">2028</div><b>MF2 Poids</b><p>Pesée embarquée &amp; TPMS (R&amp;D URCA).</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CTA -->
+<div class="cta-band">
+  <section>
+    <div class="wrap">
+      <h2>Recevoir le dossier investisseurs</h2>
+      <p>Business plan, trajectoire et modalités de la levée — échangeons sur votre participation.</p>
+      <div class="cta">
+        <a class="btn btn-lime" href="/contact">Demander le dossier</a>
+        <a class="btn btn-ghost" href="/products">Découvrir la MF2</a>
+      </div>
+      <div class="offer-note">Offre commerciale pilote (accès réservé) : <a href="/assets/offre-pilote/index.html" style="color:var(--panel-accent);font-weight:700">voir l'offre pilote →</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <div class="b1">ACCENT <span style="color:var(--panel-accent)">France</span></div>
+        <p>La vision embarquée IA souveraine pour les flottes, les auto-écoles et les loueurs.</p>
+        <div class="mono" style="font-size:13px;color:var(--on-panel-dim)">Reims · Grand Est<br>Village by CA — depuis nov. 2026</div>
+      </div>
+      <div>
+        <h5>Le produit</h5>
+        <a href="/products">MF2 IA connectée</a><a href="/products">Fonctionnalités</a><a href="/products">Technologie &amp; IA</a><a href="/compliance">Conformité</a>
+      </div>
+      <div>
+        <h5>Solutions</h5>
+        <a href="/flottes">Flottes</a><a href="/auto-ecoles">Auto-écoles</a><a href="/lld-loa">LLD &amp; LOA</a><a href="/insurer">Assurance</a><a href="/transport">Autres secteurs</a>
+      </div>
+      <div>
+        <h5>Société</h5>
+        <a href="/about-us">À propos</a><a href="/integrator">Partenaires &amp; intégrateurs</a><a href="#">Investisseurs 🔒</a><a href="/contact">Contact</a><a href="/compliance">Mentions légales</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2027 ACCENT France SAS — 7 Rue Pierre Salmon, 51430 Bezannes (Reims)</span>
+      <span><a href="/compliance">Mentions légales</a> · <a href="/compliance">Politique de confidentialité</a> · <a href="/compliance">Gérer les cookies</a></span>
+    </div>
+  </div>
+</footer>
+</div><!-- /content -->
+
+<script>
+  (function(){
+    var CODE="0987", KEY="inv_ok";
+    function unlock(){document.body.classList.remove('locked');document.body.classList.add('unlocked');}
+    try{ if(sessionStorage.getItem(KEY)==='1') unlock(); }catch(e){}
+    function submit(){
+      var v=document.getElementById('code').value.trim();
+      if(v===CODE){ try{sessionStorage.setItem(KEY,'1');}catch(e){} unlock(); }
+      else{ document.getElementById('err').textContent="Code incorrect."; }
+    }
+    document.getElementById('unlock').addEventListener('click',submit);
+    document.getElementById('code').addEventListener('keydown',function(e){if(e.key==='Enter')submit();});
+  })();
+</script>
+<script>
+/* theme : automatique (suit le systeme) + bouton pour forcer, propage via l'URL */
+(function(){
+  var btn=document.getElementById('themeTgl');
+  function eff(){var d=document.documentElement.getAttribute('data-theme');if(d==='light'||d==='dark')return d;try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}catch(e){return 'dark';}}
+  function sync(){if(!btn)return;var l=eff()==='light';btn.textContent=l?'☾':'◐';btn.setAttribute('aria-pressed',l?'true':'false');}
+  function links(){
+    var d=document.documentElement.getAttribute('data-theme');var forced=(d==='light'||d==='dark');
+    var as=document.querySelectorAll('a[href]');
+    for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(!h||!/\.html($|[?#])/.test(h))continue;
+      var hash='';var hi=h.indexOf('#');if(hi>=0){hash=h.slice(hi);h=h.slice(0,hi);}
+      h=h.replace(/[?&]theme=(light|dark)/,'').replace(/\?$/,'');
+      if(forced){h+=(h.indexOf('?')>=0?'&':'?')+'theme='+d;}
+      as[i].setAttribute('href',h+hash);}
+    try{var u=new URL(location.href);if(forced)u.searchParams.set('theme',d);else u.searchParams.delete('theme');history.replaceState(null,'',u.pathname.split('/').pop()+(u.search||'')+(u.hash||''));}catch(e){}
+  }
+  sync();links();
+  if(btn)btn.addEventListener('click',function(){var next=(eff()==='light')?'dark':'light';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('accent-theme',next);}catch(e){}sync();links();});
+  try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');if(mq&&mq.addEventListener)mq.addEventListener('change',function(){if(!document.documentElement.getAttribute('data-theme')){sync();links();}});}catch(e){}
+})();
+</script>
+</body>
+</html>

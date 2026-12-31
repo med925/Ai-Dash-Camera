@@ -18,6 +18,7 @@ import { ComplianceComponent } from './compliance/compliance.component';
 import { CompanyComponent } from './company/company.component';
 import { InsurerComponent } from './insurer/insurer.component';
 import { SectorComponent } from './sector/sector.component';
+import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, data: { titleKey: 'PAGE_TITLES.HOME', descriptionKey: 'PAGE_DESCRIPTIONS.HOME' } },
@@ -45,6 +46,8 @@ const routes: Routes = [
   { path: 'transport', component: SectorComponent, data: { sectorKey: 'TRANSPORT', image: 'assets/bus-vehicule.jpg', titleKey: 'PAGE_TITLES.TRANSPORT', descriptionKey: 'PAGE_DESCRIPTIONS.TRANSPORT' } },
   { path: 'adr', component: SectorComponent, data: { sectorKey: 'ADR', image: 'assets/oil-truck.jpg', titleKey: 'PAGE_TITLES.ADR', descriptionKey: 'PAGE_DESCRIPTIONS.ADR' } },
   { path: 'particuliers', component: SectorComponent, data: { sectorKey: 'PARTICULIERS', image: 'assets/hero-driver.jpg', titleKey: 'PAGE_TITLES.PARTICULIERS', descriptionKey: 'PAGE_DESCRIPTIONS.PARTICULIERS' } },
+
+  { path: 'mentions-legales', component: LegalNoticeComponent, data: { titleKey: 'PAGE_TITLES.LEGAL_NOTICE', descriptionKey: 'PAGE_DESCRIPTIONS.LEGAL_NOTICE' } },
 ];
 
 @NgModule({

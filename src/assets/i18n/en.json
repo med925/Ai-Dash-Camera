@@ -67,7 +67,8 @@
     "CAR_RENTAL": "ACCENT-FR - AI dashcam for rental & leasing",
     "COMPLIANCE": "ACCENT-FR - GDPR-compliant AI road solutions",
     "COMPANY": "ACCENT-FR - AI dashcam for companies",
-    "INSURER": "ACCENT-FR - AI data for insurers"
+    "INSURER": "ACCENT-FR - AI data for insurers",
+    "LEGAL_NOTICE": "Legal notice · ACCENT France"
   },
   "PAGE_DESCRIPTIONS": {
     "HOME": "ACCENT-FR AI dash camera for fleets in France: fewer accidents, better road risk analytics and GDPR-compliant data for insurers and transport operators.",
@@ -93,7 +94,8 @@
     "CAR_RENTAL": "ACCENT-FR for car rental and leasing: AI dashcam, driver scoring and fraud reduction for rental companies, corporate fleets and insurers.",
     "COMPLIANCE": "ACCENT-FR designs GDPR-compliant AI dashcam and road data solutions tailored to European fleets, mobility operators and insurance partners.",
     "COMPANY": "ACCENT-FR supports companies in managing road risk with AI dashcams, data platforms and services adapted to their operational reality.",
-    "INSURER": "ACCENT-FR helps insurers price and control fleet risk using AI dashcams, driver scoring and real-time data on professional road exposure."
+    "INSURER": "ACCENT-FR helps insurers price and control fleet risk using AI dashcams, driver scoring and real-time data on professional road exposure.",
+    "LEGAL_NOTICE": "Legal notice for accentfrance.com: publisher, host, intellectual property and governing law."
   },
   "FOOTER": {
     "TAGLINE": "We bring you the future of computing with innovative AI and IoT solutions that drive the global economy towards a safer, more sustainable horizon.",
@@ -1236,5 +1238,48 @@
     "INSURANCE_HIGHLIGHT": "Rebates",
     "INSURANCE_DESC": "By providing provable safety data, our final clients often unlock substantial discounts on fleet insurance premiums. Our platform generates compliance-ready logs for seamless broker interaction.",
     "COMPLIANCE_LABEL": "Compliance Document Generation"
+  },
+  "LEGAL_NOTICE": {
+    "EYEBROW": "Legal information",
+    "TITLE": "Legal notice",
+    "INTRO": "Publisher, hosting and terms of use of the accentfrance.com website.",
+    "S1_TITLE": "1. Site publisher",
+    "S1_NAME_LABEL": "Company name",
+    "S1_NAME_VALUE": "ACCENT France — Simplified joint-stock company (SAS)",
+    "S1_CAPITAL_LABEL": "Share capital",
+    "S1_CAPITAL_VALUE": "€30,000",
+    "S1_HQ_LABEL": "Registered office",
+    "S1_HQ_VALUE": "7 Rue Pierre Salmon, 51430 Bezannes, France",
+    "S1_RCS_LABEL": "Registration",
+    "S1_RCS_VALUE": "Reims Trade Register 891 742 017 — SIREN 891 742 017",
+    "S1_CONTACT_LABEL": "Contact",
+    "S2_TITLE": "2. Publication director",
+    "S2_BODY": "Mohamed Malek Aloulou, Managing Director — as legal representative of ACCENT France.",
+    "S3_TITLE": "3. Hosting provider",
+    "S3_INTRO": "The website is hosted by:",
+    "S3_HOST_LABEL": "Host",
+    "S3_HOST_VALUE": "OVH SAS (OVHcloud)",
+    "S3_ADDR_LABEL": "Address",
+    "S3_ADDR_VALUE": "2 rue Kellermann, 59100 Roubaix, France",
+    "S3_RCS_LABEL": "Registration",
+    "S3_RCS_VALUE": "Lille Métropole Trade Register 424 761 419",
+    "S3_CONTACT_LABEL": "Contact",
+    "S3_CONTACT_VALUE": "ovhcloud.com — +33 9 72 10 10 07",
+    "S4_TITLE": "4. Intellectual property",
+    "S4_P1": "All content on the accentfrance.com website (structure, text, visuals, logos, trademarks, graphic elements, code) is the exclusive property of ACCENT France or its partners, and is protected by intellectual property law. Any reproduction, representation, modification or use, in whole or in part, without prior written authorization, is prohibited and may constitute infringement.",
+    "S4_P2": "The trademarks and logos “ACCENT”, “ACCENT France” and “Dashcam MF2 IA” are protected distinctive signs. Any unauthorized use is prohibited.",
+    "S5_TITLE": "5. Liability",
+    "S5_BODY": "ACCENT France strives to ensure the accuracy of the information published on the site, without being able to guarantee its completeness or the absence of errors. The information is provided for guidance only and is subject to change. ACCENT France cannot be held liable for any damage resulting from access to or use of the site, including unavailability, data loss or the presence of viruses.",
+    "S6_TITLE": "6. Hyperlinks",
+    "S6_BODY": "The site may contain links to third-party sites. ACCENT France has no control over these sites and accepts no responsibility for their content. Creating links to the site is subject to prior authorization.",
+    "S7_TITLE": "7. Personal data & cookies",
+    "S7_BODY_BEFORE": "The processing of personal data and the use of cookies are detailed in our ",
+    "S7_PRIVACY_LINK": "Privacy Policy",
+    "S7_BODY_MID": " and on the ",
+    "S7_COOKIES_LINK": "Manage cookies",
+    "S7_BODY_AFTER": " page.",
+    "S8_TITLE": "8. Governing law",
+    "S8_BODY": "These legal notices are governed by French law. Any dispute relating to the site falls under the jurisdiction of the French courts, subject to mandatory legal provisions.",
+    "UPDATED": "Last updated: December 2026."
   }
 }

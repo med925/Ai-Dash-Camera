@@ -1,0 +1,117 @@
+<div class="bg-slate-50 dark:bg-[#251c2b] min-h-screen text-slate-900 dark:text-white font-base pb-32 transition-colors">
+
+  <!-- HERO -->
+  <header appScrollReveal class="relative pt-40 pb-20 px-6 overflow-hidden">
+    <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[180px] rounded-full pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto relative z-10 space-y-5">
+      <nav class="text-[11px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
+        <a routerLink="/" class="hover:text-cyber-cyan transition-colors">{{ 'NAV.HOME' | translate }}</a>
+        <span class="mx-2">›</span>{{ 'LEGAL_NOTICE.TITLE' | translate }}
+      </nav>
+      <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
+        {{ 'LEGAL_NOTICE.EYEBROW' | translate }}
+      </div>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">
+        {{ 'LEGAL_NOTICE.TITLE' | translate }}
+      </h1>
+      <p class="text-nav-grey text-base md:text-lg leading-relaxed max-w-2xl">
+        {{ 'LEGAL_NOTICE.INTRO' | translate }}
+      </p>
+    </div>
+  </header>
+
+  <!-- CONTENU -->
+  <div class="max-w-4xl mx-auto px-6 space-y-12">
+
+    <!-- 1. Éditeur -->
+    <section appScrollReveal class="space-y-5">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S1_TITLE' | translate }}</h2>
+      <dl class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] divide-y divide-slate-200 dark:divide-white/10 overflow-hidden">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S1_NAME_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S1_NAME_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S1_CAPITAL_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S1_CAPITAL_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S1_HQ_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S1_HQ_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S1_RCS_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S1_RCS_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S1_CONTACT_LABEL' | translate }}</dt>
+          <dd class="text-sm"><a href="mailto:contact@accentfrance.com" class="text-purple-700 dark:text-cyber-cyan hover:underline">contact&#64;accentfrance.com</a></dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 2. Directeur de la publication -->
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S2_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S2_BODY' | translate }}</p>
+    </section>
+
+    <!-- 3. Hébergeur -->
+    <section appScrollReveal class="space-y-5">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S3_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm">{{ 'LEGAL_NOTICE.S3_INTRO' | translate }}</p>
+      <dl class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] divide-y divide-slate-200 dark:divide-white/10 overflow-hidden">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S3_HOST_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S3_HOST_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S3_ADDR_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S3_ADDR_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S3_RCS_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S3_RCS_VALUE' | translate }}</dd>
+        </div>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6 px-5 py-4">
+          <dt class="sm:w-56 shrink-0 text-xs font-cyber uppercase tracking-wider text-nav-grey">{{ 'LEGAL_NOTICE.S3_CONTACT_LABEL' | translate }}</dt>
+          <dd class="text-sm">{{ 'LEGAL_NOTICE.S3_CONTACT_VALUE' | translate }}</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- 4 à 8 -->
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S4_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S4_P1' | translate }}</p>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S4_P2' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S5_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S5_BODY' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S6_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S6_BODY' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S7_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">
+        {{ 'LEGAL_NOTICE.S7_BODY_BEFORE' | translate }}
+        <a routerLink="/politique-confidentialite" class="text-purple-700 dark:text-cyber-cyan hover:underline">{{ 'LEGAL_NOTICE.S7_PRIVACY_LINK' | translate }}</a>
+        {{ 'LEGAL_NOTICE.S7_BODY_MID' | translate }}
+        <a routerLink="/cookies" class="text-purple-700 dark:text-cyber-cyan hover:underline">{{ 'LEGAL_NOTICE.S7_COOKIES_LINK' | translate }}</a>{{ 'LEGAL_NOTICE.S7_BODY_AFTER' | translate }}
+      </p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'LEGAL_NOTICE.S8_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'LEGAL_NOTICE.S8_BODY' | translate }}</p>
+    </section>
+
+    <p class="text-xs text-nav-grey pt-4 border-t border-slate-200 dark:border-white/10">{{ 'LEGAL_NOTICE.UPDATED' | translate }}</p>
+  </div>
+</div>

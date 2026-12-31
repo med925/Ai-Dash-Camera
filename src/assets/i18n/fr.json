@@ -67,7 +67,8 @@
     "CAR_RENTAL": "ACCENT-FR - Caméra IA location & LLD",
     "COMPLIANCE": "ACCENT-FR - Solutions IA conformes RGPD",
     "COMPANY": "ACCENT-FR - Caméra IA pour entreprises",
-    "INSURER": "ACCENT-FR - IA & données pour assureurs"
+    "INSURER": "ACCENT-FR - IA & données pour assureurs",
+    "LEGAL_NOTICE": "Mentions légales · ACCENT France"
   },
   "PAGE_DESCRIPTIONS": {
     "HOME": "Caméra embarquée IA ACCENT-FR pour flottes en France : réduction des accidents, analyse du risque routier et conformité RGPD pour assureurs et transporteurs.",
@@ -93,7 +94,8 @@
     "CAR_RENTAL": "ACCENT-FR pour location et LLD : dashcam IA, scoring conducteur et réduction de la fraude pour loueurs, flottes et partenaires assurance.",
     "COMPLIANCE": "ACCENT-FR conçoit des solutions de caméra IA et de données routières conformes RGPD, adaptées aux exigences des flottes et assureurs européens.",
     "COMPANY": "ACCENT-FR accompagne les entreprises dans la maîtrise du risque routier avec des caméras IA, une plateforme data et des services sur mesure.",
-    "INSURER": "ACCENT-FR aide les assureurs à mieux tarifer et maîtriser le risque flottes grâce à la dashcam IA, au scoring conducteur et aux données temps réel."
+    "INSURER": "ACCENT-FR aide les assureurs à mieux tarifer et maîtriser le risque flottes grâce à la dashcam IA, au scoring conducteur et aux données temps réel.",
+    "LEGAL_NOTICE": "Mentions légales du site accentfrance.com : éditeur, hébergeur, propriété intellectuelle et droit applicable."
   },
   "FOOTER": {
     "TAGLINE": "Nous vous apportons l'avenir du numérique avec des solutions innovantes en IA et IoT qui orientent l'économie mondiale vers un horizon plus sûr et plus durable.",
@@ -1238,5 +1240,48 @@
     "INSURANCE_HIGHLIGHT": "d'Assurance",
     "INSURANCE_DESC": "En fournissant des données de sécurité prouvables, nos clients débloquent souvent des réductions substantielles sur leurs primes d'assurance. Notre plateforme génère des rapports de conformité.",
     "COMPLIANCE_LABEL": "Génération de Documents de Conformité"
+  },
+  "LEGAL_NOTICE": {
+    "EYEBROW": "Informations légales",
+    "TITLE": "Mentions légales",
+    "INTRO": "Éditeur, hébergement et conditions d'utilisation du site accentfrance.com.",
+    "S1_TITLE": "1. Éditeur du site",
+    "S1_NAME_LABEL": "Dénomination sociale",
+    "S1_NAME_VALUE": "ACCENT France — Société par actions simplifiée (SAS)",
+    "S1_CAPITAL_LABEL": "Capital social",
+    "S1_CAPITAL_VALUE": "30 000 €",
+    "S1_HQ_LABEL": "Siège social",
+    "S1_HQ_VALUE": "7 Rue Pierre Salmon, 51430 Bezannes, France",
+    "S1_RCS_LABEL": "Immatriculation",
+    "S1_RCS_VALUE": "RCS de Reims 891 742 017 — SIREN 891 742 017",
+    "S1_CONTACT_LABEL": "Contact",
+    "S2_TITLE": "2. Directeur de la publication",
+    "S2_BODY": "Mohamed Malek Aloulou, Directeur Général — en qualité de représentant légal d'ACCENT France.",
+    "S3_TITLE": "3. Hébergeur",
+    "S3_INTRO": "Le site est hébergé par :",
+    "S3_HOST_LABEL": "Hébergeur",
+    "S3_HOST_VALUE": "OVH SAS (OVHcloud)",
+    "S3_ADDR_LABEL": "Adresse",
+    "S3_ADDR_VALUE": "2 rue Kellermann, 59100 Roubaix, France",
+    "S3_RCS_LABEL": "Immatriculation",
+    "S3_RCS_VALUE": "RCS Lille Métropole 424 761 419",
+    "S3_CONTACT_LABEL": "Contact",
+    "S3_CONTACT_VALUE": "ovhcloud.com — +33 9 72 10 10 07",
+    "S4_TITLE": "4. Propriété intellectuelle",
+    "S4_P1": "L'ensemble des contenus du site accentfrance.com (structure, textes, visuels, logos, marques, éléments graphiques, code) est la propriété exclusive d'ACCENT France ou de ses partenaires, et est protégé par le droit de la propriété intellectuelle. Toute reproduction, représentation, modification ou exploitation, totale ou partielle, sans autorisation écrite préalable, est interdite et susceptible de constituer une contrefaçon.",
+    "S4_P2": "Les marques et logos « ACCENT », « ACCENT France » et « Dashcam MF2 IA » sont des signes distinctifs protégés. Toute utilisation non autorisée est prohibée.",
+    "S5_TITLE": "5. Responsabilité",
+    "S5_BODY": "ACCENT France s'efforce d'assurer l'exactitude des informations diffusées sur le site, sans pouvoir en garantir l'exhaustivité ou l'absence d'erreurs. Les informations sont fournies à titre indicatif et sont susceptibles d'évoluer. ACCENT France ne saurait être tenue responsable des dommages résultant de l'accès ou de l'utilisation du site, y compris l'inaccessibilité, les pertes de données ou la présence de virus.",
+    "S6_TITLE": "6. Liens hypertextes",
+    "S6_BODY": "Le site peut contenir des liens vers des sites tiers. ACCENT France n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu. La création de liens vers le site est soumise à autorisation préalable.",
+    "S7_TITLE": "7. Données personnelles & cookies",
+    "S7_BODY_BEFORE": "Le traitement des données personnelles et l'utilisation des cookies sont détaillés dans notre ",
+    "S7_PRIVACY_LINK": "Politique de confidentialité",
+    "S7_BODY_MID": " et sur la page ",
+    "S7_COOKIES_LINK": "Gérer les cookies",
+    "S7_BODY_AFTER": ".",
+    "S8_TITLE": "8. Droit applicable",
+    "S8_BODY": "Les présentes mentions légales sont régies par le droit français. Tout litige relatif au site relève de la compétence des tribunaux français, sous réserve des dispositions légales impératives.",
+    "UPDATED": "Dernière mise à jour : décembre 2026."
   }
 }

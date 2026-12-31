@@ -28,6 +28,8 @@ import { CompanyComponent } from './company/company.component';
 import { InsurerComponent } from './insurer/insurer.component';
 import { SectorComponent } from './sector/sector.component';
 import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
+import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.component';
+import { CookiesComponent } from './cookies/cookies.component';
 
 @NgModule({
   declarations: [
@@ -53,7 +55,9 @@ import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
     CompanyComponent,
     InsurerComponent,
     SectorComponent,
-    LegalNoticeComponent
+    LegalNoticeComponent,
+    PrivacyPolicyComponent,
+    CookiesComponent
   ],
   imports: [
     BrowserModule,

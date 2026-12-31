@@ -19,6 +19,8 @@ import { CompanyComponent } from './company/company.component';
 import { InsurerComponent } from './insurer/insurer.component';
 import { SectorComponent } from './sector/sector.component';
 import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
+import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.component';
+import { CookiesComponent } from './cookies/cookies.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, data: { titleKey: 'PAGE_TITLES.HOME', descriptionKey: 'PAGE_DESCRIPTIONS.HOME' } },
@@ -48,6 +50,8 @@ const routes: Routes = [
   { path: 'particuliers', component: SectorComponent, data: { sectorKey: 'PARTICULIERS', image: 'assets/hero-driver.jpg', titleKey: 'PAGE_TITLES.PARTICULIERS', descriptionKey: 'PAGE_DESCRIPTIONS.PARTICULIERS' } },
 
   { path: 'mentions-legales', component: LegalNoticeComponent, data: { titleKey: 'PAGE_TITLES.LEGAL_NOTICE', descriptionKey: 'PAGE_DESCRIPTIONS.LEGAL_NOTICE' } },
+  { path: 'politique-confidentialite', component: PrivacyPolicyComponent, data: { titleKey: 'PAGE_TITLES.PRIVACY_POLICY', descriptionKey: 'PAGE_DESCRIPTIONS.PRIVACY_POLICY' } },
+  { path: 'cookies', component: CookiesComponent, data: { titleKey: 'PAGE_TITLES.COOKIES', descriptionKey: 'PAGE_DESCRIPTIONS.COOKIES' } },
 ];
 
 @NgModule({

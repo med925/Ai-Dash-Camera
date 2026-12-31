@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
 import { HttpClientModule } from '@angular/common/http';
 import { TranslateModule } from '@ngx-translate/core';
 import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
@@ -30,6 +31,12 @@ import { SectorComponent } from './sector/sector.component';
 import { LegalNoticeComponent } from './legal-notice/legal-notice.component';
 import { PrivacyPolicyComponent } from './privacy-policy/privacy-policy.component';
 import { CookiesComponent } from './cookies/cookies.component';
+import { PilotOfferComponent } from './pilot-offer/pilot-offer.component';
+import { InvestorsComponent } from './investors/investors.component';
+import { ProductMf2Component } from './product-mf2/product-mf2.component';
+import { ProductTechnologyComponent } from './product-technology/product-technology.component';
+import { ProductComplianceComponent } from './product-compliance/product-compliance.component';
+import { ProductFeaturesComponent } from './product-features/product-features.component';
 
 @NgModule({
   declarations: [
@@ -57,10 +64,17 @@ import { CookiesComponent } from './cookies/cookies.component';
     SectorComponent,
     LegalNoticeComponent,
     PrivacyPolicyComponent,
-    CookiesComponent
+    CookiesComponent,
+    PilotOfferComponent,
+    InvestorsComponent,
+    ProductMf2Component,
+    ProductTechnologyComponent,
+    ProductComplianceComponent,
+    ProductFeaturesComponent
   ],
   imports: [
     BrowserModule,
+    FormsModule,
     HttpClientModule,
     AppRoutingModule,
     TranslateModule.forRoot({

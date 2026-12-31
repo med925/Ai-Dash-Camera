@@ -32,6 +32,13 @@
   },
   "PAGE_TITLES": {
     "HOME": "ACCENT-FR - AI dash camera for fleets",
+    "FLOTTES": "ACCENT-FR - Fleets solution (LCV & HGV)",
+    "AUTO_ECOLES": "ACCENT-FR - Driving schools solution",
+    "LLD_LOA": "ACCENT-FR - Long-term leasing solution",
+    "TAXIS": "ACCENT-FR - Taxi / PHV solution",
+    "TRANSPORT": "ACCENT-FR - Public transport",
+    "ADR": "ACCENT-FR - Dangerous goods (ADR)",
+    "PARTICULIERS": "ACCENT-FR - Individuals",
     "CONTACT": "ACCENT-FR - Contact AI dashcam team",
     "SERVICES": "ACCENT-FR - AI & IoT solutions for fleets",
     "SOLUTIONS": "ACCENT-FR - Road risk AI platform",
@@ -51,6 +58,13 @@
   },
   "PAGE_DESCRIPTIONS": {
     "HOME": "ACCENT-FR AI dash camera for fleets in France: fewer accidents, better road risk analytics and GDPR-compliant data for insurers and transport operators.",
+    "FLOTTES": "Cut your fleet's accident rate and costs with the MF2 AI camera: ADAS, DMS, driving score and telematics.",
+    "AUTO_ECOLES": "The MF2 AI camera for driving schools: lesson evidence, teaching aid and vehicle protection.",
+    "LLD_LOA": "Long-term leasing: protect residual value, prove condition at return and cut disputes with the MF2.",
+    "TAXIS": "Taxi & PHV: driver safety, evidence in case of dispute and driving data with the MF2 AI camera.",
+    "TRANSPORT": "Public transport: passenger safety and real-time fleet supervision with the MF2 AI camera.",
+    "ADR": "ADR transport: heightened vigilance, traceability and secure video evidence with the MF2 AI camera.",
+    "PARTICULIERS": "Novice and high-risk drivers: objective driving and a better insurance score with the MF2.",
     "CONTACT": "Contact ACCENT-FR to deploy AI dash cameras and secure your fleets in France with expert advice, demos and tailored insurance-friendly solutions.",
     "SERVICES": "Explore ACCENT-FR IoT and AI services to secure vehicle fleets, modernise infrastructure and boost operational performance and safety.",
     "SOLUTIONS": "ACCENT-FR road risk management platform: AI dashcam, driver scoring and real-time data for critical fleets, public operators and European insurers.",
@@ -103,6 +117,15 @@
     "ALL_RIGHTS_RESERVED": "All Rights Reserved."
   },
 
+  "SECTORS": {
+    "FLOTTES": { "LABEL": "Fleets", "KICKER": "LCV & HGV", "DESC": "Management, loss ratio and driving score.", "TITLE": "Fleets (LCV & HGV)", "INTRO": "Cut your fleet's accident rate and costs: embedded ADAS and driver monitoring, driving score and full telematics to manage trips, drivers and maintenance." },
+    "AUTO_ECOLES": { "LABEL": "Driving schools", "KICKER": "Training", "DESC": "Evidence, teaching and protection.", "TITLE": "Driving schools", "INTRO": "A teaching aid and vehicle protection: the dual AI camera documents lessons, objectifies learner driving and protects dual-control vehicles." },
+    "LLD_LOA": { "LABEL": "Long-term leasing", "KICKER": "Leasing", "DESC": "Return, condition and residual value.", "TITLE": "Long-term leasing (LLD & LOA)", "INTRO": "Protect the residual value of your vehicles: proof of condition at return, usage tracking and fewer disputes for long-term lessors." },
+    "TAXIS": { "LABEL": "Taxi / PHV", "DESC": "Evidence & safety.", "TITLE": "Taxi / PHV", "INTRO": "Driver safety and evidence in case of dispute: road and cabin vision, SOS button and driving data for taxis and private-hire vehicles." },
+    "TRANSPORT": { "LABEL": "Public transport", "DESC": "Bus, coach, school.", "TITLE": "Public transport", "INTRO": "For buses, coaches and school transport: passenger safety, driver monitoring and real-time fleet supervision." },
+    "ADR": { "LABEL": "Dangerous goods", "DESC": "ADR transport.", "TITLE": "Dangerous goods (ADR)", "INTRO": "Stricter requirements for ADR transport: heightened vigilance, traceability and secure video evidence for hazardous materials." },
+    "PARTICULIERS": { "LABEL": "Individuals", "DESC": "Novice & high-risk.", "TITLE": "Individuals", "INTRO": "For novice and high-risk drivers: objective driving and a score that unlocks better insurance terms." }
+  },
   "HOME": {
     "HERO_BADGE": "EDGE AI FOR SMART & SAFE MOBILITY",
     "HERO_TITLE": "Road Safety",
@@ -205,6 +228,9 @@
     "SAFETY_SLIDE_4_TEXT": "Fleets, driving schools, long-term leasing, taxis, insurers: the same technology, tailored to your needs. Simple installation and remote management.",
     "PILLARS_EYEBROW": "What the MF2 does",
     "PILLARS_TITLE": "One device, two missions",
+    "SOLUTIONS_SECTOR_EYEBROW": "Our solutions",
+    "SOLUTIONS_SECTOR_TITLE": "Our solutions by sector",
+    "SOLUTIONS_SECTOR_SUBTITLE": "One embedded technology, tailored to every mobility business.",
     "PILLAR_A_TITLE": "Safety & driving quality",
     "PILLAR_A_INTRO": "The road camera and the driver camera combined, for real-time coaching and an objective driving score.",
     "PILLAR_A_1_T": "ADAS — road safety",

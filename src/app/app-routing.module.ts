@@ -17,6 +17,7 @@ import { CarRentalComponent } from './car-rental/car-rental.component';
 import { ComplianceComponent } from './compliance/compliance.component';
 import { CompanyComponent } from './company/company.component';
 import { InsurerComponent } from './insurer/insurer.component';
+import { SectorComponent } from './sector/sector.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent, data: { titleKey: 'PAGE_TITLES.HOME', descriptionKey: 'PAGE_DESCRIPTIONS.HOME' } },
@@ -36,6 +37,14 @@ const routes: Routes = [
   { path: 'compliance', component: ComplianceComponent, data: { titleKey: 'PAGE_TITLES.COMPLIANCE', descriptionKey: 'PAGE_DESCRIPTIONS.COMPLIANCE' } },
   { path: 'company', component: CompanyComponent, data: { titleKey: 'PAGE_TITLES.COMPANY', descriptionKey: 'PAGE_DESCRIPTIONS.COMPANY' } },
   { path: 'insurer', component: InsurerComponent, data: { titleKey: 'PAGE_TITLES.INSURER', descriptionKey: 'PAGE_DESCRIPTIONS.INSURER' } },
+
+  { path: 'flottes', component: SectorComponent, data: { sectorKey: 'FLOTTES', image: 'assets/fleet-truck-longhaul.jpg', titleKey: 'PAGE_TITLES.FLOTTES', descriptionKey: 'PAGE_DESCRIPTIONS.FLOTTES' } },
+  { path: 'auto-ecoles', component: SectorComponent, data: { sectorKey: 'AUTO_ECOLES', image: 'assets/auto-ecole-street.jpg', titleKey: 'PAGE_TITLES.AUTO_ECOLES', descriptionKey: 'PAGE_DESCRIPTIONS.AUTO_ECOLES' } },
+  { path: 'lld-loa', component: SectorComponent, data: { sectorKey: 'LLD_LOA', image: 'assets/lld-keys-closeup.jpg', titleKey: 'PAGE_TITLES.LLD_LOA', descriptionKey: 'PAGE_DESCRIPTIONS.LLD_LOA' } },
+  { path: 'taxis', component: SectorComponent, data: { sectorKey: 'TAXIS', image: 'assets/taxi1.jpg', titleKey: 'PAGE_TITLES.TAXIS', descriptionKey: 'PAGE_DESCRIPTIONS.TAXIS' } },
+  { path: 'transport', component: SectorComponent, data: { sectorKey: 'TRANSPORT', image: 'assets/bus-vehicule.jpg', titleKey: 'PAGE_TITLES.TRANSPORT', descriptionKey: 'PAGE_DESCRIPTIONS.TRANSPORT' } },
+  { path: 'adr', component: SectorComponent, data: { sectorKey: 'ADR', image: 'assets/oil-truck.jpg', titleKey: 'PAGE_TITLES.ADR', descriptionKey: 'PAGE_DESCRIPTIONS.ADR' } },
+  { path: 'particuliers', component: SectorComponent, data: { sectorKey: 'PARTICULIERS', image: 'assets/hero-driver.jpg', titleKey: 'PAGE_TITLES.PARTICULIERS', descriptionKey: 'PAGE_DESCRIPTIONS.PARTICULIERS' } },
 ];
 
 @NgModule({

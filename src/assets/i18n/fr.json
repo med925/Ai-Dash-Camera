@@ -32,6 +32,13 @@
   },
   "PAGE_TITLES": {
     "HOME": "ACCENT-FR - Caméra IA pour flottes",
+    "FLOTTES": "ACCENT-FR - Solution Flottes (VUL & PL)",
+    "AUTO_ECOLES": "ACCENT-FR - Solution Auto-écoles",
+    "LLD_LOA": "ACCENT-FR - Solution LLD & LOA",
+    "TAXIS": "ACCENT-FR - Solution Taxis / VTC",
+    "TRANSPORT": "ACCENT-FR - Transport en commun",
+    "ADR": "ACCENT-FR - Marchandises dangereuses (ADR)",
+    "PARTICULIERS": "ACCENT-FR - Particuliers",
     "CONTACT": "ACCENT-FR - Contact caméra IA",
     "SERVICES": "ACCENT-FR - Solutions IA & IoT flottes",
     "SOLUTIONS": "ACCENT-FR - Plateforme risque routier IA",
@@ -51,6 +58,13 @@
   },
   "PAGE_DESCRIPTIONS": {
     "HOME": "Caméra embarquée IA ACCENT-FR pour flottes en France : réduction des accidents, analyse du risque routier et conformité RGPD pour assureurs et transporteurs.",
+    "FLOTTES": "Réduisez la sinistralité et les coûts de votre flotte avec la caméra IA MF2 : ADAS, DMS, scoring et télématique.",
+    "AUTO_ECOLES": "La caméra IA MF2 pour auto-écoles : preuve des leçons, pédagogie et protection des véhicules.",
+    "LLD_LOA": "LLD & LOA : protégez la valeur résiduelle, la preuve d'état à la restitution et réduisez les litiges avec la MF2.",
+    "TAXIS": "Taxis & VTC : sécurité du chauffeur, preuve en cas de litige et données de conduite avec la caméra IA MF2.",
+    "TRANSPORT": "Transport en commun : sécurité des passagers et supervision de flotte avec la caméra IA MF2.",
+    "ADR": "Transport ADR : vigilance renforcée, traçabilité et preuve vidéo sécurisée avec la caméra IA MF2.",
+    "PARTICULIERS": "Particuliers novices et malussés : conduite objectivée et meilleur score d'assurance avec la MF2.",
     "CONTACT": "Contactez ACCENT-FR pour déployer la caméra embarquée IA et sécuriser vos flottes en France : conseil, démonstration et accompagnement assurance.",
     "SERVICES": "Découvrez les solutions ACCENT-FR en IoT et IA pour sécuriser vos flottes, moderniser votre infrastructure et optimiser la performance opérationnelle.",
     "SOLUTIONS": "Plateforme ACCENT-FR de gestion du risque routier : dashcam IA, scoring conducteur et données temps réel pour flottes critiques et assureurs européens.",
@@ -100,6 +114,15 @@
     "PRIVACY_POLICY": "Politique de confidentialité",
     "TERMS_OF_SERVICE": "Conditions d'utilisation",
     "ALL_RIGHTS_RESERVED": "Tous droits réservés."
+  },
+  "SECTORS": {
+    "FLOTTES": { "LABEL": "Flottes", "KICKER": "VUL & PL", "DESC": "Pilotage, sinistralité et scoring de conduite.", "TITLE": "Flottes (VUL & PL)", "INTRO": "Réduisez la sinistralité et les coûts de votre flotte : ADAS et surveillance conducteur embarqués, scoring de conduite et télématique complète pour piloter trajets, conducteurs et maintenance." },
+    "AUTO_ECOLES": { "LABEL": "Auto-écoles", "KICKER": "Formation", "DESC": "Preuve, pédagogie et protection.", "TITLE": "Auto-écoles", "INTRO": "Un atout pédagogique et une protection pour vos véhicules : la double caméra IA documente les leçons, objective la conduite des élèves et sécurise les véhicules à double commande." },
+    "LLD_LOA": { "LABEL": "LLD & LOA", "KICKER": "Location", "DESC": "Restitution, état et valeur résiduelle.", "TITLE": "LLD & LOA", "INTRO": "Protégez la valeur résiduelle de vos véhicules : preuve de l'état à la restitution, suivi d'usage et réduction des litiges pour les loueurs longue durée." },
+    "TAXIS": { "LABEL": "Taxis / VTC", "DESC": "Preuve & sécurité.", "TITLE": "Taxis / VTC", "INTRO": "Sécurité du chauffeur et preuve en cas de litige : vision route et habitacle, bouton SOS et données de conduite pour les taxis et VTC." },
+    "TRANSPORT": { "LABEL": "Transport en commun", "DESC": "Bus, autocar, scolaire.", "TITLE": "Transport en commun", "INTRO": "Pour les bus, autocars et le transport scolaire : sécurité des passagers, surveillance du conducteur et supervision de flotte en temps réel." },
+    "ADR": { "LABEL": "Marchandises dangereuses", "DESC": "Transport ADR.", "TITLE": "Marchandises dangereuses (ADR)", "INTRO": "Exigences renforcées pour le transport ADR : vigilance accrue, traçabilité et preuve vidéo sécurisée pour les matières dangereuses." },
+    "PARTICULIERS": { "LABEL": "Particuliers", "DESC": "Novices & malussés.", "TITLE": "Particuliers", "INTRO": "Pour les conducteurs novices et malussés : une conduite objectivée et un score qui ouvre l'accès à de meilleures conditions d'assurance." }
   },
   "HOME": {
     "HERO_BADGE": "IA DE POINTE POUR UNE MOBILITÉ INTELLIGENTE ET SÛRE",
@@ -203,6 +226,9 @@
     "SAFETY_SLIDE_4_TEXT": "Flottes, auto-écoles, LLD & LOA, taxis, assureurs : la même technologie, déclinée selon vos usages. Installation simple et pilotage à distance.",
     "PILLARS_EYEBROW": "Ce que fait la MF2",
     "PILLARS_TITLE": "Un boîtier, deux missions",
+    "SOLUTIONS_SECTOR_EYEBROW": "Nos solutions",
+    "SOLUTIONS_SECTOR_TITLE": "Nos solutions par secteur",
+    "SOLUTIONS_SECTOR_SUBTITLE": "Une même technologie embarquée, adaptée à chaque métier de la mobilité.",
     "PILLAR_A_TITLE": "Sécurité & qualité de conduite",
     "PILLAR_A_INTRO": "La caméra route et la caméra conducteur réunies, pour un coaching en temps réel et un score de conduite objectif.",
     "PILLAR_A_1_T": "ADAS — sécurité route",

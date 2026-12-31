@@ -26,6 +26,7 @@ import { CarRentalComponent } from './car-rental/car-rental.component';
 import { ComplianceComponent } from './compliance/compliance.component';
 import { CompanyComponent } from './company/company.component';
 import { InsurerComponent } from './insurer/insurer.component';
+import { SectorComponent } from './sector/sector.component';
 
 @NgModule({
   declarations: [
@@ -49,7 +50,8 @@ import { InsurerComponent } from './insurer/insurer.component';
     CarRentalComponent,
     ComplianceComponent,
     CompanyComponent,
-    InsurerComponent
+    InsurerComponent,
+    SectorComponent
   ],
   imports: [
     BrowserModule,

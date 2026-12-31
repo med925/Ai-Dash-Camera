@@ -1,0 +1,33 @@
+<section class="scroll-section pt-36 pb-28 px-6 lg:px-20 relative overflow-hidden transition-colors">
+  <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-500/5 dark:bg-cyber-cyan/5 blur-[160px] rounded-full pointer-events-none"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10">
+    <a routerLink="/" class="inline-flex items-center gap-2 text-[11px] font-cyber uppercase tracking-[0.25em] text-purple-600 dark:text-cyber-cyan mb-8">
+      ← {{ 'NAV.HOME' | translate }}
+    </a>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.SOLUTIONS_SECTOR_EYEBROW' | translate }}</span>
+        <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white">
+          <span class="text-purple-700 dark:text-cyber-cyan">{{ k('TITLE') | translate }}</span>
+        </h1>
+        <p class="text-slate-600 dark:text-nav-grey text-base leading-relaxed border-l-2 border-cyber-cyan pl-6">
+          {{ k('INTRO') | translate }}
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <button routerLink="/contact" class="px-8 py-4 bg-cyber-cyan text-black font-bold font-cyber uppercase tracking-widest rounded-xl shadow-[0_0_30px_rgba(217,227,63,0.3)] hover:scale-105 transition-all">
+            {{ 'HOME.REQUEST_INFO' | translate }} <span class="ml-1">→</span>
+          </button>
+          <button routerLink="/products" class="px-8 py-4 border border-purple-600 dark:border-cyber-cyan text-purple-700 dark:text-cyber-cyan font-bold font-cyber uppercase tracking-widest rounded-xl hover:bg-purple-600/5 dark:hover:bg-cyber-cyan/10 transition-all">
+            {{ 'NAV.PRODUCTS' | translate }}
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-3xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl">
+        <img *ngIf="image" [src]="image" [alt]="k('TITLE') | translate" class="w-full h-full object-cover aspect-[4/3]">
+      </div>
+    </div>
+  </div>
+</section>

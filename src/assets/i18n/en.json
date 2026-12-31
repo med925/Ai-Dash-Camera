@@ -1,7 +1,11 @@
 {
   "NAV": {
     "HOME": "Home",
-    "SOLUTIONS": "Solutions",
+    "SOLUTIONS": "Our solutions",
+    "PRODUCT": "The product",
+    "MF2": "MF2 connected AI",
+    "INSURANCE": "Insurance",
+    "PARTNERS": "Partners & integrators",
     "OVERALL": "Overall",
     "LOGISTICS": "Freight & Delivery",
     "OIL_GAS": "Hazardous Materials",

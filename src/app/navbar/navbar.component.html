@@ -8,107 +8,61 @@
 
     <!-- Desktop navigation -->
     <div class="hidden lg:flex items-center space-x-12 font-cyber">
-    
-    <a routerLink="/" 
-       routerLinkActive="text-slate-900 dark:text-white font-bold" 
-       [routerLinkActiveOptions]="{exact: true}"
-       class="text-[13px] tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
-        {{ 'NAV.HOME' | translate }}
-    </a>
-
+    <!-- Le produit -->
     <div class="relative group">
-        <a routerLink="/solutions" 
+        <a routerLink="/products"
+        routerLinkActive="text-slate-900 dark:text-white font-bold"
+        class="flex items-center text-[13px] font-medium tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
+            {{ 'NAV.PRODUCT' | translate }}
+            <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
+        </a>
+        <div class="absolute top-full left-0 mt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 translate-y-2 transition-all duration-300 z-50">
+            <div class="absolute -top-4 left-0 w-full h-4"></div>
+            <div class="bg-slate-300/95 dark:bg-[#251c2b]/90 backdrop-blur-xl border border-slate-400 dark:border-white/10 rounded-xl overflow-hidden shadow-xl dark:shadow-[0_10px_40px_rgba(0,0,0,0.8)]">
+                <a routerLink="/products" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'NAV.MF2' | translate }}</a>
+                <a routerLink="/compliance" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all">{{ 'NAV.COMPLIANCE' | translate }}</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nos solutions -->
+    <div class="relative group">
+        <a routerLink="/solutions"
         routerLinkActive="text-slate-900 dark:text-white font-bold"
         class="flex items-center text-[13px] font-medium tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
             {{ 'NAV.SOLUTIONS' | translate }}
-            <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" 
-                fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path>
-            </svg>
+            <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
         </a>
-
-        <div class="absolute top-full left-0 mt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 translate-y-2 transition-all duration-300 z-50">
-            <div class="absolute -top-4 left-0 w-full h-4"></div>  
-            
+        <div class="absolute top-full left-0 mt-4 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 translate-y-2 transition-all duration-300 z-50">
+            <div class="absolute -top-4 left-0 w-full h-4"></div>
             <div class="bg-slate-300/95 dark:bg-[#251c2b]/90 backdrop-blur-xl border border-slate-400 dark:border-white/10 rounded-xl overflow-hidden shadow-xl dark:shadow-[0_10px_40px_rgba(0,0,0,0.8)]">
-                
-                <a routerLink="/logistics" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.LOGISTICS' | translate }}
-                </a>
-
-                <a routerLink="/oil-gas" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.OIL_GAS' | translate }}
-                </a>
-
-                <a routerLink="/taxi" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.TAXI' | translate }}
-                </a>
-
-                <a routerLink="/school-bus" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.SCHOOL_BUS' | translate }}
-                </a>
-
-                <a routerLink="/public-bus" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.PUBLIC_BUS' | translate }}
-                </a>
-
-                <a routerLink="/car-rental" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all">
-                    {{ 'NAV.RENT_CAR' | translate }}
-                </a>
-                
+                <a routerLink="/flottes" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.FLOTTES.LABEL' | translate }}</a>
+                <a routerLink="/auto-ecoles" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.AUTO_ECOLES.LABEL' | translate }}</a>
+                <a routerLink="/lld-loa" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.LLD_LOA.LABEL' | translate }}</a>
+                <a routerLink="/taxis" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.TAXIS.LABEL' | translate }}</a>
+                <a routerLink="/transport" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.TRANSPORT.LABEL' | translate }}</a>
+                <a routerLink="/adr" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">{{ 'SECTORS.ADR.LABEL' | translate }}</a>
+                <a routerLink="/particuliers" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all">{{ 'SECTORS.PARTICULIERS.LABEL' | translate }}</a>
             </div>
         </div>
     </div>
 
-    <a routerLink="/products"
+    <a routerLink="/insurer"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
        class="text-[13px] tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
-        {{ 'NAV.PRODUCTS' | translate }}
+        {{ 'NAV.INSURANCE' | translate }}
     </a>
 
-    <a routerLink="/about-us" 
+    <a routerLink="/integrator"
+       routerLinkActive="text-slate-900 dark:text-white font-bold"
+       class="text-[13px] tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
+        {{ 'NAV.PARTNERS' | translate }}
+    </a>
+
+    <a routerLink="/about-us"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
        class="text-[13px] tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
         {{ 'NAV.ABOUT_US' | translate }}
-    </a>
-    
-    <div class="relative group cursor-pointer">
-        <div class="flex items-center text-[13px] font-medium tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey group-hover:text-cyber-cyan transition-all duration-300">
-            {{ 'NAV.CLIENT' | translate }}
-            <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" 
-                fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path>
-            </svg>
-        </div>
-
-        <div class="absolute top-full left-0 mt-4 w-56 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 translate-y-2 transition-all duration-300 z-50">
-            <div class="absolute -top-4 left-0 w-full h-4"></div>  
-            <div class="bg-slate-300/95 dark:bg-[#251c2b]/90 backdrop-blur-xl border border-slate-400 dark:border-white/10 rounded-xl overflow-hidden shadow-xl dark:shadow-[0_10px_40px_rgba(0,0,0,0.8)]">
-                
-                <a routerLink="/offer" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.RESELLER' | translate }}
-                </a>
-
-                <a routerLink="/integrator" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.INTEGRATOR' | translate }}
-                </a>
-
-                <a routerLink="/company" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.COMPANY' | translate }}
-                </a>
-
-                <a routerLink="/insurer" class="block px-6 py-4 text-[11px] font-bold tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey hover:bg-cyber-cyan/10 hover:text-cyber-cyan transition-all border-b border-slate-400 dark:border-white/5">
-                    {{ 'NAV.INSURER' | translate }}
-                </a>
-                
-            </div>
-        </div>
-    </div>
-
-    <a routerLink="/compliance"
-       routerLinkActive="text-slate-900 dark:text-white font-bold"
-       class="text-[13px] tracking-[0.2em] uppercase text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
-        {{ 'NAV.COMPLIANCE' | translate }}
     </a>
     </div>
 
@@ -204,31 +158,20 @@
         </button>
       </div>
       <div *ngIf="isMobileSolutionsOpen" class="pl-4 space-y-1 text-[11px] tracking-[0.18em]">
-        <a routerLink="/logistics" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.LOGISTICS' | translate }}
-        </a>
-        <a routerLink="/oil-gas" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.OIL_GAS' | translate }}
-        </a>
-        <a routerLink="/taxi" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.TAXI' | translate }}
-        </a>
-        <a routerLink="/school-bus" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.SCHOOL_BUS' | translate }}
-        </a>
-        <a routerLink="/public-bus" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.PUBLIC_BUS' | translate }}
-        </a>
-        <a routerLink="/car-rental" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.RENT_CAR' | translate }}
-        </a>
+        <a routerLink="/flottes" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.FLOTTES.LABEL' | translate }}</a>
+        <a routerLink="/auto-ecoles" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.AUTO_ECOLES.LABEL' | translate }}</a>
+        <a routerLink="/lld-loa" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.LLD_LOA.LABEL' | translate }}</a>
+        <a routerLink="/taxis" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.TAXIS.LABEL' | translate }}</a>
+        <a routerLink="/transport" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.TRANSPORT.LABEL' | translate }}</a>
+        <a routerLink="/adr" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.ADR.LABEL' | translate }}</a>
+        <a routerLink="/particuliers" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">{{ 'SECTORS.PARTICULIERS.LABEL' | translate }}</a>
       </div>
 
       <a routerLink="/products"
          (click)="closeMobileMenu()"
          routerLinkActive="font-bold text-slate-900 dark:text-white"
          class="block py-2 text-slate-700 dark:text-nav-grey">
-        {{ 'NAV.PRODUCTS' | translate }}
+        {{ 'NAV.PRODUCT' | translate }}
       </a>
 
       <a routerLink="/about-us"
@@ -238,31 +181,19 @@
         {{ 'NAV.ABOUT_US' | translate }}
       </a>
 
-      <!-- Client group: no main page → only arrow toggles submenu -->
-      <div class="w-full flex items-center justify-between py-2">
-        <span class="text-slate-700 dark:text-nav-grey flex-1">{{ 'NAV.CLIENT' | translate }}</span>
-        <button type="button"
-                class="p-2 -mr-2 text-slate-700 dark:text-nav-grey"
-                (click)="toggleMobileClient(); $event.stopPropagation()"
-                [attr.aria-expanded]="isMobileClientOpen"
-                aria-label="Toggle client submenu">
-          <span class="text-xs inline-block transition-transform" [class.rotate-180]="isMobileClientOpen">▾</span>
-        </button>
-      </div>
-      <div *ngIf="isMobileClientOpen" class="pl-4 space-y-1 text-[11px] tracking-[0.18em]">
-        <a routerLink="/offer" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.RESELLER' | translate }}
-        </a>
-        <a routerLink="/integrator" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.INTEGRATOR' | translate }}
-        </a>
-        <a routerLink="/company" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.COMPANY' | translate }}
-        </a>
-        <a routerLink="/insurer" (click)="closeMobileMenu()" class="block py-1 text-slate-700 dark:text-nav-grey">
-          {{ 'NAV.INSURER' | translate }}
-        </a>
-      </div>
+      <a routerLink="/insurer"
+         (click)="closeMobileMenu()"
+         routerLinkActive="font-bold text-slate-900 dark:text-white"
+         class="block py-2 text-slate-700 dark:text-nav-grey">
+        {{ 'NAV.INSURANCE' | translate }}
+      </a>
+
+      <a routerLink="/integrator"
+         (click)="closeMobileMenu()"
+         routerLinkActive="font-bold text-slate-900 dark:text-white"
+         class="block py-2 text-slate-700 dark:text-nav-grey">
+        {{ 'NAV.PARTNERS' | translate }}
+      </a>
 
       <a routerLink="/compliance"
          (click)="closeMobileMenu()"

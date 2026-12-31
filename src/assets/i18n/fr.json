@@ -1,7 +1,11 @@
 {
   "NAV": {
     "HOME": "Accueil",
-    "SOLUTIONS": "Solutions",
+    "SOLUTIONS": "Nos solutions",
+    "PRODUCT": "Le produit",
+    "MF2": "MF2 IA connectée",
+    "INSURANCE": "Assurance",
+    "PARTNERS": "Partenaires & intégrateurs",
     "OVERALL": "Vue d'ensemble",
     "LOGISTICS": "TRANSPORT DE MARCHANDISES",
     "OIL_GAS": "Oil & Gas",

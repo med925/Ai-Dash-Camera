@@ -35,6 +35,7 @@ import { PilotOfferComponent } from './pilot-offer/pilot-offer.component';
 import { InvestorsComponent } from './investors/investors.component';
 import { ProductMf2Component } from './product-mf2/product-mf2.component';
 import { ProductTechnologyComponent } from './product-technology/product-technology.component';
+import { ProductComplianceComponent } from './product-compliance/product-compliance.component';
 
 @NgModule({
   declarations: [
@@ -66,7 +67,8 @@ import { ProductTechnologyComponent } from './product-technology/product-technol
     PilotOfferComponent,
     InvestorsComponent,
     ProductMf2Component,
-    ProductTechnologyComponent
+    ProductTechnologyComponent,
+    ProductComplianceComponent
   ],
   imports: [
     BrowserModule,

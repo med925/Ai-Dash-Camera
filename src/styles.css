@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Charte ACCENT : police de corps par défaut (Hanken Grotesk) */
+body {
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+}
+
 /* Light mode: default page background */
 html {
   @apply bg-slate-50;
@@ -50,7 +55,7 @@ html:not(.dark) nav .group:hover > div[class*="group-hover:text-cyber-cyan"] {
 
 /* In light theme, render any "text-white" usage as purple instead of white for better contrast */
 html:not(.dark) [class*="text-white"] {
-  color: rgb(76 29 149); /* purple-900 */
+  color: #391F5C; /* charte : violet de marque */
 }
 
 /* Global card background highlight in light mode

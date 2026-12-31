@@ -3,12 +3,12 @@
     "HOME": "Home",
     "SOLUTIONS": "Our solutions",
     "PRODUCT": "The product",
-    "MF2": "MF2 connected AI",
+    "MF2": "Dashcam MF2 IA connected AI",
     "INSURANCE": "Insurance",
     "PARTNERS": "Partners & integrators",
     "MF2_DESC": "The 5-in-1 device — dual camera",
     "FEATURES": "Features",
-    "FEATURES_DESC": "V1 Essential · V2 Pack+ · MF2 Heavy",
+    "FEATURES_DESC": "V1 Essential · V2 Pack+ · Dashcam MF2 IA Heavy",
     "TECH": "Technology & sovereign AI",
     "TECH_DESC": "Edge, night vision, detection",
     "COMPLIANCE_FULL": "GDPR & AI Act compliance",
@@ -56,7 +56,7 @@
     "SERVICES": "ACCENT-FR - AI & IoT solutions for fleets",
     "SOLUTIONS": "ACCENT-FR - Road risk AI platform",
     "ABOUT_US": "ACCENT-FR - IoT & AI mobility expert",
-    "OFFER": "ACCENT-FR - MF2 AI dashcam offer",
+    "OFFER": "ACCENT-FR - Dashcam MF2 IA dashcam offer",
     "INTEGRATOR": "ACCENT-FR - AI dashcam integrator partners",
     "PRODUCTS": "ACCENT-FR - AI dashcam & platform products",
     "LOGISTICS": "ACCENT-FR - AI dashcam for freight & logistics",
@@ -71,20 +71,20 @@
   },
   "PAGE_DESCRIPTIONS": {
     "HOME": "ACCENT-FR AI dash camera for fleets in France: fewer accidents, better road risk analytics and GDPR-compliant data for insurers and transport operators.",
-    "FLOTTES": "Cut your fleet's accident rate and costs with the MF2 AI camera: ADAS, DMS, driving score and telematics.",
-    "AUTO_ECOLES": "The MF2 AI camera for driving schools: lesson evidence, teaching aid and vehicle protection.",
-    "LLD_LOA": "Long-term leasing: protect residual value, prove condition at return and cut disputes with the MF2.",
-    "TAXIS": "Taxi & PHV: driver safety, evidence in case of dispute and driving data with the MF2 AI camera.",
-    "TRANSPORT": "Public transport: passenger safety and real-time fleet supervision with the MF2 AI camera.",
-    "ADR": "ADR transport: heightened vigilance, traceability and secure video evidence with the MF2 AI camera.",
-    "PARTICULIERS": "Novice and high-risk drivers: objective driving and a better insurance score with the MF2.",
+    "FLOTTES": "Cut your fleet's accident rate and costs with the Dashcam MF2 IA camera: ADAS, DMS, driving score and telematics.",
+    "AUTO_ECOLES": "The Dashcam MF2 IA camera for driving schools: lesson evidence, teaching aid and vehicle protection.",
+    "LLD_LOA": "Long-term leasing: protect residual value, prove condition at return and cut disputes with the Dashcam MF2 IA.",
+    "TAXIS": "Taxi & PHV: driver safety, evidence in case of dispute and driving data with the Dashcam MF2 IA camera.",
+    "TRANSPORT": "Public transport: passenger safety and real-time fleet supervision with the Dashcam MF2 IA camera.",
+    "ADR": "ADR transport: heightened vigilance, traceability and secure video evidence with the Dashcam MF2 IA camera.",
+    "PARTICULIERS": "Novice and high-risk drivers: objective driving and a better insurance score with the Dashcam MF2 IA.",
     "CONTACT": "Contact ACCENT-FR to deploy AI dash cameras and secure your fleets in France with expert advice, demos and tailored insurance-friendly solutions.",
     "SERVICES": "Explore ACCENT-FR IoT and AI services to secure vehicle fleets, modernise infrastructure and boost operational performance and safety.",
     "SOLUTIONS": "ACCENT-FR road risk management platform: AI dashcam, driver scoring and real-time data for critical fleets, public operators and European insurers.",
     "ABOUT_US": "ACCENT-FR is an IoT and AI specialist for road safety, delivering smart dashcams, the Accentify platform and monitoring solutions for professional fleets.",
-    "OFFER": "Discover ACCENT-FR turnkey offer: MF2 AI dashcam, Accentify platform and expert services to reduce fleet accident rates and insurance losses.",
+    "OFFER": "Discover ACCENT-FR turnkey offer: Dashcam MF2 IA dashcam, Accentify platform and expert services to reduce fleet accident rates and insurance losses.",
     "INTEGRATOR": "Become an ACCENT-FR integrator and deliver AI dashcams and the Accentify platform to transport, fleet management and insurance customers.",
-    "PRODUCTS": "Browse ACCENT-FR products: MF2 AI dashcam, Accentify platform and robust IoT solutions designed for demanding industrial and commercial fleets.",
+    "PRODUCTS": "Browse ACCENT-FR products: Dashcam MF2 IA dashcam, Accentify platform and robust IoT solutions designed for demanding industrial and commercial fleets.",
     "LOGISTICS": "ACCENT-FR AI dashcam for freight and logistics: fewer accidents, legal-grade evidence and reliable risk data for carriers and logistics insurers.",
     "OIL_GAS": "ACCENT-FR solution for hazardous materials and Oil & Gas transport: AI dashcam, real-time alerts and traceability to control ADR and major risks.",
     "TAXI": "ACCENT-FR AI dashcam for taxis and ride-hailing: protect drivers and passengers, capture video evidence and improve risk for operators and insurers.",
@@ -95,7 +95,6 @@
     "COMPANY": "ACCENT-FR supports companies in managing road risk with AI dashcams, data platforms and services adapted to their operational reality.",
     "INSURER": "ACCENT-FR helps insurers price and control fleet risk using AI dashcams, driver scoring and real-time data on professional road exposure."
   },
-  
   "FOOTER": {
     "TAGLINE": "We bring you the future of computing with innovative AI and IoT solutions that drive the global economy towards a safer, more sustainable horizon.",
     "THINK_SMART": "Think Smart, Do Right",
@@ -133,102 +132,153 @@
     "TERMS_OF_SERVICE": "Terms of Service",
     "ALL_RIGHTS_RESERVED": "All Rights Reserved."
   },
-
   "SECTORS_COMMON": {
     "CHALLENGES_EYEBROW": "The challenges",
     "BENEFITS_EYEBROW": "The solution",
-    "BENEFITS_TITLE": "What the MF2 delivers"
+    "BENEFITS_TITLE": "What the Dashcam MF2 IA delivers"
   },
   "SECTORS": {
     "FLOTTES": {
-      "LABEL": "Fleets", "KICKER": "LCV & HGV", "DESC": "Management, loss ratio and driving score.",
+      "LABEL": "Fleets",
+      "KICKER": "LCV & HGV",
+      "DESC": "Management, loss ratio and driving score.",
       "TITLE": "Fleets (LCV & HGV)",
       "INTRO": "Cut your fleet's accident rate and costs: embedded ADAS and driver monitoring, driving score and full telematics to manage trips, drivers and maintenance.",
       "CHALLENGE_TITLE": "Every trip is a risk — and a cost",
-      "C1_T": "Loss ratio", "C1_D": "Accidents drive up premiums, repairs and operating costs.",
-      "C2_T": "Downtime", "C2_D": "A vehicle off the road means missed missions and hidden costs.",
-      "C3_T": "Liability", "C3_D": "In a dispute, it is hard to prove what actually happened.",
-      "B1_T": "Fewer accidents", "B1_D": "Embedded ADAS and driver monitoring with real-time coaching cut risky behaviour.",
-      "B2_T": "Eco-driving", "B2_D": "An objective score that lowers fuel consumption and wear.",
-      "B3_T": "Evidence & control", "B3_D": "Full telematics and black-box video: you decide on facts.",
+      "C1_T": "Loss ratio",
+      "C1_D": "Accidents drive up premiums, repairs and operating costs.",
+      "C2_T": "Downtime",
+      "C2_D": "A vehicle off the road means missed missions and hidden costs.",
+      "C3_T": "Liability",
+      "C3_D": "In a dispute, it is hard to prove what actually happened.",
+      "B1_T": "Fewer accidents",
+      "B1_D": "Embedded ADAS and driver monitoring with real-time coaching cut risky behaviour.",
+      "B2_T": "Eco-driving",
+      "B2_D": "An objective score that lowers fuel consumption and wear.",
+      "B3_T": "Evidence & control",
+      "B3_D": "Full telematics and black-box video: you decide on facts.",
       "CTA_TITLE": "Ready to equip your fleet?"
     },
     "AUTO_ECOLES": {
-      "LABEL": "Driving schools", "KICKER": "Training", "DESC": "Evidence, teaching and protection.",
+      "LABEL": "Driving schools",
+      "KICKER": "Training",
+      "DESC": "Evidence, teaching and protection.",
       "TITLE": "Driving schools",
       "INTRO": "A teaching aid and vehicle protection: the dual AI camera documents lessons, objectifies learner driving and protects dual-control vehicles.",
       "CHALLENGE_TITLE": "Teach, prove, protect",
-      "C1_T": "Disputes & liability", "C1_D": "An incident during a lesson quickly raises liability questions.",
-      "C2_T": "Teaching", "C2_D": "Hard to objectify a learner's driving to correct it.",
-      "C3_T": "Vehicle protection", "C3_D": "Dual-control vehicles are exposed and costly to repair.",
-      "B1_T": "Better-prepared learners", "B1_D": "Reviewing each lesson and objectifying driving speeds up progress.",
-      "B2_T": "Instructor & vehicle protected", "B2_D": "Video evidence in case of dispute and cabin monitoring.",
-      "B3_T": "A school that stands out", "B3_D": "A modern image and a differentiator to attract learners.",
+      "C1_T": "Disputes & liability",
+      "C1_D": "An incident during a lesson quickly raises liability questions.",
+      "C2_T": "Teaching",
+      "C2_D": "Hard to objectify a learner's driving to correct it.",
+      "C3_T": "Vehicle protection",
+      "C3_D": "Dual-control vehicles are exposed and costly to repair.",
+      "B1_T": "Better-prepared learners",
+      "B1_D": "Reviewing each lesson and objectifying driving speeds up progress.",
+      "B2_T": "Instructor & vehicle protected",
+      "B2_D": "Video evidence in case of dispute and cabin monitoring.",
+      "B3_T": "A school that stands out",
+      "B3_D": "A modern image and a differentiator to attract learners.",
       "CTA_TITLE": "Want to equip your driving school?"
     },
     "LLD_LOA": {
-      "LABEL": "Long-term leasing", "KICKER": "Leasing", "DESC": "Return, condition and residual value.",
+      "LABEL": "Long-term leasing",
+      "KICKER": "Leasing",
+      "DESC": "Return, condition and residual value.",
       "TITLE": "Long-term leasing (LLD & LOA)",
       "INTRO": "Protect the residual value of your vehicles: proof of condition at return, usage tracking and fewer disputes for long-term lessors.",
       "CHALLENGE_TITLE": "Between handover and return",
-      "C1_T": "Return", "C1_D": "The vehicle's condition at return is often disputed.",
-      "C2_T": "Residual value", "C2_D": "Unrecorded damage erodes resale value.",
-      "C3_T": "Real usage", "C3_D": "No way to know how the leased vehicle was actually used.",
-      "B1_T": "Smoother returns", "B1_D": "Proof of condition at every step: fewer disputes at return.",
-      "B2_T": "Residual value protected", "B2_D": "Usage tracking that preserves resale value.",
-      "B3_T": "A differentiating service", "B3_D": "Structured data, from contract to return.",
+      "C1_T": "Return",
+      "C1_D": "The vehicle's condition at return is often disputed.",
+      "C2_T": "Residual value",
+      "C2_D": "Unrecorded damage erodes resale value.",
+      "C3_T": "Real usage",
+      "C3_D": "No way to know how the leased vehicle was actually used.",
+      "B1_T": "Smoother returns",
+      "B1_D": "Proof of condition at every step: fewer disputes at return.",
+      "B2_T": "Residual value protected",
+      "B2_D": "Usage tracking that preserves resale value.",
+      "B3_T": "A differentiating service",
+      "B3_D": "Structured data, from contract to return.",
       "CTA_TITLE": "Ready to equip your leasing fleet?"
     },
     "TAXIS": {
-      "LABEL": "Taxi / PHV", "DESC": "Evidence & safety.",
+      "LABEL": "Taxi / PHV",
+      "DESC": "Evidence & safety.",
       "TITLE": "Taxi / PHV",
       "INTRO": "Driver safety and evidence in case of dispute: road and cabin vision, SOS button and driving data for taxis and private-hire vehicles.",
       "CHALLENGE_TITLE": "Safety and evidence, every day",
-      "C1_T": "Driver safety", "C1_D": "The driver is exposed to incivility and incidents.",
-      "C2_T": "Customer disputes", "C2_D": "Hard to settle a disagreement without evidence.",
-      "C3_T": "Loss ratio", "C3_D": "Accidents weigh on the business and insurance.",
-      "B1_T": "Evidence in disputes", "B1_D": "Road and cabin vision: the evidence is recorded.",
-      "B2_T": "Safety & SOS", "B2_D": "SOS button and instant alert in case of incident.",
-      "B3_T": "Driving that pays off", "B3_D": "A driving score that unlocks better insurance terms.",
+      "C1_T": "Driver safety",
+      "C1_D": "The driver is exposed to incivility and incidents.",
+      "C2_T": "Customer disputes",
+      "C2_D": "Hard to settle a disagreement without evidence.",
+      "C3_T": "Loss ratio",
+      "C3_D": "Accidents weigh on the business and insurance.",
+      "B1_T": "Evidence in disputes",
+      "B1_D": "Road and cabin vision: the evidence is recorded.",
+      "B2_T": "Safety & SOS",
+      "B2_D": "SOS button and instant alert in case of incident.",
+      "B3_T": "Driving that pays off",
+      "B3_D": "A driving score that unlocks better insurance terms.",
       "CTA_TITLE": "Ready to equip your vehicles?"
     },
     "TRANSPORT": {
-      "LABEL": "Public transport", "DESC": "Bus, coach, school.",
+      "LABEL": "Public transport",
+      "DESC": "Bus, coach, school.",
       "TITLE": "Public transport",
       "INTRO": "For buses, coaches and school transport: passenger safety, driver monitoring and real-time fleet supervision.",
       "CHALLENGE_TITLE": "Passengers, a responsibility",
-      "C1_T": "Passenger safety", "C1_D": "Carrying passengers demands a high level of safety.",
-      "C2_T": "Driver vigilance", "C2_D": "Fatigue and distraction on long rotations.",
-      "C3_T": "Fleet supervision", "C3_D": "Tracking vehicles spread across the network in real time.",
-      "B1_T": "Passengers protected", "B1_D": "ADAS and cabin vision to prevent incidents.",
-      "B2_T": "Alert drivers", "B2_D": "Fatigue detection and real-time coaching.",
-      "B3_T": "Operations under control", "B3_D": "Geolocation and telematics to supervise the network.",
+      "C1_T": "Passenger safety",
+      "C1_D": "Carrying passengers demands a high level of safety.",
+      "C2_T": "Driver vigilance",
+      "C2_D": "Fatigue and distraction on long rotations.",
+      "C3_T": "Fleet supervision",
+      "C3_D": "Tracking vehicles spread across the network in real time.",
+      "B1_T": "Passengers protected",
+      "B1_D": "ADAS and cabin vision to prevent incidents.",
+      "B2_T": "Alert drivers",
+      "B2_D": "Fatigue detection and real-time coaching.",
+      "B3_T": "Operations under control",
+      "B3_D": "Geolocation and telematics to supervise the network.",
       "CTA_TITLE": "Ready to equip your network?"
     },
     "ADR": {
-      "LABEL": "Dangerous goods", "DESC": "ADR transport.",
+      "LABEL": "Dangerous goods",
+      "DESC": "ADR transport.",
       "TITLE": "Dangerous goods (ADR)",
       "INTRO": "Stricter requirements for ADR transport: heightened vigilance, traceability and secure video evidence for hazardous materials.",
       "CHALLENGE_TITLE": "A high-risk transport",
-      "C1_T": "Hazardous materials", "C1_D": "The smallest incident can have major consequences.",
-      "C2_T": "Regulatory requirements", "C2_D": "ADR transport imposes reinforced obligations.",
-      "C3_T": "Traceability", "C3_D": "A reliable, time-stamped record of trips is needed.",
-      "B1_T": "Heightened vigilance", "B1_D": "ADAS and driver monitoring to anticipate danger.",
-      "B2_T": "Secure video evidence", "B2_D": "Encrypted black-box video, usable in case of incident.",
-      "B3_T": "Compliance & traceability", "B3_D": "Time-stamped data to support your obligations.",
+      "C1_T": "Hazardous materials",
+      "C1_D": "The smallest incident can have major consequences.",
+      "C2_T": "Regulatory requirements",
+      "C2_D": "ADR transport imposes reinforced obligations.",
+      "C3_T": "Traceability",
+      "C3_D": "A reliable, time-stamped record of trips is needed.",
+      "B1_T": "Heightened vigilance",
+      "B1_D": "ADAS and driver monitoring to anticipate danger.",
+      "B2_T": "Secure video evidence",
+      "B2_D": "Encrypted black-box video, usable in case of incident.",
+      "B3_T": "Compliance & traceability",
+      "B3_D": "Time-stamped data to support your obligations.",
       "CTA_TITLE": "Ready to secure your ADR transport?"
     },
     "PARTICULIERS": {
-      "LABEL": "Individuals", "DESC": "Novice & high-risk.",
+      "LABEL": "Individuals",
+      "DESC": "Novice & high-risk.",
       "TITLE": "Individuals",
       "INTRO": "For novice and high-risk drivers: objective driving and a score that unlocks better insurance terms.",
       "CHALLENGE_TITLE": "Novice and high-risk: the extra risk",
-      "C1_T": "Novice drivers", "C1_D": "Lack of experience means a higher accident risk.",
-      "C2_T": "High-risk drivers", "C2_D": "High insurance premiums that are hard to bring down.",
-      "C3_T": "Lack of evidence", "C3_D": "After an accident, liability is hard to establish.",
-      "B1_T": "Objective driving", "B1_D": "A driving score based on facts, not assumptions.",
-      "B2_T": "Better terms", "B2_D": "Proven driving unlocks better insurance conditions.",
-      "B3_T": "Evidence & peace of mind", "B3_D": "Video in case of accident protects the driver.",
+      "C1_T": "Novice drivers",
+      "C1_D": "Lack of experience means a higher accident risk.",
+      "C2_T": "High-risk drivers",
+      "C2_D": "High insurance premiums that are hard to bring down.",
+      "C3_T": "Lack of evidence",
+      "C3_D": "After an accident, liability is hard to establish.",
+      "B1_T": "Objective driving",
+      "B1_D": "A driving score based on facts, not assumptions.",
+      "B2_T": "Better terms",
+      "B2_D": "Proven driving unlocks better insurance conditions.",
+      "B3_T": "Evidence & peace of mind",
+      "B3_D": "Video in case of accident protects the driver.",
       "CTA_TITLE": "Want better-insured driving?"
     }
   },
@@ -275,16 +325,16 @@
     "CORE_INNOVATION_PREFIX": "Core",
     "TECH_STACK_01": "Tech_Stack_01",
     "LOCAL_EDGE_PROCESSING": "Driver protection, assessment and coaching",
-    "LOCAL_EDGE_DESC": "Adopt better driving habits with clear voice notifications to reduce violations and improve scoring. It is not just a simple monitoring tool, the MF2 AI on-board camera adapts to different transport activities.",
+    "LOCAL_EDGE_DESC": "Adopt better driving habits with clear voice notifications to reduce violations and improve scoring. It is not just a simple monitoring tool, the Dashcam MF2 IA on-board camera adapts to different transport activities.",
     "TECH_STACK_02": "Tech_Stack_02",
     "OTA_EVOLUTION": "Real-time security alerts",
-    "OTA_EVOLUTION_DESC": "The MF2 AI on-board camera helps prevent accidents by quickly detecting risky situations and alerting drivers at the appropriate time.",
+    "OTA_EVOLUTION_DESC": "The Dashcam MF2 IA on-board camera helps prevent accidents by quickly detecting risky situations and alerting drivers at the appropriate time.",
     "TECH_STACK_03": "Tech_Stack_03",
     "SENSOR_FUSION": "Faster intervention, reduced downtime",
     "SENSOR_FUSION_DESC": "Faster incident detection and faster access to evidence allows teams to respond faster, reduce vehicle downtime and ensure business continuity.",
-      "TECH_STACK_04": "Tech_Stack_04",
-      "COMPLIANCE_TRUST_ACCOUNTABILITY": "Compliance, trust and accountability",
-      "COMPLIANCE_TRUST_ACCOUNTABILITY_DESC": "Create a transparent safety culture with regular reporting and easy-to-audit video footage, without adding complexity to daily work..",
+    "TECH_STACK_04": "Tech_Stack_04",
+    "COMPLIANCE_TRUST_ACCOUNTABILITY": "Compliance, trust and accountability",
+    "COMPLIANCE_TRUST_ACCOUNTABILITY_DESC": "Create a transparent safety culture with regular reporting and easy-to-audit video footage, without adding complexity to daily work..",
     "HARDWARE_ID": "Hardware ID",
     "SYSTEM_RELIABILITY": "System Reliability",
     "OPTIMIZED": "90% Optimized",
@@ -332,7 +382,7 @@
     "SAFETY_SLIDE_3_TEXT": "Collection and analysis of reliable data for fleet managers and insurers: driving score, optimised and lower insurance premiums, reduced loss ratio. Strategic decisions grounded in facts.",
     "SAFETY_SLIDE_4_TITLE": "One embedded AI, all your businesses",
     "SAFETY_SLIDE_4_TEXT": "Fleets, driving schools, long-term leasing, taxis, insurers: the same technology, tailored to your needs. Simple installation and remote management.",
-    "PILLARS_EYEBROW": "What the MF2 does",
+    "PILLARS_EYEBROW": "What the Dashcam MF2 IA does",
     "PILLARS_TITLE": "One device, two missions",
     "SOLUTIONS_SECTOR_EYEBROW": "Our solutions",
     "SOLUTIONS_SECTOR_TITLE": "Our solutions by sector",
@@ -348,7 +398,7 @@
     "PILLAR_A_4_T": "Driving score",
     "PILLAR_A_4_D": "An objective score to track and improve driving.",
     "PILLAR_B_TITLE": "Mobility telematics",
-    "PILLAR_B_INTRO": "Beyond safety, the MF2 manages the fleet's entire activity.",
+    "PILLAR_B_INTRO": "Beyond safety, the Dashcam MF2 IA manages the fleet's entire activity.",
     "PILLAR_B_1_T": "Trips & stops",
     "PILLAR_B_1_D": "Real-time tracking of trips and stops.",
     "PILLAR_B_2_T": "Drivers & missions",
@@ -359,7 +409,6 @@
     "PILLAR_B_4_D": "Fuel, refrigerated cabin temperature, tyre pressure.",
     "SUBMIT": "Submit"
   },
-
   "CONTACT": {
     "NEED_HELP": "Need Our",
     "HELP": "Help?",
@@ -370,7 +419,6 @@
     "MESSAGE": "Enter your message",
     "SUBMIT": "Submit"
   },
-
   "ABOUT_US": {
     "WHO_WE_ARE": "Who We Are",
     "KNOW_ABOUT_US": "About Us",
@@ -398,7 +446,6 @@
     "MESSAGE": "Enter your message",
     "SUBMIT": "Submit"
   },
-
   "SERVICES": {
     "HERO_BADGE": "Our Solutions",
     "HERO_TITLE": "Our Integrated Solutions for",
@@ -426,7 +473,6 @@
     "SEC4_DESC": "We specialize in delivering cutting-edge cold chain monitoring services tailored to meet the unique needs of businesses handling temperature-sensitive goods across the global supply chain.",
     "SEC4_ICON_TEXT": "Smart Temperature Alerts"
   },
-
   "SOLUTIONS": {
     "AI_POWERED": "AI Powered Solutions",
     "EXPLORE": "Explore our",
@@ -528,7 +574,6 @@
     "ADR_CREDIBILITY": "Institutional credibility",
     "ADR_ESG": "ESG performance"
   },
-
   "COMPLIANCE": {
     "HERO_BADGE": "GDPR · CNIL",
     "HERO_TITLE": "Privacy Policy",
@@ -536,7 +581,6 @@
     "HERO_SUBTITLE_BODY": "ACCENT FRANCE provides connected dashcam solutions with ADAS and DMS features exclusively for professional customers.",
     "HERO_CARD_BADGE": "Privacy by design",
     "HERO_CARD_TEXT": "Processing is engineered for GDPR and CNIL compliance in Europe.",
-
     "DEVICE_TITLE": "Operation of onboard systems",
     "DEVICE_DESC": "The devices operate on an event-driven basis. They only capture and transmit data when a safety event is detected.",
     "DEVICE_CARD1_TITLE": "Targeted activation",
@@ -545,23 +589,19 @@
     "DEVICE_CARD2_TEXT": "No permanent monitoring.",
     "DEVICE_CARD3_TITLE": "No biometrics",
     "DEVICE_CARD3_TEXT": "No facial recognition.",
-
     "ROLES_TITLE": "Data processing responsibilities",
     "ROLES_DESC": "Each party’s role is clearly defined to ensure transparent legal responsibility.",
     "ROLES_CLIENT_TITLE": "Customer",
     "ROLES_CLIENT_TEXT": "The Customer is the data controller for data generated by the onboard systems.",
     "ROLES_ACCENT_TITLE": "ACCENT FRANCE",
     "ROLES_ACCENT_TEXT": "ACCENT FRANCE acts solely as a technical data processor.",
-
     "PURPOSE_TITLE": "Purposes of collected data",
     "PURPOSE_L1": "Road safety",
     "PURPOSE_L2": "Accident prevention",
     "PURPOSE_L3": "Aggregated driving quality analysis",
     "PURPOSE_L4": "No commercial use of individual data.",
-
     "SCHOOL_BLOCK_TITLE": "School transport",
     "SCHOOL_BLOCK_TEXT": "In school transport use cases, underage passengers are never filmed.",
-
     "SHARING_TITLE": "Data sharing",
     "SHARING_DESC": "Any sharing of data is strictly controlled and may only occur with the Customer’s explicit consent.",
     "SHARING_BLOCK_TITLE": "Controlled sharing",
@@ -569,7 +609,6 @@
     "SHARING_L2": "Written authorization required",
     "SHARING_L3": "Limited to aggregated indicators",
     "SHARING_L4": "No raw video transfer",
-
     "RIGHTS_TITLE": "Data subject rights",
     "RIGHTS_DESC": "Data subjects benefit from all of their rights under GDPR:",
     "RIGHTS_CARD1_L1": "Right of access",
@@ -579,14 +618,12 @@
     "RIGHTS_CARD2_L2": "Right to restriction of processing",
     "RIGHTS_CONTACT_TITLE": "Exercise your rights",
     "RIGHTS_CONTACT_TEXT": "For any request regarding your rights, contact us at:",
-
     "FRAME_TITLE": "Regulatory framework",
     "FRAME_DESC": "Processing operations strictly comply with the following framework:",
     "FRAME_BADGE1": "Regulation (EU) 2016/679 (“GDPR”)",
     "FRAME_BADGE2": "French Data Protection Act as amended",
     "FRAME_BADGE3": "CNIL guidelines and recommendations"
   },
-  
   "PRODUCTS": {
     "HERO_DRIVE": "Drive",
     "HERO_SMARTER": "Smarter.",
@@ -594,7 +631,6 @@
     "HERO_SUBTITLE_LINE1": "Experience AI-powered safety, clarity, and control.",
     "HERO_SUBTITLE_LINE2": "All in one professional dash cam system.",
     "HERO_REQUEST_DEMO": "Request Demo",
-
     "ORBIT_DUAL_FHD_TITLE": "Dual FHD Vision",
     "ORBIT_DUAL_FHD_TEXT": "Road and cabin captured simultaneously in 1080p.",
     "ORBIT_EDGE_AI_TITLE": "Edge AI Alerts",
@@ -611,11 +647,9 @@
     "ORBIT_TAMPER_TEXT": "Industrial-grade storage to safeguard evidence.",
     "ORBIT_FLEET_TITLE": "Fleet Integration",
     "ORBIT_FLEET_TEXT": "Open APIs connect natively to existing FMS / VSS.",
-
     "CORE_FEATURES_TITLE": "Core",
     "CORE_FEATURES_HIGHLIGHT": "Features",
     "ADVANTAGES_TITLE": "Our Advantages",
-
     "CORE_AI_EVENTS_TITLE": "AI-triggered Events",
     "CORE_AI_EVENTS_TEXT": "Detects in real time ADAS and DMS violations (harsh braking, collisions, unsafe distance, distraction, drowsiness, etc.) and feeds an objective driving quality score.",
     "CORE_EMERGENCY_TITLE": "Emergency Button Events",
@@ -624,13 +658,12 @@
     "CORE_FEEDBACK_TEXT": "Third in-cabin camera integration for logistics operations and safety monitoring, combined with real-time audio alerts to the driver.",
     "CORE_LIVE_TITLE": "Live Streaming",
     "CORE_LIVE_TEXT": "Instantly access live video from road-facing or driver-facing cameras for full fleet control.",
-    "CORE_GEO_TITLE": "Geolocation and Tracking",
-    "CORE_GEO_TEXT": "Real-time geolocation, speed, fuel consumption, driving time, trip history, stops, points of interest and consolidated FMS data for fleet management.",
+    "CORE_GEO_TITLE": "Fleet Management Dashboard",
+    "CORE_GEO_TEXT": "Centralized cloud dashboard providing full visibility into fleet operations, vehicle locations, and driver activity.",
     "CORE_RECORDING_TITLE": "Video Recording",
     "CORE_RECORDING_TEXT": "Continuous Full HD recording as soon as powered, with smart energy standby modes.",
-    "CORE_SCORING_TITLE": "Driving quality scoring",
-    "CORE_SCORING_TEXT": "AI algorithms combine all ADAS, DMS and SOS events to generate an objective driving quality score per driver and per fleet.",
-
+    "CORE_SCORING_TITLE": "Driving Quality Score",
+    "CORE_SCORING_TEXT": "AI algorithms evaluate driving behavior and generate safety performance scores for every driver in the fleet.",
     "ADV_SECURITY_TITLE": "Security",
     "ADV_SECURITY_TEXT": "Intelligent real-time monitoring of road and driver with proactive alerts to prevent accidents.",
     "ADV_FLEXIBILITY_TITLE": "Flexibility",
@@ -639,14 +672,12 @@
     "ADV_COMPLIANCE_TEXT": "Meets local regulations (DVS, PSS) while improving overall road user safety standards.",
     "ADV_INSURANCE_TITLE": "Insurance",
     "ADV_INSURANCE_TEXT": "Reliable HD video evidence to prevent fraud and speed up valid claim processing.",
-
     "SMART_FEATURES_TITLE": "Smart features",
     "SMART_FEATURES_SUBTITLE": "that protect your vehicle",
     "MODULE_01": "Module 01",
     "MODULE_02": "Module 02",
     "MODULE_03": "Module 03",
     "MODULE_04": "Module 04",
-
     "MODULE1_TITLE": "ADAS – Advanced Driver Assistance System",
     "MODULE1_TEXT": "AI-powered road monitoring that detects dangerous driving situations and road violations in real time to prevent accidents and improve driver safety.",
     "MODULE1_ITEM_1": "Harsh braking detection",
@@ -665,7 +696,6 @@
     "MODULE3_TEXT": "Advanced AI detects pedestrians and road users in real time, even in challenging conditions, reducing collision risk in urban areas.",
     "MODULE4_TITLE": "GPS & Trip History",
     "MODULE4_TEXT": "Fleet management and traceability platform: centralize GPS tracking, trip history, stops, and speeds. Link each mission to the vehicle and driver, view critical events (ADAS/DMS), and generate KPI reports to optimize operations and improve fleet performance.",
-
     "EXTRA_NIGHT_TITLE": "AI Safety Events",
     "EXTRA_NIGHT_TEXT": "The system automatically detects safety violations and generates instant alerts for both drivers and fleet managers.",
     "EXTRA_NIGHT_ITEM_1": "Real-time voice alerts to drivers",
@@ -678,9 +708,6 @@
     "EXTRA_MOBILE_ITEM_2": "Real-time location transmission",
     "EXTRA_MOBILE_ITEM_3": "Instant video recording",
     "EXTRA_MOBILE_ITEM_4": "Fleet manager emergency notification",
-
-    "CORE_GEO_TITLE": "Fleet Management Dashboard",
-    "CORE_GEO_TEXT": "Centralized cloud dashboard providing full visibility into fleet operations, vehicle locations, and driver activity.",
     "CORE_GEO_ITEM_1": "GPS vehicle tracking",
     "CORE_GEO_ITEM_2": "Speed monitoring",
     "CORE_GEO_ITEM_3": "Fuel consumption analysis",
@@ -688,8 +715,6 @@
     "CORE_GEO_ITEM_5": "Trip history and stop history",
     "CORE_GEO_ITEM_6": "Points of interest management",
     "CORE_GEO_ITEM_7": "FMS vehicle data integration",
-    "CORE_SCORING_TITLE": "Driving Quality Score",
-    "CORE_SCORING_TEXT": "AI algorithms evaluate driving behavior and generate safety performance scores for every driver in the fleet.",
     "CORE_SCORING_ITEM_1": "Driver safety score",
     "CORE_SCORING_ITEM_2": "Risk analysis reports",
     "CORE_SCORING_ITEM_3": "Driver ranking across fleet",
@@ -700,7 +725,6 @@
     "CORE_CABIN_ITEM_2": "Driver cabin visibility",
     "CORE_CABIN_ITEM_3": "Incident recording",
     "CORE_CABIN_ITEM_4": "Operational compliance monitoring",
-
     "TECH_SPEC_TITLE": "Technical",
     "TECH_SPEC_HIGHLIGHT": "Specifications",
     "TECH_STORAGE": "Storage",
@@ -721,7 +745,6 @@
     "TECH_TEMPERATURE_TEXT": "Operating: -20°C to +70°C",
     "TECH_PACKAGE_TITLE": "Package Contents",
     "TECH_PACKAGE_TEXT": "Dashcam (ADAS+DMS), mounting bracket, professional 256GB microSD card, installation kit (wiring kit, fuse add-on kit, fuse cap), alert button, user manual.",
-
     "PERF_ANALYTICS_BADGE": "Performance Analytics",
     "PERF_ANALYTICS_TITLE": "The Safety Evolution",
     "PERF_ANALYTICS_TEXT": "Visualizing the transition from reactive driving to AI-powered proactive protection for drivers and passengers.",
@@ -738,12 +761,10 @@
     "PERF_SUMMARY_PASSENGER_TEXT": "Enhanced by AI Stability",
     "PERF_SUMMARY_DRIVER_TITLE": "Driver Confidence",
     "PERF_SUMMARY_DRIVER_TEXT": "Fatigue Risk Neutralized",
-
     "ROI_TITLE_LINE1": "Return on Investment in",
     "ROI_TITLE_LINE2": "Six to Nine Months",
-    "ROI_TEXT": "Do you want full visibility into critical events, enhanced safety for your drivers and fleet, while reducing the cost and frequency of insurance claims? Discover how the MF2 AI Dash Cam effectively protects your vehicles and optimizes risk management."
+    "ROI_TEXT": "Do you want full visibility into critical events, enhanced safety for your drivers and fleet, while reducing the cost and frequency of insurance claims? Discover how the Dashcam MF2 IA effectively protects your vehicles and optimizes risk management."
   },
-
   "RESELLER": {
     "HERO_BADGE": "integration ecosystem",
     "HERO_TITLE": "Become a",
@@ -786,7 +807,6 @@
     "CTA_HIGHLIGHT": "Reseller Partners.",
     "CTA_BTN": "Get Started"
   },
-
   "PARTNER": {
     "HERO_BADGE": "Integration Ecosystem",
     "HERO_TITLE": "Become our",
@@ -814,7 +834,6 @@
     "CTA_TITLE_2": "our partner",
     "GET_STARTED": "Get Started"
   },
-
   "INSURER": {
     "HERO_BADGE": "integration ecosystem",
     "HERO_TITLE": "Transforming risk",
@@ -885,9 +904,8 @@
     "CTA_SUBTITLE": "Risk Mastery?",
     "CTA_BUTTON": "Become an Insurance Partner"
   },
-
   "LOGISTICS": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_TITLE": "Freight & Delivery",
     "HERO_SUBTITLE": "Solution",
     "CARD_1_TITLE": "Safer Long-Haul Trips",
@@ -946,7 +964,7 @@
     "BENEFIT_4": "3rd Party Support fleet manage software platform"
   },
   "OIL_GAS": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_TITLE": "Hazardous Materials",
     "HERO_SUBTITLE": "Solution",
     "CARD_1_TITLE": "Explosion-Proof Evidence",
@@ -1005,7 +1023,7 @@
     "IMPACT_5": "Well integrated with customers’ FMS, merging it all."
   },
   "TAXI": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_SUBTITLE": "Solution",
     "MARKET_TITLE": "Market Demand &",
     "MARKET_CHALLENGE": "Challenge",
@@ -1067,7 +1085,7 @@
     "BEN_4": "Raise ROI by introducing advertising services"
   },
   "SCHOOL_BUS": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_SUBTITLE": "Solution",
     "CARD_1_TITLE": "Student Safety",
     "CARD_1_DESC": "Cabin and road views document every school trip.",
@@ -1107,7 +1125,7 @@
     "ADV_2_DESC": "Most reliable solution for student-left checking and seamless 3rd party integration."
   },
   "PUBLIC_BUS": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_SUBTITLE": "Solution",
     "CARD_1_TITLE": "Live Cabin Visibility",
     "CARD_1_DESC": "Dispatch sees cabin and road context in real time.",
@@ -1136,7 +1154,7 @@
     "FEAT_3_DESC": "High-bandwidth IP camera support for high-definition cabin and road surveillance."
   },
   "CAR_RENTAL": {
-    "HERO_BADGE": "MF2 AI DASH CAM",
+    "HERO_BADGE": "Dashcam MF2 IA DASH CAM",
     "HERO_SUBTITLE": "Solution",
     "HERO_DESC": "Protect your assets and streamline liability with AI-powered vision and real-time tracking.",
     "CARD_1_TITLE": "Theft & Misuse Protection",
@@ -1188,7 +1206,6 @@
     "BEN_2": "Lower fleet insurance premiums via proven safety tech",
     "BEN_3": "Identify and reward high-value safe drivers"
   },
-
   "COMPANY": {
     "HERO_BADGE": "integration ecosystem",
     "HERO_TITLE": "Fleet & Enterprise",

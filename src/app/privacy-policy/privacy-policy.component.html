@@ -1,0 +1,111 @@
+<div class="bg-slate-50 dark:bg-[#251c2b] min-h-screen text-slate-900 dark:text-white font-base pb-32 transition-colors">
+
+  <header appScrollReveal class="relative pt-40 pb-20 px-6 overflow-hidden">
+    <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[180px] rounded-full pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto relative z-10 space-y-5">
+      <nav class="text-[11px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
+        <a routerLink="/" class="hover:text-cyber-cyan transition-colors">{{ 'NAV.HOME' | translate }}</a>
+        <span class="mx-2">›</span>{{ 'PRIVACY.TITLE' | translate }}
+      </nav>
+      <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
+        {{ 'PRIVACY.EYEBROW' | translate }}
+      </div>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">{{ 'PRIVACY.TITLE' | translate }}</h1>
+      <p class="text-nav-grey text-base md:text-lg leading-relaxed max-w-2xl">{{ 'PRIVACY.INTRO' | translate }}</p>
+    </div>
+  </header>
+
+  <div class="max-w-4xl mx-auto px-6 space-y-12">
+    <p appScrollReveal class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.LEAD' | translate }}</p>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S1_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S1_P1' | translate }}</p>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S1_P2' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-4">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S2_TITLE' | translate }}</h2>
+      <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
+          <div>{{ 'PRIVACY.S2_COL_ORIGIN' | translate }}</div><div class="sm:col-span-2">{{ 'PRIVACY.S2_COL_DATA' | translate }}</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10">
+          <div class="font-semibold">{{ 'PRIVACY.S2_R1_ORIGIN' | translate }}</div><div class="sm:col-span-2 text-nav-grey">{{ 'PRIVACY.S2_R1_DATA' | translate }}</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4">
+          <div class="font-semibold">{{ 'PRIVACY.S2_R2_ORIGIN' | translate }}</div><div class="sm:col-span-2 text-nav-grey">{{ 'PRIVACY.S2_R2_DATA' | translate }}</div>
+        </div>
+      </div>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S2_NOTE' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-4">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S3_TITLE' | translate }}</h2>
+      <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
+          <div>{{ 'PRIVACY.S3_COL_PURPOSE' | translate }}</div><div>{{ 'PRIVACY.S3_COL_BASIS' | translate }}</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10"><div class="font-semibold">{{ 'PRIVACY.S3_R1_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S3_R1_B' | translate }}</div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10"><div class="font-semibold">{{ 'PRIVACY.S3_R2_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S3_R2_B' | translate }}</div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10"><div class="font-semibold">{{ 'PRIVACY.S3_R3_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S3_R3_B' | translate }}</div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4"><div class="font-semibold">{{ 'PRIVACY.S3_R4_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S3_R4_B' | translate }}</div></div>
+      </div>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S4_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S4_BODY' | translate }}</p>
+    </section>
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S5_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S5_BODY' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S6_TITLE' | translate }}</h2>
+      <ul class="list-disc pl-5 space-y-1.5 text-nav-grey text-sm leading-relaxed">
+        <li>{{ 'PRIVACY.S6_I1' | translate }}</li>
+        <li>{{ 'PRIVACY.S6_I2' | translate }}</li>
+        <li>{{ 'PRIVACY.S6_I3' | translate }}</li>
+        <li>{{ 'PRIVACY.S6_I4' | translate }}</li>
+      </ul>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S7_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S7_BODY' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-4">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S8_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">
+        {{ 'PRIVACY.S8_BODY_BEFORE' | translate }}<a routerLink="/cookies" class="text-purple-700 dark:text-cyber-cyan hover:underline">{{ 'PRIVACY.S8_COOKIES_LINK' | translate }}</a>{{ 'PRIVACY.S8_BODY_AFTER' | translate }}
+      </p>
+      <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
+          <div>{{ 'PRIVACY.S8_COL_TYPE' | translate }}</div><div>{{ 'PRIVACY.S8_COL_PURPOSE' | translate }}</div><div>{{ 'PRIVACY.S8_COL_CONSENT' | translate }}</div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10"><div class="font-semibold">{{ 'PRIVACY.S8_R1_T' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S8_R1_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S8_R1_C' | translate }}</div></div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4"><div class="font-semibold">{{ 'PRIVACY.S8_R2_T' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S8_R2_P' | translate }}</div><div class="text-nav-grey">{{ 'PRIVACY.S8_R2_C' | translate }}</div></div>
+      </div>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S8_AFTER' | translate }}</p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S9_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S9_P1' | translate }}</p>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S9_P2' | translate }}</p>
+      <p class="text-nav-grey text-sm leading-relaxed">
+        {{ 'PRIVACY.S9_P3_BEFORE' | translate }}<a href="https://www.cnil.fr" target="_blank" rel="noopener" class="text-purple-700 dark:text-cyber-cyan hover:underline">www.cnil.fr</a>{{ 'PRIVACY.S9_P3_AFTER' | translate }}
+      </p>
+    </section>
+
+    <section appScrollReveal class="space-y-3">
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S10_TITLE' | translate }}</h2>
+      <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S10_BODY' | translate }}</p>
+    </section>
+
+    <p class="text-xs text-nav-grey pt-4 border-t border-slate-200 dark:border-white/10">{{ 'PRIVACY.UPDATED' | translate }}</p>
+  </div>
+</div>

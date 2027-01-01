@@ -169,7 +169,11 @@ body.page-section-scroll .scroll-section {
 .surface-light { background:#FAF9FC !important; color:#1C1530; }
 .surface-light :is(h1,h2,h3,h4,.text-purple-900,.dark\:text-white){ color:#1C1530 !important; }
 .surface-light :is(.text-slate-700,.text-slate-600,.text-slate-500,.dark\:text-nav-grey){ color:#5A5176 !important; }
-.surface-light :is(.text-purple-700,.text-purple-600,.dark\:text-cyber-cyan){ color:#391F5C !important; }
+/* Accents (sur-titres, coches, icônes) : on GARDE le jaune en mode clair (jaune foncé lisible) */
+.surface-light :is(.text-purple-700,.text-purple-600,.dark\:text-cyber-cyan){ color:#B9C22F !important; }
+/* pastilles et bordures d'icônes en teinte lime (au lieu de violet) */
+.surface-light :is(.bg-purple-600\/10,.dark\:bg-cyber-cyan\/10){ background:rgba(210,219,78,.16) !important; }
+.surface-light :is(.border-purple-600\/40,.dark\:border-cyber-cyan\/40){ border-color:rgba(185,194,47,.45) !important; }
 .surface-light :is(.bg-white,.dark\:bg-\[\#160C26\],.dark\:bg-white\/5,.dark\:bg-white\/\[0\.03\],.dark\:bg-white\/\[0\.02\]){ background:#ffffff !important; }
 .surface-light :is(.border-slate-200,.border-slate-300,.dark\:border-white\/10,.dark\:border-white\/5){ border-color:rgba(22,12,38,.10) !important; }
 

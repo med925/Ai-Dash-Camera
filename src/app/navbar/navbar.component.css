@@ -1,0 +1,47 @@
+/* En-tête "toujours en opposé" : son apparence est pilotée par la classe
+   posée sur l'hôte (hdr-dark / hdr-light) par le composant, selon la surface
+   de la section située juste en dessous — indépendamment du thème global. */
+
+.hdr {
+  border-bottom: 1px solid var(--hborder, rgba(22, 12, 38, .10));
+  background: var(--hbg, rgba(250, 249, 252, .97));
+}
+
+/* en-tête SOMBRE (au-dessus d'une section claire) */
+:host(.hdr-dark) {
+  --hbg: rgba(22, 12, 38, .90);
+  --hborder: rgba(210, 219, 78, .20);
+  --htext: #ffffff;
+  --hsoft: #C9BEE1;
+}
+
+/* en-tête CLAIR (au-dessus d'une section sombre) */
+:host(.hdr-light) {
+  --hbg: rgba(250, 249, 252, .97);
+  --hborder: rgba(22, 12, 38, .10);
+  --htext: #1C1530;
+  --hsoft: #4A4166;
+}
+
+/* liens du menu */
+.navlink { color: var(--hsoft); }
+.navlink:hover { color: var(--htext); }
+
+/* boutons de contrôle (thème, langue, LinkedIn) */
+.ctrl-btn {
+  border: 1px solid rgba(210, 219, 78, .40);
+  color: var(--htext);
+}
+.ctrl-btn:hover {
+  border-color: #D2DB4E;
+  color: #B9C22F;
+}
+
+/* logo selon le mode de l'en-tête */
+:host(.hdr-dark) .logo-white { display: block; }
+:host(.hdr-dark) .logo-dark  { display: none; }
+:host(.hdr-light) .logo-white { display: none; }
+:host(.hdr-light) .logo-dark  { display: block; }
+/* défaut avant calcul : logo sombre */
+.logo-white { display: none; }
+.logo-dark  { display: block; }

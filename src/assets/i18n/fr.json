@@ -1012,7 +1012,9 @@
     "CTA_TITLE": "Prêt à transformer votre",
     "CTA_SUBTITLE": "Mastery du Risque ?",
     "CTA_BUTTON": "Devenir Partenaire Assureur",
-    "RISK_STRATEGIC_EYEBROW": "Avantage stratégique"
+    "RISK_STRATEGIC_EYEBROW": "Avantage stratégique",
+    "ACTUARIAL_EYEBROW": "Valeur assurantielle",
+    "ACTUARIAL_INTRO": "Le scoring comportemental et les données exploitables transforment la tarification, réduisent la fraude et améliorent la maîtrise du ratio combiné."
   },
   "LOGISTICS": {
     "HERO_BADGE": "Dashcam MF2 IA DASH CAM",

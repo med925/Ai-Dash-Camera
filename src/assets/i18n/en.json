@@ -1012,7 +1012,9 @@
     "CTA_TITLE": "Ready to transform your",
     "CTA_SUBTITLE": "Risk Mastery?",
     "CTA_BUTTON": "Become an Insurance Partner",
-    "RISK_STRATEGIC_EYEBROW": "Strategic advantage"
+    "RISK_STRATEGIC_EYEBROW": "Strategic advantage",
+    "ACTUARIAL_EYEBROW": "Actuarial value",
+    "ACTUARIAL_INTRO": "Behavioural scoring and actionable data reshape pricing, cut fraud and improve combined-ratio control."
   },
   "LOGISTICS": {
     "HERO_BADGE": "Dashcam MF2 IA DASH CAM",

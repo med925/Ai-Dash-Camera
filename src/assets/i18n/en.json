@@ -443,7 +443,7 @@
     "HERO_CTA_SOLUTIONS": "Our solutions by sector",
     "HERO_REALTIME": "Real-time analysis",
     "TRUST_1_NUM": "5-in-1",
-    "TRUST_1_LBL": "ADAS · DMS · Night vision · Geoloc · Scoring",
+    "TRUST_1_LBL": "ADAS / DMS · Night vision · Coaching · Scoring · Geoloc",
     "TRUST_2_NUM": "Edge AI",
     "TRUST_2_LBL": "On-board processing",
     "TRUST_3_NUM": "Reims",
@@ -472,7 +472,17 @@
     "CMP_B3_T": "Encryption",
     "CMP_B3_D": "AES-encrypted SD card",
     "CMP_B4_T": "Privacy mode",
-    "CMP_B4_D": "Dedicated mandate mode"
+    "CMP_B4_D": "Dedicated mandate mode",
+    "HS1_T": "See the road, understand driving,",
+    "HS1_A": "master the risk.",
+    "HS2_T": "See the road,",
+    "HS2_A": "anticipate the danger.",
+    "HS3_T": "Master the risk",
+    "HS3_A": "and your costs.",
+    "HS4_T": "Data that",
+    "HS4_A": "drives decisions.",
+    "HS5_T": "One embedded AI,",
+    "HS5_A": "for all your businesses."
   },
   "CONTACT": {
     "NEED_HELP": "Need Our",

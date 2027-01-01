@@ -443,7 +443,7 @@
     "HERO_CTA_SOLUTIONS": "Nos solutions par secteur",
     "HERO_REALTIME": "Analyse en temps réel",
     "TRUST_1_NUM": "5-en-1",
-    "TRUST_1_LBL": "ADAS · DMS · Vision nocturne · Géoloc · Scoring",
+    "TRUST_1_LBL": "ADAS / DMS · Vision nocturne · Coaching · Scoring · Géoloc",
     "TRUST_2_NUM": "Edge IA",
     "TRUST_2_LBL": "Traitement à bord",
     "TRUST_3_NUM": "Reims",
@@ -472,7 +472,17 @@
     "CMP_B3_T": "Chiffrement",
     "CMP_B3_D": "Carte SD chiffrée AES",
     "CMP_B4_T": "Mode vie privée",
-    "CMP_B4_D": "Mode mandat dédié"
+    "CMP_B4_D": "Mode mandat dédié",
+    "HS1_T": "Voir la route, comprendre la conduite,",
+    "HS1_A": "maîtriser le risque.",
+    "HS2_T": "Voir la route,",
+    "HS2_A": "anticiper le danger.",
+    "HS3_T": "Maîtrisez le risque",
+    "HS3_A": "et vos coûts.",
+    "HS4_T": "Des données",
+    "HS4_A": "qui font décider.",
+    "HS5_T": "Une seule IA embarquée,",
+    "HS5_A": "tous vos métiers."
   },
   "CONTACT": {
     "NEED_HELP": "Parlons de votre",

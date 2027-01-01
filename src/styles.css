@@ -162,7 +162,7 @@ body.page-section-scroll .scroll-section {
 .surface-dark :is(h1,h2,h3,h4,.text-purple-900,.text-slate-900,.text-slate-800,.dark\:text-white){ color:#ffffff !important; }
 .surface-dark :is(.text-slate-700,.text-slate-600,.text-slate-500,.text-purple-700,.dark\:text-nav-grey){ color:#B6ABCF !important; }
 .surface-dark :is(.text-purple-600){ color:#D2DB4E !important; }
-.surface-dark :is(.bg-white,.bg-slate-50,.bg-slate-100,.dark\:bg-\[\#251c2b\]){ background:rgba(255,255,255,.05) !important; }
+.surface-dark :is(.bg-white,.bg-white\/60,.bg-white\/70,.bg-white\/80,.bg-white\/90,.bg-white\/5,.bg-white\/10,.bg-white\/\[0\.03\],.bg-white\/\[0\.02\],.bg-white\/\[0\.04\],.bg-slate-50,.bg-slate-100,.bg-slate-50\/80,.dark\:bg-\[\#251c2b\]){ background:rgba(255,255,255,.05) !important; }
 .surface-dark :is(.border-slate-200,.border-slate-300,.border-slate-400,.dark\:border-white\/10,.dark\:border-white\/5){ border-color:rgba(255,255,255,.12) !important; }
 
 /* --- Surface CLAIRE --- */

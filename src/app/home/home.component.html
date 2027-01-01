@@ -320,7 +320,8 @@
 
       <!-- Title & subtitle -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white" [innerHTML]="('INSURER.RISK_STRATEGIC_TITLE' | translate) | bicolorize"></h2>
+        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'INSURER.RISK_STRATEGIC_EYEBROW' | translate }}</span>
+        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('INSURER.RISK_STRATEGIC_TITLE' | translate) | bicolorize"></h2>
         <p class="text-slate-600 dark:text-nav-grey text-sm md:text-base leading-relaxed">
           {{ 'INSURER.HERO_SUBTITLE' | translate }}
         </p>
@@ -354,41 +355,36 @@
         </div>
       </div>
 
-      <!-- 3-column governance / compliance / ESG -->
+      <!-- 3 colonnes : gouvernance / conformité / ESG -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        <!-- Gouvernance du risque -->
-        <div class="p-8 rounded-[32px] bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10">
-          <h3 class="text-sm font-cyber text-cyber-cyan uppercase tracking-[0.3em] mb-4">
-            {{ 'INSURER.RISK_GOVERNANCE_TITLE' | translate }}
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
-            <li>{{ 'INSURER.RISK_GOVERNANCE_L1' | translate }}</li>
-            <li>{{ 'INSURER.RISK_GOVERNANCE_L2' | translate }}</li>
-            <li>{{ 'INSURER.RISK_GOVERNANCE_L3' | translate }}</li>
+
+        <div class="p-8 rounded-[32px] bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-5">▤</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-4">{{ 'INSURER.RISK_GOVERNANCE_TITLE' | translate }}</h3>
+          <ul class="space-y-3 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.RISK_GOVERNANCE_L1' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.RISK_GOVERNANCE_L2' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.RISK_GOVERNANCE_L3' | translate }}</span></li>
           </ul>
         </div>
 
-        <!-- Conformité européenne intégrée -->
-        <div class="p-8 rounded-[32px] bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10">
-          <h3 class="text-sm font-cyber text-cyber-cyan uppercase tracking-[0.3em] mb-4">
-            {{ 'INSURER.EU_COMPLIANCE_TITLE' | translate }}
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
-            <li>{{ 'INSURER.EU_COMPLIANCE_L1' | translate }}</li>
-            <li>{{ 'INSURER.EU_COMPLIANCE_L2' | translate }}</li>
-            <li>{{ 'INSURER.EU_COMPLIANCE_L3' | translate }}</li>
+        <div class="p-8 rounded-[32px] bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-5">⚿</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-4">{{ 'INSURER.EU_COMPLIANCE_TITLE' | translate }}</h3>
+          <ul class="space-y-3 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.EU_COMPLIANCE_L1' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.EU_COMPLIANCE_L2' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.EU_COMPLIANCE_L3' | translate }}</span></li>
           </ul>
         </div>
 
-        <!-- Impact ESG -->
-        <div class="p-8 rounded-[32px] bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10">
-          <h3 class="text-sm font-cyber text-cyber-cyan uppercase tracking-[0.3em] mb-4">
-            {{ 'INSURER.ESG_IMPACT_TITLE' | translate }}
-          </h3>
-          <ul class="space-y-2 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
-            <li>{{ 'INSURER.ESG_IMPACT_L1' | translate }}</li>
-            <li>{{ 'INSURER.ESG_IMPACT_L2' | translate }}</li>
-            <li>{{ 'INSURER.ESG_IMPACT_L3' | translate }}</li>
+        <div class="p-8 rounded-[32px] bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-5">◍</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-4">{{ 'INSURER.ESG_IMPACT_TITLE' | translate }}</h3>
+          <ul class="space-y-3 text-sm text-slate-600 dark:text-nav-grey leading-relaxed">
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.ESG_IMPACT_L1' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.ESG_IMPACT_L2' | translate }}</span></li>
+            <li class="flex gap-2"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'INSURER.ESG_IMPACT_L3' | translate }}</span></li>
           </ul>
         </div>
       </div>

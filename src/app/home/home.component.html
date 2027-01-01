@@ -259,114 +259,57 @@
 
     <div class="max-w-7xl mx-auto relative z-10">
       
-      <!-- Section Title -->
-      <div class="mb-24">
-        <div class="flex items-center space-x-4 mb-4">
-          <div class="h-[1px] w-12 bg-cyber-cyan"></div>
-          <span class="text-[10px] font-cyber text-purple-600 dark:text-cyber-cyan uppercase tracking-[0.6em] font-bold">{{ 'HOME.FUTURE_PROOF_TECH' | translate }}</span>
+      <!-- En-tête : sur-titre + titre + intro -->
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="flex items-center justify-center space-x-4 mb-4">
+          <div class="h-[1px] w-10 bg-cyber-cyan"></div>
+          <span class="text-[10px] font-cyber text-purple-600 dark:text-cyber-cyan uppercase tracking-[0.4em] font-bold">{{ 'HOME.FUTURE_PROOF_TECH' | translate }}</span>
+          <div class="h-[1px] w-10 bg-cyber-cyan"></div>
         </div>
-        <h2 class="text-5xl md:text-5xl font-cyber font-extrabold uppercase tracking-tighter leading-none text-purple-900 dark:text-white">
-          {{ 'HOME.CORE_INNOVATION_PREFIX' | translate }} <br><span class="text-purple-600 dark:text-cyber-cyan italic">{{ 'HOME.CORE_INNOVATION' | translate }}</span>
+        <h2 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white">
+          {{ 'HOME.CORE_INNOVATION_PREFIX' | translate }} <span class="text-purple-600 dark:text-cyber-cyan">{{ 'HOME.CORE_INNOVATION' | translate }}</span>
         </h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base leading-relaxed">{{ 'HOME.INNOVATION_QUOTE' | translate }}</p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
-        
-        <!-- Left side: The Dissected Feature List -->
-        <div class="space-y-16">
-          
-          <!-- Tech Item 1 -->
-          <div class="group relative p-6 pl-10 rounded-2xl border border-slate-300 dark:border-white/10 border-l-4 border-l-cyber-cyan/50 dark:border-l-cyber-cyan/50 bg-slate-200/50 dark:bg-white/[0.02] hover:border-cyber-cyan/40 transition-colors duration-500 shadow-sm">
-            <div class="absolute top-6 left-3 w-2 h-2 bg-slate-400 dark:bg-white group-hover:bg-cyber-cyan rounded-full transition-colors shadow-[0_0_10px_#D2DB4E]"></div>
-            <span class="text-[9px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-widest mb-2 block opacity-50">{{ 'HOME.TECH_STACK_01' | translate }}</span>
-            <h4 class="text-xl font-cyber font-bold uppercase text-purple-900 dark:text-white mb-4 group-hover:text-cyber-cyan transition-colors">{{ 'HOME.LOCAL_EDGE_PROCESSING' | translate }}</h4>
-            <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed max-w-md font-light">
-              {{ 'HOME.LOCAL_EDGE_DESC' | translate }}
-            </p>
-          </div>
+      <!-- 4 cartes -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-          <!-- Tech Item 2 -->
-          <div class="group relative p-6 pl-10 rounded-2xl border border-slate-300 dark:border-white/10 border-l-4 border-l-cyber-cyan/50 dark:border-l-cyber-cyan/50 bg-slate-200/50 dark:bg-white/[0.02] hover:border-cyber-cyan/40 transition-colors duration-500 shadow-sm">
-              <div class="absolute top-6 left-3 w-2 h-2 bg-slate-400 dark:bg-white group-hover:bg-cyber-cyan rounded-full transition-colors shadow-[0_0_10px_#D2DB4E]"></div>
-              <span class="text-[9px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-widest mb-2 block opacity-50">{{ 'HOME.TECH_STACK_02' | translate }}</span>
-              <h4 class="text-xl font-cyber font-bold uppercase text-purple-900 dark:text-white mb-4 group-hover:text-cyber-cyan transition-colors">{{ 'HOME.OTA_EVOLUTION' | translate }}</h4>
-              <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed max-w-md font-light">
-                {{ 'HOME.OTA_EVOLUTION_DESC' | translate }}
-              </p>
-          </div>
-
-          <!-- Tech Item 3 -->
-          <div class="group relative p-6 pl-10 rounded-2xl border border-slate-300 dark:border-white/10 border-l-4 border-l-cyber-cyan/50 dark:border-l-cyber-cyan/50 bg-slate-200/50 dark:bg-white/[0.02] hover:border-cyber-cyan/40 transition-colors duration-500 shadow-sm">
-              <div class="absolute top-6 left-3 w-2 h-2 bg-slate-400 dark:bg-white group-hover:bg-cyber-cyan rounded-full transition-colors shadow-[0_0_10px_#D2DB4E]"></div>
-              <span class="text-[9px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-widest mb-2 block opacity-50">{{ 'HOME.TECH_STACK_03' | translate }}</span>
-              <h4 class="text-xl font-cyber font-bold uppercase text-purple-900 dark:text-white mb-4 group-hover:text-cyber-cyan transition-colors">{{ 'HOME.SENSOR_FUSION' | translate }}</h4>
-              <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed max-w-md font-light">
-                {{ 'HOME.SENSOR_FUSION_DESC' | translate }}
-              </p>
-          </div>
-
-          <!-- Tech Item 4 -->
-          <div class="group relative p-6 pl-10 rounded-2xl border border-slate-300 dark:border-white/10 border-l-4 border-l-cyber-cyan/50 dark:border-l-cyber-cyan/50 bg-slate-200/50 dark:bg-white/[0.02] hover:border-cyber-cyan/40 transition-colors duration-500 shadow-sm">
-              <div class="absolute top-6 left-3 w-2 h-2 bg-slate-400 dark:bg-white group-hover:bg-cyber-cyan rounded-full transition-colors shadow-[0_0_10px_#D2DB4E]"></div>
-              <span class="text-[9px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-widest mb-2 block opacity-50">{{ 'HOME.TECH_STACK_04' | translate }}</span>
-              <h4 class="text-xl font-cyber font-bold uppercase text-purple-900 dark:text-white mb-4 group-hover:text-cyber-cyan transition-colors">{{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY' | translate }}</h4>
-              <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed max-w-md font-light">
-                {{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY_DESC' | translate }}
-              </p>
-          </div>
-
+        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">◉</div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_01' | translate }}</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.LOCAL_EDGE_PROCESSING' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.LOCAL_EDGE_DESC' | translate }}</p>
         </div>
 
-        <!-- Right side: Technical Visual Representation -->
-        <div class="relative mt-10 lg:mt-0">
-          <div class="absolute -inset-10 bg-cyber-cyan/10 blur-[100px] rounded-full animate-pulse"></div>
-          
-          <!-- Blueprint Card -->
-          <div class="relative p-3 bg-slate-200/80 dark:bg-black/30 rounded-[40px] border border-slate-200 dark:border-white/10 overflow-hidden group transition-colors">
-            <!-- Glass Overlay -->
-            <div class="absolute inset-0 bg-gradient-to-br from-cyber-cyan/5 to-transparent"></div>
-            
-            <div class="relative p-10 md:p-14 space-y-10">
-              <div class="flex justify-between items-start">
-                <div class="w-16 h-16 rounded-2xl bg-cyber-cyan/10 border border-cyber-cyan/20 flex items-center justify-center text-cyber-cyan">
-                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
-                </div>
-                <div class="text-right">
-                    <div class="text-[10px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-widest">{{ 'HOME.HARDWARE_ID' | translate }}</div>
-                    <div class="text-xs font-bold text-purple-900 dark:text-white uppercase">DASHCAM MF2 IA</div>
-                </div>
-              </div>
-
-              <div class="space-y-4">
-                <div class="h-1 w-full bg-slate-300 dark:bg-white/5 rounded-full overflow-hidden">
-                    <div class="h-full bg-cyber-cyan w-[90%] shadow-[0_0_10px_#D2DB4E] animate-[loading_3s_infinite]"></div>
-                </div>
-                <div class="flex justify-between text-[9px] font-cyber text-slate-500 dark:text-nav-grey uppercase tracking-[0.2em]">
-                    <span>{{ 'HOME.SYSTEM_RELIABILITY' | translate }}</span>
-                    <span class="text-cyber-cyan italic">{{ 'HOME.OPTIMIZED' | translate }}</span>
-                </div>
-              </div>
-
-              <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed italic">
-                {{ 'HOME.INNOVATION_QUOTE' | translate }}
-              </p>
-
-              <div class="pt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div class="p-4 rounded-2xl bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/5 text-center transition-colors">
-                      <div class="text-sm sm:text-base lg:text-lg font-cyber font-bold text-purple-900 dark:text-white tracking-tight sm:tracking-widest break-words leading-snug">
-                        {{ 'HOME.DRIVING_QUALITY_TITLE' | translate }}
-                      </div>
-                  </div>
-                  <div class="p-4 rounded-2xl bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/5 text-center transition-colors">
-                      <div class="text-sm sm:text-base lg:text-lg font-cyber font-bold text-purple-900 dark:text-white tracking-tight sm:tracking-widest break-words leading-snug">
-                        {{ 'HOME.SAFETY_SCORING_COACHING_TITLE' | translate }}
-                      </div>
-                  </div>
-              </div>
-            </div>
-          </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">⚠</div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_02' | translate }}</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.OTA_EVOLUTION' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.OTA_EVOLUTION_DESC' | translate }}</p>
         </div>
 
+        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">◈</div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_03' | translate }}</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.SENSOR_FUSION' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.SENSOR_FUSION_DESC' | translate }}</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
+          <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">✓</div>
+          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_04' | translate }}</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY_DESC' | translate }}</p>
+        </div>
+
+      </div>
+
+      <!-- Ligne de stats -->
+      <div class="mt-12 flex flex-wrap justify-center items-center gap-x-10 gap-y-3 text-center font-mono text-sm text-slate-600 dark:text-nav-grey">
+        <span class="inline-flex items-baseline gap-2"><b class="font-cyber text-cyber-cyan text-xl">99 %</b> {{ 'HOME.SYSTEM_RELIABILITY' | translate }}</span>
+        <span class="hidden sm:inline opacity-40">·</span>
+        <span class="inline-flex items-baseline gap-2">{{ 'HOME.DRIVING_QUALITY_TITLE' | translate }} — <b class="font-cyber text-cyber-cyan">{{ 'HOME.SAFETY_SCORING_COACHING_TITLE' | translate }}</b></span>
       </div>
     </div>
   </section>

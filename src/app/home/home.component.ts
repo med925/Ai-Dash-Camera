@@ -13,31 +13,13 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   displayCount: number = 40000;
 
+  // Carrousel visuel du hero (titre fixe à droite) — 5 visuels
   carouselImages = [
-    {
-      url: 'assets/hero-adas-street.jpg',
-      alt: 'Détection ADAS en temps réel : piétons, véhicules et franchissement de ligne',
-      titleKey: 'HOME.SAFETY_SLIDE_1_TITLE',
-      textKey: 'HOME.SAFETY_SLIDE_1_TEXT'
-    },
-    {
-      url: 'assets/hero-driver.jpg',
-      alt: 'Conducteur équipé de la dashcam IA MF2 (mode boîte noire, conforme RGPD)',
-      titleKey: 'HOME.SAFETY_SLIDE_2_TITLE',
-      textKey: 'HOME.SAFETY_SLIDE_2_TEXT'
-    },
-    {
-      url: 'assets/hero-insurance.jpg',
-      alt: 'Données exploitables pour flottes et assureurs : scoring et analyse du risque',
-      titleKey: 'HOME.SAFETY_SLIDE_3_TITLE',
-      textKey: 'HOME.SAFETY_SLIDE_3_TEXT'
-    },
-    {
-      url: 'assets/hero-fleet-cabin.jpg',
-      alt: 'Une seule IA embarquée pour tous les métiers de la mobilité',
-      titleKey: 'HOME.SAFETY_SLIDE_4_TITLE',
-      textKey: 'HOME.SAFETY_SLIDE_4_TEXT'
-    },
+    { url: 'assets/hero-fleet-cabin.jpg',    alt: 'Vue cabine d\u2019une flotte connect\u00e9e \u00e9quip\u00e9e de la MF2' },
+    { url: 'assets/hero-fleet-road.jpg',     alt: 'Flotte de v\u00e9hicules utilitaires et poids lourd sur autoroute' },
+    { url: 'assets/hero-adas-night.jpg',     alt: 'D\u00e9tection ADAS de nuit par la MF2 : tramway, voiture et pi\u00e9tons' },
+    { url: 'assets/hero-driver-pro.jpg',     alt: 'Conducteur professionnel \u00e9quip\u00e9 de la dashcam MF2' },
+    { url: 'assets/hero-insurance-dash.jpg', alt: 'Analyse du risque flotte pour les assureurs' },
   ];
 
   get currentSlide() {
@@ -66,19 +48,10 @@ export class HomeComponent implements OnInit, OnDestroy {
       if (!this.isCarouselPaused) {
         this.currentImageIndex = (this.currentImageIndex + 1) % this.carouselImages.length;
       }
-    }, 3000);
+    }, 5000);
   }
 
-  pauseCarousel() {
-    this.isCarouselPaused = true;
-  }
-
-  resumeCarousel() {
-    this.isCarouselPaused = false;
-  }
-
-  nextSlide() {
-    this.currentImageIndex = (this.currentImageIndex + 1) % this.carouselImages.length;
-  }
-
+  pauseCarousel() { this.isCarouselPaused = true; }
+  resumeCarousel() { this.isCarouselPaused = false; }
+  nextSlide() { this.currentImageIndex = (this.currentImageIndex + 1) % this.carouselImages.length; }
 }

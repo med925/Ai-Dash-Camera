@@ -1,5 +1,33 @@
 <div class="bg-slate-50 dark:bg-[#251c2b] min-h-screen text-slate-900 dark:text-white font-base selection:bg-cyber-cyan selection:text-black pb-32 transition-colors">
 
+  <!-- CARROUSEL PRODUIT (ADAS / DMS / télématique) -->
+  <section class="pt-28 pb-4 px-6 lg:px-20">
+    <div class="max-w-5xl mx-auto" (mouseenter)="carPause()" (mouseleave)="carResume()">
+      <div class="relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-2xl aspect-video">
+        <div *ngFor="let s of carSlides; let i = index"
+             class="absolute inset-0 transition-opacity duration-500"
+             [class.opacity-0]="i !== carIndex" [class.opacity-100]="i === carIndex"
+             [class.pointer-events-none]="i !== carIndex">
+          <img [src]="s.url" [alt]="s.alt" class="w-full h-full object-cover">
+        </div>
+        <button (click)="carGo(carIndex-1)" aria-label="Précédent"
+                class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full border border-white/35 bg-black/45 backdrop-blur text-white text-2xl flex items-center justify-center hover:border-cyber-cyan hover:text-cyber-cyan transition-colors">‹</button>
+        <button (click)="carGo(carIndex+1)" aria-label="Suivant"
+                class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full border border-white/35 bg-black/45 backdrop-blur text-white text-2xl flex items-center justify-center hover:border-cyber-cyan hover:text-cyber-cyan transition-colors">›</button>
+      </div>
+      <div class="text-center mt-5 min-h-[72px]">
+        <div class="text-[11px] font-mono uppercase tracking-[0.14em] text-purple-600 dark:text-cyber-cyan">{{ carSlides[carIndex].kKey | translate }}</div>
+        <div class="font-cyber font-bold text-lg md:text-xl text-purple-900 dark:text-white mt-1">{{ carSlides[carIndex].tKey | translate }}</div>
+        <div class="text-sm text-slate-600 dark:text-nav-grey max-w-xl mx-auto mt-1">{{ carSlides[carIndex].dKey | translate }}</div>
+      </div>
+      <div class="flex justify-center gap-2.5 mt-4">
+        <button *ngFor="let s of carSlides; let i = index" (click)="carGo(i)" aria-label="Visuel"
+                class="w-2.5 h-2.5 rounded-full transition-all"
+                [ngClass]="i === carIndex ? 'bg-cyber-cyan' : 'bg-slate-400/50'"></button>
+      </div>
+    </div>
+  </section>
+
   <section appScrollReveal class="scroll-section relative min-h-screen flex flex-col justify-center pt-20 pb-10 overflow-hidden px-6 lg:px-20">
   
   <div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[150px] rounded-full pointer-events-none animate-pulse"></div>

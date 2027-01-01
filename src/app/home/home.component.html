@@ -7,63 +7,45 @@
   <div class="absolute bottom-[20%] right-[-10%] w-[500px] h-[500px] bg-purple-500/5 blur-[150px] rounded-full"></div>
 
   <div class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center z-10">
-    
-    <!-- Left Content -->
-    <div class="space-y-8">
-      <div class="badge-header-style inline-flex items-center space-x-2 px-3 py-1 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/50 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">
-        <span class="relative flex h-2 w-2 mr-2">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-cyan opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-cyan"></span>
-        </span>
-        {{ 'HOME.HERO_BADGE' | translate }}
-      </div>
-      
-      <ng-container *ngFor="let image of carouselImages; let i = index">
-        <div *ngIf="i === currentImageIndex" class="space-y-4">
-          <h4 class="text-4xl md:text-5xl font-cyber font-extrabold leading-[1.1] tracking-tight text-purple-900 dark:text-white slide-text-title">
-            <span class="text-purple-600 dark:text-cyber-cyan">
-              {{ image.titleKey | translate }}
-            </span>
-          </h4>
-          <p class="text-slate-600 dark:text-nav-grey text-sm max-w-lg leading-relaxed border-l-2 border-cyber-cyan pl-6 slide-text-body">
-            {{ image.textKey | translate }}
-          </p>
-        </div>
-      </ng-container>
 
-      <button routerLink="/contact" class="group relative px-8 py-4 bg-cyber-cyan text-black font-bold font-cyber uppercase tracking-widest rounded-xl shadow-[0_0_30px_rgba(0,255,194,0.3)] hover:scale-105 transition-all">
-        {{ 'HOME.REQUEST_INFO' | translate }}
-        <span class="ml-2 inline-block group-hover:translate-x-1 transition-transform">→</span>
-      </button>
-    </div>
-
-    <!-- Right Content: Minimalistic Carousel -->
-    <div class="relative mt-10 lg:mt-0 lg:block">
-      <!-- Image Wrapper -->
-      <div
-        class="relative rounded-3xl border border-slate-200 dark:border-white/10 overflow-hidden shadow-2xl cursor-pointer"
-        (mouseenter)="pauseCarousel()"
-        (mouseleave)="resumeCarousel()"
-        (click)="nextSlide()"
-      >
-        <div class="flex transition-transform duration-700 ease-in-out h-[400px]" 
+    <!-- Left: Carrousel visuel -->
+    <div class="relative order-2 lg:order-1">
+      <div class="relative rounded-3xl border border-cyber-cyan/25 overflow-hidden shadow-2xl cursor-pointer"
+           (mouseenter)="pauseCarousel()" (mouseleave)="resumeCarousel()" (click)="nextSlide()">
+        <span class="absolute top-4 left-4 z-10 text-[10px] font-mono uppercase tracking-[0.15em] text-cyber-cyan bg-black/45 backdrop-blur px-2.5 py-1 rounded">MF2 · VISION IA</span>
+        <div class="flex transition-transform duration-700 ease-in-out h-[400px]"
              [style.transform]="'translateX(-' + (currentImageIndex * 100) + '%)'">
           <div class="min-w-full h-full" *ngFor="let image of carouselImages">
-            <img 
-              [src]="image.url" 
-              [alt]="image.alt" 
-              class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000">
-           </div>
+            <img [src]="image.url" [alt]="image.alt" class="w-full h-full object-cover">
+          </div>
         </div>
+        <span class="absolute bottom-4 right-4 z-10 inline-flex items-center gap-2 text-[11px] font-mono text-white bg-black/45 backdrop-blur px-3 py-1.5 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyber-cyan"></span>{{ 'HOME.HERO_REALTIME' | translate }}
+        </span>
       </div>
-
-      <!-- Minimalistic Bar Indicators (Under the image) -->
-      <div class="mt-8 flex justify-center items-center space-x-3">
-        <button *ngFor="let image of carouselImages; let i = index" 
+      <div class="mt-6 flex justify-center items-center space-x-3">
+        <button *ngFor="let image of carouselImages; let i = index"
                 (click)="currentImageIndex = i"
                 class="indicator-bar"
-                [class.active]="i === currentImageIndex">
-        </button>
+                [class.active]="i === currentImageIndex"></button>
+      </div>
+    </div>
+
+    <!-- Right: Texte -->
+    <div class="space-y-7 order-1 lg:order-2">
+      <div class="text-[10px] font-mono uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.HERO_EYEBROW' | translate }}</div>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-cyber font-extrabold leading-[1.05] tracking-tight text-purple-900 dark:text-white">
+        {{ 'HOME.HERO_TITLE_1' | translate }}<br>{{ 'HOME.HERO_TITLE_2' | translate }}<br><span class="text-cyber-cyan">{{ 'HOME.HERO_TITLE_3' | translate }}</span>
+      </h1>
+      <p class="text-slate-600 dark:text-nav-grey text-base leading-relaxed max-w-lg">{{ 'HOME.HERO_LEAD' | translate }}</p>
+      <div class="flex flex-wrap gap-4">
+        <button routerLink="/mf2" class="px-7 py-3.5 bg-cyber-cyan text-black font-bold font-cyber uppercase tracking-widest rounded-xl hover:scale-105 transition-all">{{ 'HOME.HERO_CTA_DISCOVER' | translate }}</button>
+        <button routerLink="/solutions" class="px-7 py-3.5 border border-slate-300 dark:border-white/20 text-purple-900 dark:text-white font-bold font-cyber uppercase tracking-widest rounded-xl hover:border-cyber-cyan hover:text-purple-700 dark:hover:text-cyber-cyan transition-all">{{ 'HOME.HERO_CTA_SOLUTIONS' | translate }}</button>
+      </div>
+      <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-200 dark:border-white/10 max-w-lg">
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_1_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_1_LBL' | translate }}</div></div>
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_2_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_2_LBL' | translate }}</div></div>
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_3_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_3_LBL' | translate }}</div></div>
       </div>
     </div>
 

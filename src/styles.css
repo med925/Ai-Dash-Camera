@@ -182,3 +182,12 @@ body.page-section-scroll .scroll-section {
 .surface-light :is(.text-cyber-cyan){ color:#B9C22F !important; }
 /* Aucune ombre/lueur sur le texte ou les SVG jaunes, partout */
 .text-cyber-cyan, .text-cyber-cyan svg, svg.text-cyber-cyan { text-shadow:none !important; filter:none !important; }
+
+/* ===== Mini-graphique "évolution de la sécurité" ===== */
+.evo-chart svg{width:100%;height:auto;display:block;overflow:visible}
+.evo-axis{stroke:rgba(120,110,150,.35);stroke-width:1;stroke-dasharray:4 5}
+.evo-ln{fill:none;stroke:#D2DB4E;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.evo-area{fill:#D2DB4E;opacity:.14}
+.evo-dot{fill:#FAF9FC;stroke:#D2DB4E;stroke-width:3}
+.surface-dark .evo-dot{fill:#160C26}
+.surface-light .evo-dot{fill:#FAF9FC}

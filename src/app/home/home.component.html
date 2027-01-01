@@ -177,27 +177,39 @@
 
       </div>
 
-      <!-- 4 autres -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- 4 autres activités (avec image + contenu) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-        <div [routerLink]="['/taxis']" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
-          <h4 class="font-cyber font-bold text-sm text-purple-900 dark:text-white mb-1">{{ 'SECTORS.TAXIS.LABEL' | translate }}</h4>
-          <p class="text-slate-500 dark:text-nav-grey text-[12px] leading-snug">{{ 'SECTORS.TAXIS.DESC' | translate }}</p>
+        <div [routerLink]="['/taxis']" class="group cursor-pointer rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 overflow-hidden hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
+          <div class="h-36 overflow-hidden"><img src="assets/taxi-rank.jpg" [alt]="'SECTORS.TAXIS.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.TAXIS.LABEL' | translate }}</h4>
+            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.TAXIS.CARD' | translate }}</p>
+          </div>
         </div>
 
-        <div [routerLink]="['/transport']" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
-          <h4 class="font-cyber font-bold text-sm text-purple-900 dark:text-white mb-1">{{ 'SECTORS.TRANSPORT.LABEL' | translate }}</h4>
-          <p class="text-slate-500 dark:text-nav-grey text-[12px] leading-snug">{{ 'SECTORS.TRANSPORT.DESC' | translate }}</p>
+        <div [routerLink]="['/transport']" class="group cursor-pointer rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 overflow-hidden hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
+          <div class="h-36 overflow-hidden"><img src="assets/transit-bus-city.jpg" [alt]="'SECTORS.TRANSPORT.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.TRANSPORT.LABEL' | translate }}</h4>
+            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.TRANSPORT.CARD' | translate }}</p>
+          </div>
         </div>
 
-        <div [routerLink]="['/adr']" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
-          <h4 class="font-cyber font-bold text-sm text-purple-900 dark:text-white mb-1">{{ 'SECTORS.ADR.LABEL' | translate }}</h4>
-          <p class="text-slate-500 dark:text-nav-grey text-[12px] leading-snug">{{ 'SECTORS.ADR.DESC' | translate }}</p>
+        <div [routerLink]="['/adr']" class="group cursor-pointer rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 overflow-hidden hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
+          <div class="h-36 overflow-hidden"><img src="assets/adr-tanker.jpg" [alt]="'SECTORS.ADR.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.ADR.LABEL' | translate }}</h4>
+            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.ADR.CARD' | translate }}</p>
+          </div>
         </div>
 
-        <div [routerLink]="['/particuliers']" class="group cursor-pointer rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
-          <h4 class="font-cyber font-bold text-sm text-purple-900 dark:text-white mb-1">{{ 'SECTORS.PARTICULIERS.LABEL' | translate }}</h4>
-          <p class="text-slate-500 dark:text-nav-grey text-[12px] leading-snug">{{ 'SECTORS.PARTICULIERS.DESC' | translate }}</p>
+        <div [routerLink]="['/particuliers']" class="group cursor-pointer rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 overflow-hidden hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
+          <div class="h-36 overflow-hidden"><img src="assets/hero-driver.jpg" [alt]="'SECTORS.PARTICULIERS.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
+          <div class="p-5">
+            <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.PARTICULIERS.LABEL' | translate }}</h4>
+            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.PARTICULIERS.CARD' | translate }}</p>
+          </div>
         </div>
 
       </div>

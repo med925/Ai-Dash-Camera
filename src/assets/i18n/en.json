@@ -245,7 +245,8 @@
       "B2_D": "SOS button and instant alert in case of incident.",
       "B3_T": "Driving that pays off",
       "B3_D": "A driving score that unlocks better insurance terms.",
-      "CTA_TITLE": "Ready to equip your vehicles?"
+      "CTA_TITLE": "Ready to equip your vehicles?",
+      "CARD": "Video evidence in case of dispute, driver and passenger safety, and calmer day-to-day driving."
     },
     "TRANSPORT": {
       "LABEL": "Public transport",
@@ -265,7 +266,8 @@
       "B2_D": "Fatigue detection and real-time coaching.",
       "B3_T": "Operations under control",
       "B3_D": "Geolocation and telematics to supervise the network.",
-      "CTA_TITLE": "Ready to equip your network?"
+      "CTA_TITLE": "Ready to equip your network?",
+      "CARD": "Passenger and driver safety, in-cabin monitoring and video evidence on buses, coaches and school transport."
     },
     "ADR": {
       "LABEL": "Dangerous goods",
@@ -285,7 +287,8 @@
       "B2_D": "Encrypted black-box video, usable in case of incident.",
       "B3_T": "Compliance & traceability",
       "B3_D": "Time-stamped data to support your obligations.",
-      "CTA_TITLE": "Ready to secure your ADR transport?"
+      "CTA_TITLE": "Ready to secure your ADR transport?",
+      "CARD": "Compliance and traceability for ADR transport: heightened vigilance, video evidence and lower risk on sensitive routes."
     },
     "PARTICULIERS": {
       "LABEL": "Individuals",
@@ -305,7 +308,8 @@
       "B2_D": "Proven driving unlocks better insurance conditions.",
       "B3_T": "Evidence & peace of mind",
       "B3_D": "Video in case of accident protects the driver.",
-      "CTA_TITLE": "Want better-insured driving?"
+      "CTA_TITLE": "Want better-insured driving?",
+      "CARD": "Safer driving and objective scoring for novice and high-risk drivers, for more affordable insurance."
     }
   },
   "HOME": {
@@ -411,7 +415,7 @@
     "PILLARS_EYEBROW": "What the Dashcam MF2 IA does",
     "PILLARS_TITLE": "One device, two missions",
     "SOLUTIONS_SECTOR_EYEBROW": "Our solutions",
-    "SOLUTIONS_SECTOR_TITLE": "Our solutions by sector",
+    "SOLUTIONS_SECTOR_TITLE": "Our solutions by activity",
     "SOLUTIONS_SECTOR_SUBTITLE": "One embedded technology, tailored to every mobility business.",
     "PILLAR_A_TITLE": "Safety & driving quality",
     "PILLAR_A_INTRO": "The road camera and the driver camera combined, for real-time coaching and an objective driving score.",

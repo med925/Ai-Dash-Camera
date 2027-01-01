@@ -245,7 +245,8 @@
       "B2_D": "Bouton SOS et alerte immédiate en cas d'incident.",
       "B3_T": "Conduite valorisée",
       "B3_D": "Un score de conduite qui ouvre de meilleures conditions d'assurance.",
-      "CTA_TITLE": "Prêt à équiper vos véhicules ?"
+      "CTA_TITLE": "Prêt à équiper vos véhicules ?",
+      "CARD": "Preuve vidéo en cas de litige, sécurité du chauffeur et des passagers, et une conduite plus sereine au quotidien."
     },
     "TRANSPORT": {
       "LABEL": "Transport en commun",
@@ -265,7 +266,8 @@
       "B2_D": "Détection de fatigue et coaching en temps réel.",
       "B3_T": "Exploitation pilotée",
       "B3_D": "Géolocalisation et télématique pour superviser le réseau.",
-      "CTA_TITLE": "Prêt à équiper votre réseau ?"
+      "CTA_TITLE": "Prêt à équiper votre réseau ?",
+      "CARD": "Sécurité des passagers et du conducteur, surveillance de la cabine et preuve vidéo sur bus, autocars et transport scolaire."
     },
     "ADR": {
       "LABEL": "Marchandises dangereuses",
@@ -285,7 +287,8 @@
       "B2_D": "Vidéo chiffrée en boîte noire, exploitable en cas d'incident.",
       "B3_T": "Conformité & traçabilité",
       "B3_D": "Des données horodatées au service de vos obligations.",
-      "CTA_TITLE": "Prêt à sécuriser vos transports ADR ?"
+      "CTA_TITLE": "Prêt à sécuriser vos transports ADR ?",
+      "CARD": "Conformité et traçabilité pour le transport ADR : vigilance renforcée, preuve vidéo et réduction des risques sur les trajets sensibles."
     },
     "PARTICULIERS": {
       "LABEL": "Particuliers",
@@ -305,7 +308,8 @@
       "B2_D": "Une conduite prouvée ouvre l'accès à de meilleures conditions d'assurance.",
       "B3_T": "Preuve & sérénité",
       "B3_D": "La vidéo en cas d'accident protège le conducteur.",
-      "CTA_TITLE": "Envie d'une conduite mieux assurée ?"
+      "CTA_TITLE": "Envie d'une conduite mieux assurée ?",
+      "CARD": "Une conduite plus sûre et un scoring objectif pour les conducteurs novices et malussés, pour une assurance plus accessible."
     }
   },
   "HOME": {
@@ -411,7 +415,7 @@
     "PILLARS_EYEBROW": "Ce que fait la Dashcam MF2 IA",
     "PILLARS_TITLE": "Un boîtier, deux missions",
     "SOLUTIONS_SECTOR_EYEBROW": "Nos solutions",
-    "SOLUTIONS_SECTOR_TITLE": "Nos solutions par secteur",
+    "SOLUTIONS_SECTOR_TITLE": "Nos solutions par activité",
     "SOLUTIONS_SECTOR_SUBTITLE": "Une même technologie embarquée, adaptée à chaque métier de la mobilité.",
     "PILLAR_A_TITLE": "Sécurité & qualité de conduite",
     "PILLAR_A_INTRO": "La caméra route et la caméra conducteur réunies, pour un coaching en temps réel et un score de conduite objectif.",

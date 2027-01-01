@@ -1,4 +1,4 @@
-<nav class="fixed top-0 left-0 w-full z-50 bg-slate-300/95 dark:bg-black/30 backdrop-blur-xl border-b border-slate-400 dark:border-white/10 font-base transition-colors">
+<nav class="fixed top-0 left-0 w-full z-50 bg-[#faf9fc]/95 dark:bg-[#160c26]/90 backdrop-blur-xl border-b border-[#160c26]/10 dark:border-cyber-cyan/15 font-base transition-colors">
   <div class="max-w-[1440px] mx-auto px-4 lg:px-8 h-16 lg:h-20 flex items-center justify-between">
     
     <div class="flex items-center shrink-0">
@@ -9,11 +9,11 @@
     </div>
 
     <!-- Desktop navigation -->
-    <div class="hidden lg:flex items-center space-x-12 font-cyber">
+    <div class="hidden lg:flex items-center space-x-10">
 
     <!-- Le produit -->
     <div class="relative group">
-        <a routerLink="/products" class="flex items-center text-[13px] font-medium text-slate-600 dark:text-nav-grey group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
+        <a routerLink="/products" class="flex items-center text-[13px] font-medium text-[#4A4166] dark:text-[#C9BEE1] group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
             {{ 'NAV.PRODUCT' | translate }}
             <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
         </a>
@@ -42,7 +42,7 @@
 
     <!-- Nos solutions -->
     <div class="relative group">
-        <a routerLink="/solutions" class="flex items-center text-[13px] font-medium text-slate-600 dark:text-nav-grey group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
+        <a routerLink="/solutions" class="flex items-center text-[13px] font-medium text-[#4A4166] dark:text-[#C9BEE1] group-hover:text-cyber-cyan transition-all duration-300 cursor-pointer">
             {{ 'NAV.SOLUTIONS' | translate }}
             <svg class="ml-2 w-3 h-3 transition-transform group-hover:rotate-180 text-cyber-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
         </a>
@@ -90,25 +90,25 @@
 
     <a routerLink="/insurer"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
-       class="text-[13px] text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
+       class="text-[13px] text-[#4A4166] dark:text-[#C9BEE1] font-medium hover:text-cyber-cyan transition-all duration-300">
         {{ 'NAV.INSURANCE' | translate }}
     </a>
 
     <a routerLink="/integrator"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
-       class="text-[13px] text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
+       class="text-[13px] text-[#4A4166] dark:text-[#C9BEE1] font-medium hover:text-cyber-cyan transition-all duration-300">
         {{ 'NAV.PARTNERS' | translate }}
     </a>
 
     <a routerLink="/about-us"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
-       class="text-[13px] text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
+       class="text-[13px] text-[#4A4166] dark:text-[#C9BEE1] font-medium hover:text-cyber-cyan transition-all duration-300">
         {{ 'NAV.ABOUT_US' | translate }}
     </a>
 
     <a routerLink="/contact"
        routerLinkActive="text-slate-900 dark:text-white font-bold"
-       class="text-[13px] text-slate-600 dark:text-nav-grey font-medium hover:text-cyber-cyan transition-all duration-300">
+       class="text-[13px] text-[#4A4166] dark:text-[#C9BEE1] font-medium hover:text-cyber-cyan transition-all duration-300">
         {{ 'NAV.CONTACT' | translate }}
     </a>
     </div>
@@ -116,47 +116,31 @@
     <!-- Right utilities (theme, lang, CTA, hamburger) -->
     <div class="flex items-center space-x-3 lg:space-x-4">
       
-      <button type="button" (click)="theme.toggle()" 
-              class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200/80 dark:bg-white/5 border border-slate-300 dark:border-white/5 text-slate-600 dark:text-cyber-cyan hover:bg-cyber-cyan hover:text-black dark:hover:bg-cyber-cyan dark:hover:text-black transition-all"
+      <!-- Thème clair/foncé (bouton charte) -->
+      <button type="button" (click)="theme.toggle()"
+              class="w-10 h-10 inline-flex items-center justify-center rounded-full border border-cyber-cyan/40 bg-transparent text-[#1C1530] dark:text-white text-[17px] leading-none hover:border-cyber-cyan hover:text-cyber-cyan hover:-translate-y-px transition-all"
               [attr.aria-label]="theme.isDark ? ('THEME.SWITCH_TO_LIGHT' | translate) : ('THEME.SWITCH_TO_DARK' | translate)"
               [title]="theme.isDark ? ('THEME.LIGHT_MODE' | translate) : ('THEME.DARK_MODE' | translate)">
-        <svg *ngIf="theme.isDark" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-        <svg *ngIf="!theme.isDark" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        ◐
       </button>
 
-      <div class="hidden xl:flex items-center space-x-2 mr-4">
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contact@accent.tn" 
-           target="_blank"
-           class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200/80 dark:bg-white/5 border border-slate-300 dark:border-white/5 text-slate-600 dark:text-cyber-cyan hover:bg-cyber-cyan hover:text-black dark:hover:bg-cyber-cyan dark:hover:text-black transition-all"
-           title="Email us">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-          </svg>
-        </a>
+      <!-- Langue FR/EN (bouton charte) -->
+      <button type="button" (click)="switchLanguage()"
+              class="hidden sm:inline-flex w-10 h-10 items-center justify-center rounded-full border border-cyber-cyan/40 bg-transparent text-[#1C1530] dark:text-white text-[11px] font-bold tracking-wide hover:border-cyber-cyan hover:text-cyber-cyan hover:-translate-y-px transition-all"
+              aria-label="FR / EN">
+        {{ currentLang }}
+      </button>
 
-        <a href="https://www.linkedin.com/company/accent-tn/" 
-           target="_blank" 
-           rel="noopener noreferrer"
-           class="w-9 h-9 flex items-center justify-center rounded-lg bg-slate-200/80 dark:bg-white/5 border border-slate-300 dark:border-white/5 text-slate-600 dark:text-cyber-cyan hover:bg-cyber-cyan hover:text-black dark:hover:bg-cyber-cyan dark:hover:text-black transition-all"
-           title="LinkedIn Profile">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-          </svg>
-        </a>
-      </div>
-
-      <div (click)="switchLanguage()" 
-            class="hidden sm:flex items-center space-x-2 px-3 py-1.5 rounded-full border border-slate-300 dark:border-white/20 bg-slate-200/50 dark:bg-white/5 hover:border-cyber-cyan/50 transition-all cursor-pointer group">
-            
-            <span class="text-xs font-bold text-cyber-cyan tracking-widest">{{ currentLang }}</span>
-            
-            <svg class="w-4 h-4 text-slate-500 dark:text-nav-grey group-hover:text-cyber-cyan transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
-            </svg>
-        </div>
+      <!-- LinkedIn (bouton charte) -->
+      <a href="https://www.linkedin.com/company/accent-tn/"
+         target="_blank" rel="noopener noreferrer"
+         class="hidden xl:inline-flex w-10 h-10 items-center justify-center rounded-full border border-cyber-cyan/40 bg-transparent text-[#1C1530] dark:text-white hover:border-cyber-cyan hover:text-cyber-cyan hover:-translate-y-px transition-all"
+         title="LinkedIn">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+      </a>
 
       <a [routerLink]="['/contact']"
-        class="hidden md:flex px-6 lg:px-8 py-2.5 bg-cyber-cyan text-black font-bold text-xs lg:text-sm tracking-wide rounded-xl shadow-[0_0_20px_rgba(217,227,63,0.4)] hover:shadow-[0_0_35px_rgba(217,227,63,0.6)] hover:scale-105 transition-all duration-300 items-center justify-center cursor-pointer">
+        class="hidden md:inline-flex px-6 lg:px-7 py-2.5 bg-cyber-cyan text-[#160c26] font-bold text-xs lg:text-sm tracking-wide rounded-full hover:-translate-y-px hover:shadow-[0_8px_24px_-8px_rgba(210,219,78,0.6)] transition-all duration-200 items-center justify-center cursor-pointer">
         {{ 'NAV.CTA_DEMO' | translate }}
       </a>
 

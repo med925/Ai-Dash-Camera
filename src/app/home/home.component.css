@@ -53,8 +53,8 @@
 }
 
 .dot-indicator.active {
-  background-color: #D9E33F;
-  border-color: #D9E33F;
+  background-color: #D2DB4E;
+  border-color: #D2DB4E;
   width: 12px;
   height: 12px;
   box-shadow: 0 0 10px rgba(217, 227, 63, 0.6);

@@ -1,5 +1,5 @@
 <!-- GATE accès réservé -->
-<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#3A2160] via-[#1E1133] to-[#160C26]">
+<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#391F5C] via-[#160C26] to-[#160C26]">
   <form (ngSubmit)="submit()" class="bg-white rounded-[18px] p-8 max-w-sm w-full text-center shadow-2xl">
     <h1 class="text-lg font-bold text-purple-900 mb-1.5">{{ 'PILOT.GATE_TITLE' | translate }}</h1>
     <p class="text-slate-500 text-sm mb-5">{{ 'PILOT.GATE_MSG' | translate }}</p>
@@ -11,7 +11,7 @@
   </form>
 </div>
 
-<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
+<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#160C26] text-slate-900 dark:text-white font-base transition-colors">
 
   <!-- HERO -->
   <header class="relative pt-36 pb-0 bg-purple-900 text-slate-50 overflow-hidden">
@@ -66,7 +66,7 @@
       <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.PRIV_TITLE' | translate }}</h2>
       <p class="text-purple-100 max-w-3xl">{{ 'PILOT.PRIV_LEAD' | translate }}</p>
       <div class="mt-6 rounded-2xl bg-white text-slate-800 overflow-hidden">
-        <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#2a1645] text-slate-50 font-cyber uppercase text-xs tracking-wider">
+        <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#160C26] text-slate-50 font-cyber uppercase text-xs tracking-wider">
           <div>{{ 'PILOT.PRIV_COL1' | translate }}</div><div>{{ 'PILOT.PRIV_COL2' | translate }}</div>
         </div>
         <div *ngFor="let n of [1,2,3,4,5,6]" class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-4 border-b border-slate-100 last:border-0 text-sm">

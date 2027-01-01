@@ -1,5 +1,5 @@
 <!-- GATE accès réservé -->
-<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#3A2160] via-[#1E1133] to-[#160C26]">
+<div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#391F5C] via-[#160C26] to-[#160C26]">
   <form (ngSubmit)="submit()" class="bg-white rounded-[18px] p-8 max-w-sm w-full text-center shadow-2xl">
     <h1 class="text-lg font-bold text-purple-900 mb-1.5">{{ 'INVESTORS.GATE_TITLE' | translate }}</h1>
     <p class="text-slate-500 text-sm mb-5">{{ 'INVESTORS.GATE_MSG' | translate }}</p>
@@ -11,7 +11,7 @@
   </form>
 </div>
 
-<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#251c2b] text-slate-900 dark:text-white font-base transition-colors">
+<div *ngIf="unlocked" class="bg-slate-50 dark:bg-[#160C26] text-slate-900 dark:text-white font-base transition-colors">
 
   <!-- HERO -->
   <header class="relative pt-36 pb-16 bg-purple-900 text-slate-50 overflow-hidden">

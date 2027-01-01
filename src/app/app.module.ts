@@ -17,6 +17,7 @@ import { AboutUsComponent } from './about-us/about-us.component';
 import { OfferComponent } from './offer/offer.component';
 import { IntegratorComponent } from './integrator/integrator.component';
 import { ScrollRevealDirective } from './directives/scroll-reveal.directive';
+import { SurfaceDirective } from './directives/surface.directive';
 import { ProductsComponent } from './products/products.component';
 import { LogisticsComponent } from './logistics/logistics.component';
 import { OilGasComponent } from './oil-gas/oil-gas.component';
@@ -51,6 +52,7 @@ import { ProductFeaturesComponent } from './product-features/product-features.co
     OfferComponent,
     IntegratorComponent,
     ScrollRevealDirective,
+    SurfaceDirective,
     ProductsComponent,
     LogisticsComponent,
     OilGasComponent,

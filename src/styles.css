@@ -167,3 +167,24 @@ body.page-section-scroll .scroll-section {
   fill: white;
 }
 
+
+/* ===== Inversion de section (alternance bleu ↔ blanc, indépendante du thème global) =====
+   Une section [data-surface] reçoit .surface-light ou .surface-dark (posée par la
+   directive appSurface selon son rôle et le thème). Les couleurs sont forcées ici,
+   quel que soit le thème global. Les accents lime sont conservés. */
+
+/* --- Surface SOMBRE (violet) --- */
+.surface-dark { background:#160C26 !important; color:#ffffff; }
+.surface-dark :is(h1,h2,h3,h4,.text-purple-900,.text-slate-900,.text-slate-800,.dark\:text-white){ color:#ffffff !important; }
+.surface-dark :is(.text-slate-700,.text-slate-600,.text-slate-500,.text-purple-700,.dark\:text-nav-grey){ color:#B6ABCF !important; }
+.surface-dark :is(.text-purple-600){ color:#D2DB4E !important; }
+.surface-dark :is(.bg-white,.bg-slate-50,.bg-slate-100,.dark\:bg-\[\#251c2b\]){ background:rgba(255,255,255,.05) !important; }
+.surface-dark :is(.border-slate-200,.border-slate-300,.border-slate-400,.dark\:border-white\/10,.dark\:border-white\/5){ border-color:rgba(255,255,255,.12) !important; }
+
+/* --- Surface CLAIRE --- */
+.surface-light { background:#FAF9FC !important; color:#1C1530; }
+.surface-light :is(h1,h2,h3,h4,.text-purple-900,.dark\:text-white){ color:#1C1530 !important; }
+.surface-light :is(.text-slate-700,.text-slate-600,.text-slate-500,.dark\:text-nav-grey){ color:#5A5176 !important; }
+.surface-light :is(.text-purple-700,.text-purple-600,.dark\:text-cyber-cyan){ color:#391F5C !important; }
+.surface-light :is(.bg-white,.dark\:bg-\[\#251c2b\],.dark\:bg-white\/5,.dark\:bg-white\/\[0\.03\],.dark\:bg-white\/\[0\.02\]){ background:#ffffff !important; }
+.surface-light :is(.border-slate-200,.border-slate-300,.dark\:border-white\/10,.dark\:border-white\/5){ border-color:rgba(22,12,38,.10) !important; }

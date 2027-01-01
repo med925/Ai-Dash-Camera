@@ -1,4 +1,5 @@
 import { Injectable } from '@angular/core';
+import { BehaviorSubject } from 'rxjs';
 
 export type Theme = 'dark' | 'light';
 
@@ -9,6 +10,9 @@ const STORAGE_KEY = 'accent-theme';
 })
 export class ThemeService {
   private _theme: Theme;
+
+  /** Émis à chaque application du thème (init, toggle, changement système). */
+  readonly theme$ = new BehaviorSubject<Theme>('light');
 
   get theme(): Theme {
     return this._theme;
@@ -83,5 +87,6 @@ export class ThemeService {
     } else {
       html.classList.remove('dark');
     }
+    this.theme$.next(this._theme);
   }
 }

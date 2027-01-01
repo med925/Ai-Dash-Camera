@@ -81,8 +81,8 @@ html.dark .indicator-bar {
 /* Active State: Bar expands and glows Cyan */
 .indicator-bar.active {
     width: 60px;
-    background-color: #00FFC2; /* cyber-cyan */
-    box-shadow: 0 0 10px rgba(0, 255, 194, 0.5);
+    background-color: #D2DB4E; /* cyber-cyan */
+    box-shadow: 0 0 10px rgba(210, 219, 78, 0.5);
 }
 
 .indicator-bar:hover:not(.active) {
@@ -133,5 +133,5 @@ html.dark .indicator-bar:hover:not(.active) {
 
 /* Optional: Make the number glow slightly when it's counting */
 .dark .text-white {
-    text-shadow: 0 0 10px rgba(0, 255, 194, 0.1);
+    text-shadow: none;
 }

@@ -11,7 +11,7 @@
 }
 
 .glow-point {
-  filter: drop-shadow(0 0 8px #00FFC2);
+  filter: none;
 }
 
 /* Product Hero Orbit Cards – tuned for doubledash (wider dual-unit) image */

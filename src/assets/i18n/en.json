@@ -838,7 +838,7 @@
     "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS)",
     "PERF_PHASE2_TEXT": "ADAS: collision and lane-departure alerts.",
     "PERF_PHASE3_TITLE": "Phase 03: Optimized (DMS+VSS)",
-    "PERF_PHASE3_TEXT": "Full driver & passenger synergy. AI cabin analysis and 24/7 cloud sync.",
+    "PERF_PHASE3_TEXT": "AI cabin analysis and 24/7 cloud sync. DMS: fatigue, distraction and drowsiness detection.",
     "PERF_BADGE_HIGH_RISK": "High Risk",
     "PERF_BADGE_ADAS_SYNC": "ADAS Sync",
     "PERF_BADGE_MAX_SAFETY": "Max Safety",

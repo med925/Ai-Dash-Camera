@@ -803,7 +803,7 @@
     "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS)",
     "PERF_PHASE2_TEXT": "ADAS : alertes de collision et de franchissement de ligne.",
     "PERF_PHASE3_TITLE": "Phase 03 : Optimisée (DMS+VSS)",
-    "PERF_PHASE3_TEXT": "Synergie totale conducteur & passagers. Analyse cabine par IA et synchronisation cloud 24/7.",
+    "PERF_PHASE3_TEXT": "Analyse cabine par IA et synchronisation cloud 24/7. DMS : détection de fatigue, distraction et somnolence.",
     "PERF_BADGE_HIGH_RISK": "Risque élevé",
     "PERF_BADGE_ADAS_SYNC": "Sync ADAS",
     "PERF_BADGE_MAX_SAFETY": "Sécurité maximale",

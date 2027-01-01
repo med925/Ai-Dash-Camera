@@ -10,7 +10,7 @@
       <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
         {{ 'PRIVACY.EYEBROW' | translate }}
       </div>
-      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">{{ 'PRIVACY.TITLE' | translate }}</h1>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.TITLE' | translate) | bicolorize"></h1>
       <p class="text-nav-grey text-base md:text-lg leading-relaxed max-w-2xl">{{ 'PRIVACY.INTRO' | translate }}</p>
     </div>
   </header>
@@ -19,13 +19,13 @@
     <p appScrollReveal class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.LEAD' | translate }}</p>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S1_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S1_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S1_P1' | translate }}</p>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S1_P2' | translate }}</p>
     </section>
 
     <section appScrollReveal class="space-y-4">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S2_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S2_TITLE' | translate) | bicolorize"></h2>
       <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
           <div>{{ 'PRIVACY.S2_COL_ORIGIN' | translate }}</div><div class="sm:col-span-2">{{ 'PRIVACY.S2_COL_DATA' | translate }}</div>
@@ -41,7 +41,7 @@
     </section>
 
     <section appScrollReveal class="space-y-4">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S3_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S3_TITLE' | translate) | bicolorize"></h2>
       <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
           <div>{{ 'PRIVACY.S3_COL_PURPOSE' | translate }}</div><div>{{ 'PRIVACY.S3_COL_BASIS' | translate }}</div>
@@ -54,16 +54,16 @@
     </section>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S4_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S4_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S4_BODY' | translate }}</p>
     </section>
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S5_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S5_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S5_BODY' | translate }}</p>
     </section>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S6_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S6_TITLE' | translate) | bicolorize"></h2>
       <ul class="list-disc pl-5 space-y-1.5 text-nav-grey text-sm leading-relaxed">
         <li>{{ 'PRIVACY.S6_I1' | translate }}</li>
         <li>{{ 'PRIVACY.S6_I2' | translate }}</li>
@@ -73,12 +73,12 @@
     </section>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S7_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S7_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S7_BODY' | translate }}</p>
     </section>
 
     <section appScrollReveal class="space-y-4">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S8_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S8_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">
         {{ 'PRIVACY.S8_BODY_BEFORE' | translate }}<a routerLink="/cookies" class="text-purple-700 dark:text-cyber-cyan hover:underline">{{ 'PRIVACY.S8_COOKIES_LINK' | translate }}</a>{{ 'PRIVACY.S8_BODY_AFTER' | translate }}
       </p>
@@ -93,7 +93,7 @@
     </section>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S9_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S9_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S9_P1' | translate }}</p>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S9_P2' | translate }}</p>
       <p class="text-nav-grey text-sm leading-relaxed">
@@ -102,7 +102,7 @@
     </section>
 
     <section appScrollReveal class="space-y-3">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRIVACY.S10_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('PRIVACY.S10_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey text-sm leading-relaxed">{{ 'PRIVACY.S10_BODY' | translate }}</p>
     </section>
 

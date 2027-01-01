@@ -62,7 +62,7 @@
 
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
         <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.PILLARS_EYEBROW' | translate }}</span>
-        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'HOME.PILLARS_TITLE' | translate }}</h2>
+        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.PILLARS_TITLE' | translate) | bicolorize"></h2>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-[1fr_minmax(260px,0.82fr)_1fr] gap-8 items-center">
@@ -131,7 +131,7 @@
 
       <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
         <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.SOLUTIONS_SECTOR_EYEBROW' | translate }}</span>
-        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'HOME.SOLUTIONS_SECTOR_TITLE' | translate }}</h2>
+        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.SOLUTIONS_SECTOR_TITLE' | translate) | bicolorize"></h2>
         <p class="text-slate-600 dark:text-nav-grey text-sm">{{ 'HOME.SOLUTIONS_SECTOR_SUBTITLE' | translate }}</p>
       </div>
 
@@ -220,7 +220,7 @@
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
         <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.ATOUTS_EYEBROW' | translate }}</span>
-        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'HOME.ATOUTS_TITLE' | translate }}</h2>
+        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.ATOUTS_TITLE' | translate) | bicolorize"></h2>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
         <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
@@ -320,9 +320,7 @@
 
       <!-- Title & subtitle -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">
-          {{ 'INSURER.RISK_STRATEGIC_TITLE' | translate }}
-        </h2>
+        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white" [innerHTML]="('INSURER.RISK_STRATEGIC_TITLE' | translate) | bicolorize"></h2>
         <p class="text-slate-600 dark:text-nav-grey text-sm md:text-base leading-relaxed">
           {{ 'INSURER.HERO_SUBTITLE' | translate }}
         </p>
@@ -406,9 +404,7 @@
 
       <!-- Header -->
       <div class="text-center mb-8 space-y-4 max-w-3xl mx-auto">
-        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.6em] font-black">
-          {{ 'PRODUCTS.PERF_ANALYTICS_BADGE' | translate }}
-        </h2>
+        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.6em] font-black" [innerHTML]="('PRODUCTS.PERF_ANALYTICS_BADGE' | translate) | bicolorize"></h2>
         <h3 class="text-3xl md:text-4xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">
           {{ 'PRODUCTS.PERF_ANALYTICS_TITLE' | translate }}
         </h3>
@@ -530,7 +526,7 @@
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       <div>
         <div class="text-[10px] font-mono uppercase tracking-[0.3em] text-[#391F5C] mb-3">{{ 'HOME.CMP_EYEBROW' | translate }}</div>
-        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold text-[#160C26] mb-4">{{ 'HOME.CMP_TITLE' | translate }}</h2>
+        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold text-[#160C26] mb-4" [innerHTML]="('HOME.CMP_TITLE' | translate) | bicolorize"></h2>
         <p class="text-[#160C26]/80 text-sm md:text-base leading-relaxed max-w-xl">{{ 'HOME.CMP_TEXT' | translate }}</p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">

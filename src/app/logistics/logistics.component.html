@@ -247,7 +247,7 @@
   <section appScrollReveal class="scroll-section py-32 px-6 lg:px-20 bg-white/[0.01]">
     <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-20">
       <div class="lg:w-1/2 space-y-12">
-        <h2 class="text-4xl font-cyber font-bold uppercase tracking-widest text-purple-900 dark:text-white">{{ 'LOGISTICS.BENEFITS_TITLE' | translate }}</h2>
+        <h2 class="text-4xl font-cyber font-bold uppercase tracking-widest text-purple-900 dark:text-white" [innerHTML]="('LOGISTICS.BENEFITS_TITLE' | translate) | bicolorize"></h2>
         <div class="space-y-8">
           <div class="flex items-start space-x-6 group">
             <span class="text-cyber-cyan font-cyber font-black text-sm">[ 01 ]</span>

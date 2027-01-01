@@ -10,7 +10,7 @@
           <span class="mx-2">›</span>{{ 'NAV.PRODUCT' | translate }}<span class="mx-2">›</span>{{ 'MF2_PAGE.EYEBROW' | translate }}
         </nav>
         <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'MF2_PAGE.EYEBROW' | translate }}</div>
-        <h1 class="text-4xl md:text-6xl font-cyber font-extrabold tracking-tight leading-[1.05] text-purple-900 dark:text-white">{{ 'MF2_PAGE.HERO_TITLE' | translate }}</h1>
+        <h1 class="text-4xl md:text-6xl font-cyber font-extrabold tracking-tight leading-[1.05] text-purple-900 dark:text-white" [innerHTML]="('MF2_PAGE.HERO_TITLE' | translate) | bicolorize"></h1>
         <p class="text-nav-grey text-base md:text-lg leading-relaxed mt-5 max-w-xl">{{ 'MF2_PAGE.HERO_LEAD' | translate }}</p>
         <div class="flex flex-wrap gap-3 mt-7">
           <a routerLink="/contact" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'MF2_PAGE.CTA_DEMO' | translate }}</a>
@@ -29,7 +29,7 @@
     <div class="max-w-6xl mx-auto">
       <div class="text-center">
         <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'MF2_PAGE.BOARD_EYEBROW' | translate }}</div>
-        <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'MF2_PAGE.BOARD_TITLE' | translate }}</h2>
+        <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('MF2_PAGE.BOARD_TITLE' | translate) | bicolorize"></h2>
         <p class="text-purple-100 max-w-2xl mx-auto mt-3">{{ 'MF2_PAGE.BOARD_LEAD' | translate }}</p>
       </div>
       <div class="grid md:grid-cols-3 gap-5 mt-10">
@@ -46,7 +46,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'MF2_PAGE.FIVE_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'MF2_PAGE.FIVE_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('MF2_PAGE.FIVE_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-2xl mx-auto mt-3">{{ 'MF2_PAGE.FIVE_LEAD' | translate }}</p>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-10">
         <div *ngFor="let n of [1,2,3,4,5]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-5">
@@ -63,7 +63,7 @@
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto text-center">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'MF2_PAGE.FIT_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'MF2_PAGE.FIT_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('MF2_PAGE.FIT_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-2xl mx-auto mt-3">{{ 'MF2_PAGE.FIT_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-5 mt-10 text-left">
         <div *ngFor="let v of [
@@ -88,7 +88,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'MF2_PAGE.RANGE_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'MF2_PAGE.RANGE_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('MF2_PAGE.RANGE_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-2xl mx-auto mt-3">{{ 'MF2_PAGE.RANGE_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-5 mt-10 text-left">
         <!-- V1 -->
@@ -123,7 +123,7 @@
   <!-- CTA FINAL -->
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50 text-center">
     <div class="max-w-2xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'MF2_PAGE.END_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('MF2_PAGE.END_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100 mt-3">{{ 'MF2_PAGE.END_LEAD' | translate }}</p>
       <div class="flex flex-wrap gap-3 justify-center mt-6">
         <a routerLink="/contact" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'MF2_PAGE.CTA_DEMO' | translate }}</a>

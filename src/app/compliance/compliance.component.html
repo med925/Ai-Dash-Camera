@@ -118,9 +118,7 @@
     <!-- RESPONSABILITÉS DE TRAITEMENT -->
     <section appScrollReveal class="scroll-section space-y-8">
       <div class="space-y-4">
-        <h2 class="text-3xl font-cyber font-bold uppercase mb-2 tracking-tighter text-purple-900 dark:text-white">
-          {{ 'COMPLIANCE.ROLES_TITLE' | translate }}
-        </h2>
+        <h2 class="text-3xl font-cyber font-bold uppercase mb-2 tracking-tighter text-purple-900 dark:text-white" [innerHTML]="('COMPLIANCE.ROLES_TITLE' | translate) | bicolorize"></h2>
         <p class="text-base md:text-lg text-nav-grey max-w-3xl">
           <span class="font-bold">
             {{ 'COMPLIANCE.ROLES_DESC' | translate }}

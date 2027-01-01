@@ -11,7 +11,7 @@
       <div class="space-y-6">
         <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.SOLUTIONS_SECTOR_EYEBROW' | translate }}</span>
         <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white">
-          <span class="text-purple-700 dark:text-cyber-cyan">{{ k('TITLE') | translate }}</span>
+          <span [innerHTML]="(k('TITLE') | translate) | bicolorize"></span>
         </h1>
         <p class="text-slate-600 dark:text-nav-grey text-base leading-relaxed border-l-2 border-cyber-cyan pl-6">
           {{ k('INTRO') | translate }}
@@ -38,7 +38,7 @@
   <div class="max-w-6xl mx-auto relative z-10">
     <div class="mb-12 space-y-3">
       <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'SECTORS_COMMON.CHALLENGES_EYEBROW' | translate }}</span>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ k('CHALLENGE_TITLE') | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="(k('CHALLENGE_TITLE') | translate) | bicolorize"></h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-7">
@@ -56,7 +56,7 @@
   <div class="max-w-6xl mx-auto relative z-10">
     <div class="mb-12 space-y-3">
       <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'SECTORS_COMMON.BENEFITS_EYEBROW' | translate }}</span>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'SECTORS_COMMON.BENEFITS_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('SECTORS_COMMON.BENEFITS_TITLE' | translate) | bicolorize"></h2>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-7 hover:-translate-y-1 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all">
@@ -71,7 +71,7 @@
 <!-- CTA -->
 <section class="scroll-section py-20 px-6 lg:px-20 transition-colors">
   <div class="max-w-5xl mx-auto rounded-3xl border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/5 p-10 lg:p-14 text-center">
-    <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6">{{ k('CTA_TITLE') | translate }}</h2>
+    <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6" [innerHTML]="(k('CTA_TITLE') | translate) | bicolorize"></h2>
     <button routerLink="/contact" class="px-10 py-4 bg-cyber-cyan text-black font-bold font-cyber uppercase tracking-widest rounded-xl shadow-[0_0_30px_rgba(217,227,63,0.3)] hover:scale-105 transition-all">
       {{ 'HOME.REQUEST_INFO' | translate }} <span class="ml-1">→</span>
     </button>

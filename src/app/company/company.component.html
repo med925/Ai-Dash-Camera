@@ -32,9 +32,7 @@
   <section appScrollReveal class="scroll-section py-32 px-6 lg:px-20">
     <div class="max-w-7xl mx-auto">
       <div class="text-center mb-24">
-        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.6em] mb-4">
-            {{ 'COMPANY.BENEFITS_TITLE' | translate }}
-        </h2>
+        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.6em] mb-4" [innerHTML]="('COMPANY.BENEFITS_TITLE' | translate) | bicolorize"></h2>
         <h3 class="text-4xl md:text-6xl font-cyber font-bold uppercase tracking-tight text-purple-900 dark:text-white">
             {{ 'COMPANY.BENEFITS_SUBTITLE' | translate }}
         </h3>

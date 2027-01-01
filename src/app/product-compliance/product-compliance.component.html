@@ -9,7 +9,7 @@
         <span class="mx-2">›</span>{{ 'NAV.PRODUCT' | translate }}<span class="mx-2">›</span>{{ 'COMP_PAGE.BREADCRUMB' | translate }}
       </nav>
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'COMP_PAGE.EYEBROW' | translate }}</div>
-      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white">{{ 'COMP_PAGE.HERO_TITLE' | translate }}</h1>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.HERO_TITLE' | translate) | bicolorize"></h1>
       <p class="text-nav-grey text-base md:text-lg leading-relaxed mt-5 max-w-2xl">{{ 'COMP_PAGE.HERO_LEAD' | translate }}</p>
       <div class="flex flex-wrap gap-2.5 mt-6">
         <span *ngFor="let n of [1,2,3,4]" class="px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/15 bg-slate-200/60 dark:bg-white/5 text-[11px] font-cyber uppercase tracking-wider text-purple-700 dark:text-cyber-cyan">{{ 'COMP_PAGE.BADGE'+n | translate }}</span>
@@ -21,7 +21,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'COMP_PAGE.LOCK_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.LOCK_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.LOCK_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mt-3">{{ 'COMP_PAGE.LOCK_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-6 mt-10">
         <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
@@ -38,7 +38,7 @@
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-5xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'COMP_PAGE.BIO_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'COMP_PAGE.BIO_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('COMP_PAGE.BIO_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100 max-w-3xl mt-3">{{ 'COMP_PAGE.BIO_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-2 gap-5 mt-8">
         <div *ngFor="let n of [1,2,3,4]" class="flex gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
@@ -53,7 +53,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-5xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'COMP_PAGE.SET_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.SET_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.SET_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mt-3">{{ 'COMP_PAGE.SET_LEAD' | translate }}</p>
       <div class="grid sm:grid-cols-2 gap-4 mt-8">
         <div *ngFor="let n of [1,2,3,4,5,6]" class="flex items-center justify-between gap-4 rounded-xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] px-5 py-4">
@@ -69,7 +69,7 @@
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'COMP_PAGE.ROLE_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.ROLE_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.ROLE_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mt-3">{{ 'COMP_PAGE.ROLE_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-6 mt-10">
         <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
@@ -86,7 +86,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'COMP_PAGE.PBD_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.PBD_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.PBD_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mx-auto mt-3">{{ 'COMP_PAGE.PBD_LEAD' | translate }}</p>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-10 text-left">
         <div *ngFor="let n of [1,2,3,4,5]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-5">
@@ -103,7 +103,7 @@
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'COMP_PAGE.LAW_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'COMP_PAGE.LAW_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('COMP_PAGE.LAW_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100 max-w-3xl mt-3">{{ 'COMP_PAGE.LAW_LEAD' | translate }}</p>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
         <div *ngFor="let n of [1,2,3,4]" class="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
@@ -119,7 +119,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'COMP_PAGE.GUAR_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.GUAR_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.GUAR_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mt-3">{{ 'COMP_PAGE.GUAR_LEAD' | translate }}</p>
       <div class="grid sm:grid-cols-2 gap-5 mt-8">
         <div *ngFor="let n of [1,2,3,4]" class="flex gap-4 rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-5">
@@ -133,7 +133,7 @@
   <!-- CTA -->
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02] text-center">
     <div class="max-w-2xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COMP_PAGE.CTA_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COMP_PAGE.CTA_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey mt-3">{{ 'COMP_PAGE.CTA_LEAD' | translate }}</p>
       <div class="flex flex-wrap gap-3 justify-center mt-6">
         <a routerLink="/contact" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'COMP_PAGE.CTA_PACK' | translate }}</a>

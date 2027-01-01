@@ -10,7 +10,7 @@
       <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
         {{ 'COOKIES_PAGE.EYEBROW' | translate }}
       </div>
-      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white">{{ 'COOKIES_PAGE.TITLE' | translate }}</h1>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white" [innerHTML]="('COOKIES_PAGE.TITLE' | translate) | bicolorize"></h1>
       <p class="text-nav-grey text-base md:text-lg leading-relaxed max-w-2xl">{{ 'COOKIES_PAGE.INTRO' | translate }}</p>
     </div>
   </header>
@@ -56,7 +56,7 @@
 
     <!-- détail -->
     <section appScrollReveal class="space-y-4 pt-4">
-      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'COOKIES_PAGE.DETAIL_TITLE' | translate }}</h2>
+      <h2 class="text-xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('COOKIES_PAGE.DETAIL_TITLE' | translate) | bicolorize"></h2>
       <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-6 px-5 py-4 border-b border-slate-200 dark:border-white/10 font-cyber uppercase text-xs tracking-wider text-nav-grey">
           <div>{{ 'COOKIES_PAGE.COL_TYPE' | translate }}</div><div>{{ 'COOKIES_PAGE.COL_PURPOSE' | translate }}</div><div>{{ 'COOKIES_PAGE.COL_DURATION' | translate }}</div>

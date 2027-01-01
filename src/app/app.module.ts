@@ -18,6 +18,7 @@ import { OfferComponent } from './offer/offer.component';
 import { IntegratorComponent } from './integrator/integrator.component';
 import { ScrollRevealDirective } from './directives/scroll-reveal.directive';
 import { SurfaceDirective } from './directives/surface.directive';
+import { BicolorizePipe } from './pipes/bicolorize.pipe';
 import { ProductsComponent } from './products/products.component';
 import { LogisticsComponent } from './logistics/logistics.component';
 import { OilGasComponent } from './oil-gas/oil-gas.component';
@@ -53,6 +54,7 @@ import { ProductFeaturesComponent } from './product-features/product-features.co
     IntegratorComponent,
     ScrollRevealDirective,
     SurfaceDirective,
+    BicolorizePipe,
     ProductsComponent,
     LogisticsComponent,
     OilGasComponent,

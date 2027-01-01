@@ -118,7 +118,7 @@
       <div class="space-y-8">
         <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_01' | translate }}</div>
         <div [routerLink]="['/logistics']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-cyber-cyan/50 transition-all">
-          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'SOLUTIONS.SECTOR_01_TITLE' | translate }}</h2>
+          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('SOLUTIONS.SECTOR_01_TITLE' | translate) | bicolorize"></h2>
           <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
         </div>
         <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">
@@ -159,7 +159,7 @@
         <div class="space-y-8 order-1 lg:order-2">
           <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_02' | translate }}</div>
           <div [routerLink]="['/oil-gas']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-red-500/50 transition-all">
-            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'SOLUTIONS.SECTOR_02_TITLE' | translate }}</h2>
+            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('SOLUTIONS.SECTOR_02_TITLE' | translate) | bicolorize"></h2>
             <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </div>
           <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">
@@ -207,7 +207,7 @@
       <div class="space-y-8">
         <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_03' | translate }}</div>
         <div [routerLink]="['/taxi']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-cyber-cyan/50 transition-all">
-          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'NAV.TAXI' | translate }}</h2>
+          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('NAV.TAXI' | translate) | bicolorize"></h2>
           <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
         </div>
         <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">
@@ -253,7 +253,7 @@
         <div class="space-y-8 order-1 lg:order-2">
           <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_04' | translate }}</div>
           <div [routerLink]="['/school-bus']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-cyber-cyan/50 transition-all">
-            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'SOLUTIONS.SECTOR_04_TITLE' | translate }}</h2>
+            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('SOLUTIONS.SECTOR_04_TITLE' | translate) | bicolorize"></h2>
             <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </div>
           <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">
@@ -301,7 +301,7 @@
       <div class="space-y-8">
         <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_05' | translate }}</div>
         <div [routerLink]="['/public-bus']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-cyber-cyan/50 transition-all">
-          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'SOLUTIONS.SECTOR_05_TITLE' | translate }}</h2>
+          <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('SOLUTIONS.SECTOR_05_TITLE' | translate) | bicolorize"></h2>
           <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
         </div>
         <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">
@@ -353,7 +353,7 @@
         <div class="space-y-8 order-1 lg:order-2">
           <div class="text-cyber-cyan font-cyber font-black tracking-[0.5em] text-[10px]">{{ 'SOLUTIONS.APPLICATION_06' | translate }}</div>
           <div [routerLink]="['/car-rental']" class="group flex items-center justify-between p-6 rounded-2xl cursor-pointer hover:border-cyber-cyan/50 transition-all">
-            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white">{{ 'SOLUTIONS.SECTOR_06_TITLE' | translate }}</h2>
+            <h2 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-widest text-white" [innerHTML]="('SOLUTIONS.SECTOR_06_TITLE' | translate) | bicolorize"></h2>
             <svg class="w-6 h-6 text-cyber-cyan group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
           </div>
           <p class="text-nav-grey leading-relaxed border-l-2 border-cyber-cyan pl-6 text-sm md:text-base">

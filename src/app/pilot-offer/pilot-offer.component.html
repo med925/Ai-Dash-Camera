@@ -1,7 +1,7 @@
 <!-- GATE accès réservé -->
 <div *ngIf="!unlocked" class="fixed inset-0 z-[9999] flex items-center justify-center p-6 bg-gradient-to-br from-[#391F5C] via-[#160C26] to-[#160C26]">
   <form (ngSubmit)="submit()" class="bg-white rounded-[18px] p-8 max-w-sm w-full text-center shadow-2xl">
-    <h1 class="text-lg font-bold text-purple-900 mb-1.5">{{ 'PILOT.GATE_TITLE' | translate }}</h1>
+    <h1 class="text-lg font-bold text-purple-900 mb-1.5" [innerHTML]="('PILOT.GATE_TITLE' | translate) | bicolorize"></h1>
     <p class="text-slate-500 text-sm mb-5">{{ 'PILOT.GATE_MSG' | translate }}</p>
     <input [(ngModel)]="code" name="code" type="password" inputmode="numeric" autocomplete="off"
            [placeholder]="'PILOT.GATE_PLACEHOLDER' | translate"
@@ -17,7 +17,7 @@
   <header class="relative pt-36 pb-0 bg-purple-900 text-slate-50 overflow-hidden">
     <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-[1.1fr_.9fr] gap-10 items-end">
       <div class="pb-16">
-        <h1 class="text-4xl md:text-5xl font-cyber font-extrabold leading-tight">{{ 'PILOT.HERO_TITLE' | translate }}</h1>
+        <h1 class="text-4xl md:text-5xl font-cyber font-extrabold leading-tight" [innerHTML]="('PILOT.HERO_TITLE' | translate) | bicolorize"></h1>
         <p class="text-lg text-purple-100 mt-5 max-w-xl">{{ 'PILOT.HERO_LEAD' | translate }}</p>
         <div class="flex flex-wrap gap-8 my-7">
           <div><b class="block text-3xl font-cyber text-cyber-cyan">{{ 'PILOT.HERO_PRICE1' | translate }}</b><span class="text-sm text-purple-200">{{ 'PILOT.HERO_PRICE1_SUB' | translate }}</span></div>
@@ -36,7 +36,7 @@
   <!-- PROBLÈME -->
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.PROB_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10" [innerHTML]="('PILOT.PROB_TITLE' | translate) | bicolorize"></h2>
       <div class="grid md:grid-cols-3 gap-6">
         <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
           <b class="block text-lg text-purple-900 dark:text-white mb-1.5">{{ 'PILOT.PROB'+n+'_T' | translate }}</b>
@@ -49,7 +49,7 @@
   <!-- BÉNÉFICES -->
   <section appScrollReveal id="offre" class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.BEN_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10" [innerHTML]="('PILOT.BEN_TITLE' | translate) | bicolorize"></h2>
       <div class="grid md:grid-cols-3 gap-6">
         <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
           <span class="inline-block bg-cyber-cyan text-purple-900 font-bold rounded-lg px-2.5 py-0.5 text-sm mb-3">{{ 'PILOT.BEN'+n+'_TAG' | translate }}</span>
@@ -63,7 +63,7 @@
   <!-- CONFIDENTIALITÉ -->
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-5xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.PRIV_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3" [innerHTML]="('PILOT.PRIV_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100 max-w-3xl">{{ 'PILOT.PRIV_LEAD' | translate }}</p>
       <div class="mt-6 rounded-2xl bg-white text-slate-800 overflow-hidden">
         <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-1 sm:gap-6 px-5 py-3 bg-[#160C26] text-slate-50 font-cyber uppercase text-xs tracking-wider">
@@ -79,7 +79,7 @@
   <!-- COMMENT ÇA MARCHE -->
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10">{{ 'PILOT.STEPS_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-10" [innerHTML]="('PILOT.STEPS_TITLE' | translate) | bicolorize"></h2>
       <div class="grid md:grid-cols-3 gap-6">
         <div *ngFor="let n of [1,2,3]" class="border-t-4 border-cyber-cyan pt-4">
           <b class="block text-lg text-purple-900 dark:text-white mb-1.5">{{ 'PILOT.S'+n+'_T' | translate }}</b>
@@ -92,7 +92,7 @@
   <!-- PRIX -->
   <section appScrollReveal id="prix" class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2">{{ 'PILOT.PRIX_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2" [innerHTML]="('PILOT.PRIX_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mb-8">{{ 'PILOT.PRIX_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-6">
         <div class="rounded-2xl border-2 border-cyber-cyan bg-white dark:bg-white/[0.03] p-6">
@@ -120,7 +120,7 @@
   <section appScrollReveal id="pilote" class="py-20 px-6">
     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
       <div>
-        <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-4">{{ 'PILOT.PIL_TITLE' | translate }}</h2>
+        <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-4" [innerHTML]="('PILOT.PIL_TITLE' | translate) | bicolorize"></h2>
         <p class="text-nav-grey leading-relaxed">{{ 'PILOT.PIL_P1' | translate }}</p>
         <p class="text-nav-grey leading-relaxed mt-3">{{ 'PILOT.PIL_P2' | translate }}</p>
       </div>
@@ -138,7 +138,7 @@
   <!-- QUI SOMMES-NOUS -->
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2">{{ 'PILOT.PROOF_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-2" [innerHTML]="('PILOT.PROOF_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-3xl mb-8">{{ 'PILOT.PROOF_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-6">
         <div *ngFor="let n of [1,2,3]" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6">
@@ -152,7 +152,7 @@
   <!-- FAQ -->
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-3xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6">{{ 'PILOT.FAQ_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white mb-6" [innerHTML]="('PILOT.FAQ_TITLE' | translate) | bicolorize"></h2>
       <details *ngFor="let n of [1,2,3,4,5]" class="border-b border-slate-300 dark:border-white/10 py-4">
         <summary class="font-bold text-purple-900 dark:text-white cursor-pointer">{{ 'PILOT.FAQ_Q'+n | translate }}</summary>
         <p class="text-nav-grey text-sm leading-relaxed mt-2.5">{{ 'PILOT.FAQ_A'+n | translate }}</p>
@@ -163,7 +163,7 @@
   <!-- CONTACT -->
   <section appScrollReveal id="ct" class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-3xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3">{{ 'PILOT.CT_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold mb-3" [innerHTML]="('PILOT.CT_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100">{{ 'PILOT.CT_LEAD' | translate }}</p>
       <form (ngSubmit)="prepare()" class="grid sm:grid-cols-2 gap-4 mt-6">
         <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_NAME' | translate }}<input [(ngModel)]="nom" name="nom" required class="px-3 py-2.5 rounded-lg text-slate-800"></label>

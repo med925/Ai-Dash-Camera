@@ -9,7 +9,7 @@
         <span class="mx-2">›</span>{{ 'NAV.PRODUCT' | translate }}<span class="mx-2">›</span>{{ 'FEAT_PAGE.BREADCRUMB' | translate }}
       </nav>
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'FEAT_PAGE.EYEBROW' | translate }}</div>
-      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white">{{ 'FEAT_PAGE.HERO_TITLE' | translate }}</h1>
+      <h1 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight leading-[1.1] text-purple-900 dark:text-white" [innerHTML]="('FEAT_PAGE.HERO_TITLE' | translate) | bicolorize"></h1>
       <p class="text-nav-grey text-base md:text-lg leading-relaxed mt-5 max-w-3xl">{{ 'FEAT_PAGE.HERO_LEAD' | translate }}</p>
     </div>
   </header>
@@ -18,7 +18,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'FEAT_PAGE.RANGE_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'FEAT_PAGE.RANGE_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8" [innerHTML]="('FEAT_PAGE.RANGE_TITLE' | translate) | bicolorize"></h2>
       <div class="grid md:grid-cols-3 gap-6">
         <div *ngFor="let v of ['V1','V2','VP']" class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] p-6" [class.border-cyber-cyan]="v==='V2'" [class.border-2]="v==='V2'">
           <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.'+v+'_KICKER' | translate }}</div>
@@ -34,7 +34,7 @@
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'FEAT_PAGE.HW_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'FEAT_PAGE.HW_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('FEAT_PAGE.HW_TITLE' | translate) | bicolorize"></h2>
       <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5 mt-10">
         <div *ngFor="let n of [1,2,3,4,5,6,7,8]" class="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
           <div class="text-cyber-cyan text-lg mb-2">{{ 'FEAT_PAGE.HW'+n+'_ICON' | translate }}</div>
@@ -49,7 +49,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.V1_HEAD_KICKER' | translate }}</div>
-      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.V1_HEAD_SUB' | translate }}</h2>
+      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('FEAT_PAGE.V1_HEAD_SUB' | translate) | bicolorize"></h2>
 
       <div class="grid md:grid-cols-2 gap-6 mt-8">
         <!-- Sécurité routière -->
@@ -92,7 +92,7 @@
   <section appScrollReveal class="py-20 px-6 bg-slate-100 dark:bg-white/[0.02]">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-wider text-nav-grey">{{ 'FEAT_PAGE.V2_HEAD_KICKER' | translate }}</div>
-      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.V2_HEAD_SUB' | translate }}</h2>
+      <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('FEAT_PAGE.V2_HEAD_SUB' | translate) | bicolorize"></h2>
       <h3 class="font-cyber font-bold text-cyber-cyan-deep dark:text-cyber-cyan uppercase text-sm tracking-wider mt-6 mb-3">{{ 'FEAT_PAGE.ADV_TITLE' | translate }}</h3>
       <div class="grid md:grid-cols-2 gap-x-8 gap-y-1">
         <div *ngFor="let n of [1,2,3,4,5,6,7]" class="py-2.5 border-b border-slate-200 dark:border-white/5">
@@ -111,7 +111,7 @@
   <!-- USAGES -->
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8">{{ 'FEAT_PAGE.USE_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white mb-8" [innerHTML]="('FEAT_PAGE.USE_TITLE' | translate) | bicolorize"></h2>
       <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden text-sm">
         <div class="grid grid-cols-1 sm:grid-cols-[1.2fr_.8fr_2fr] gap-1 sm:gap-6 px-5 py-3 bg-slate-100 dark:bg-white/5 font-cyber uppercase text-xs tracking-wider text-nav-grey">
           <div>{{ 'FEAT_PAGE.USE_COL_CLIENT' | translate }}</div><div>{{ 'FEAT_PAGE.USE_COL_VERSION' | translate }}</div><div>{{ 'FEAT_PAGE.USE_COL_FUNC' | translate }}</div>
@@ -129,7 +129,7 @@
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-6xl mx-auto">
       <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'FEAT_PAGE.PROT_EYEBROW' | translate }}</div>
-      <h2 class="text-3xl md:text-4xl font-cyber font-bold">{{ 'FEAT_PAGE.PROT_TITLE' | translate }}</h2>
+      <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('FEAT_PAGE.PROT_TITLE' | translate) | bicolorize"></h2>
       <div class="grid sm:grid-cols-2 gap-5 mt-10">
         <div *ngFor="let n of [1,2,3,4,5,6,7,8]" class="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
           <span class="text-cyber-cyan text-xl shrink-0">{{ 'FEAT_PAGE.PROT'+n+'_ICON' | translate }}</span>
@@ -142,7 +142,7 @@
   <!-- CTA -->
   <section appScrollReveal class="py-20 px-6 text-center">
     <div class="max-w-2xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white">{{ 'FEAT_PAGE.CTA_TITLE' | translate }}</h2>
+      <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('FEAT_PAGE.CTA_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey mt-3">{{ 'FEAT_PAGE.CTA_LEAD' | translate }}</p>
       <div class="flex flex-wrap gap-3 justify-center mt-6">
         <a routerLink="/offre-pilote" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'FEAT_PAGE.CTA_PILOT' | translate }}</a>

@@ -132,7 +132,7 @@
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
       <div class="space-y-12" appScrollReveal>
         <div class="space-y-4">
-            <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em]">{{ 'INSURER.RGPD_BADGE' | translate }}</h2>
+            <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em]" [innerHTML]="('INSURER.RGPD_BADGE' | translate) | bicolorize"></h2>
             <h3 class="text-4xl md:text-5xl font-cyber font-bold uppercase tracking-tight">
                 {{ 'INSURER.RGPD_TITLE' | translate }} <br><span class="italic">{{ 'INSURER.RGPD_SUBTITLE' | translate }}</span>
             </h3>

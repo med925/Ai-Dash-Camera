@@ -34,7 +34,7 @@
   <section appScrollReveal class="scroll-section py-32 px-6">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
       <div class="space-y-8">
-        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em] mb-4 italic">{{ 'ABOUT_US.OUR_VISION' | translate }}</h2>
+        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em] mb-4 italic" [innerHTML]="('ABOUT_US.OUR_VISION' | translate) | bicolorize"></h2>
         <h3 class="text-3xl md:text-4xl font-cyber font-bold uppercase tracking-tight text-purple-900 dark:text-white">
           {{ 'ABOUT_US.VISION_TITLE' | translate }}
         </h3>
@@ -64,7 +64,7 @@
       </div>
 
       <div class="space-y-8 order-1 lg:order-2">
-        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em] mb-4 italic">{{ 'ABOUT_US.OUR_MISSION' | translate }}</h2>
+        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em] mb-4 italic" [innerHTML]="('ABOUT_US.OUR_MISSION' | translate) | bicolorize"></h2>
         <h3 class="text-3xl md:text-4xl font-cyber font-bold uppercase tracking-tight leading-tight text-purple-900 dark:text-white">
           {{ 'ABOUT_US.MISSION_TITLE' | translate }}
         </h3>
@@ -252,9 +252,7 @@
   <section #metricsSection appScrollReveal class="scroll-section py-24 px-6 bg-slate-50 dark:bg-[#160C26] border-y border-slate-200 dark:border-white/5 transition-colors">
     <div class="max-w-7xl mx-auto">
       <div class="text-center mb-16 space-y-2">
-        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em]">
-          {{ 'HOME.METRICS_INTRO' | translate }}
-        </h2>
+        <h2 class="text-xs font-cyber text-cyber-cyan uppercase tracking-[0.5em]" [innerHTML]="('HOME.METRICS_INTRO' | translate) | bicolorize"></h2>
         <p class="text-4xl font-cyber font-bold uppercase tracking-widest text-slate-900 dark:text-white">
           {{ 'HOME.SPEAK_VOLUMES' | translate }}
         </p>

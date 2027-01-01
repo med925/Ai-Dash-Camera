@@ -62,7 +62,7 @@
         <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'HOME.PILLARS_TITLE' | translate }}</h2>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_minmax(260px,0.82fr)_1fr] gap-8 items-center">
 
         <!-- Pilier A -->
         <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
@@ -87,6 +87,12 @@
             </li>
           </ul>
         </div>
+
+        <!-- Image produit 2x2 (centre) -->
+        <figure class="order-first lg:order-none mx-auto w-full max-w-[340px] lg:max-w-none">
+          <img src="assets/mf2-features.jpg" alt="Boîtier MF2 et ses fonctions" class="block dark:hidden w-full rounded-2xl shadow-xl">
+          <img src="assets/mf2-features-dark.png" alt="Boîtier MF2 et ses fonctions" class="hidden dark:block w-full rounded-2xl shadow-xl">
+        </figure>
 
         <!-- Pilier B -->
         <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
@@ -191,6 +197,38 @@
           <p class="text-slate-500 dark:text-nav-grey text-[12px] leading-snug">{{ 'SECTORS.PARTICULIERS.DESC' | translate }}</p>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- DEUX ATOUTS, UNE PLATEFORME -->
+  <section appScrollReveal class="scroll-section py-28 px-6 lg:px-20 relative overflow-hidden transition-colors">
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.ATOUTS_EYEBROW' | translate }}</span>
+        <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white">{{ 'HOME.ATOUTS_TITLE' | translate }}</h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
+          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_A_KICKER' | translate }}</div>
+          <h3 class="text-2xl font-cyber font-bold text-purple-900 dark:text-white mb-3">{{ 'HOME.ATOUTS_A_TITLE' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed mb-6">{{ 'HOME.ATOUTS_A_INTRO' | translate }}</p>
+          <ul class="space-y-3">
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_A_1' | translate }}</span></li>
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_A_2' | translate }}</span></li>
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_A_3' | translate }}</span></li>
+          </ul>
+        </div>
+        <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
+          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_B_KICKER' | translate }}</div>
+          <h3 class="text-2xl font-cyber font-bold text-purple-900 dark:text-white mb-3">{{ 'HOME.ATOUTS_B_TITLE' | translate }}</h3>
+          <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed mb-6">{{ 'HOME.ATOUTS_B_INTRO' | translate }}</p>
+          <ul class="space-y-3">
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_B_1' | translate }}</span></li>
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_B_2' | translate }}</span></li>
+            <li class="flex gap-3 text-sm text-slate-700 dark:text-nav-grey"><span class="text-cyber-cyan flex-none">✓</span><span>{{ 'HOME.ATOUTS_B_3' | translate }}</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -525,6 +563,35 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFORMITÉ RGPD (bande lime) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-cyber-cyan">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="text-[10px] font-mono uppercase tracking-[0.3em] text-[#391F5C] mb-3">{{ 'HOME.CMP_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-4xl font-cyber font-extrabold text-[#160C26] mb-4">{{ 'HOME.CMP_TITLE' | translate }}</h2>
+        <p class="text-[#160C26]/80 text-sm md:text-base leading-relaxed max-w-xl">{{ 'HOME.CMP_TEXT' | translate }}</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-white/70 rounded-2xl p-4 flex gap-3 items-start">
+          <span class="flex-none w-9 h-9 rounded-lg bg-[#391F5C] text-cyber-cyan flex items-center justify-center">▣</span>
+          <span><b class="block font-cyber text-[#160C26] text-sm">{{ 'HOME.CMP_B1_T' | translate }}</b><span class="text-[#160C26]/70 text-xs">{{ 'HOME.CMP_B1_D' | translate }}</span></span>
+        </div>
+        <div class="bg-white/70 rounded-2xl p-4 flex gap-3 items-start">
+          <span class="flex-none w-9 h-9 rounded-lg bg-[#391F5C] text-cyber-cyan flex items-center justify-center">◍</span>
+          <span><b class="block font-cyber text-[#160C26] text-sm">{{ 'HOME.CMP_B2_T' | translate }}</b><span class="text-[#160C26]/70 text-xs">{{ 'HOME.CMP_B2_D' | translate }}</span></span>
+        </div>
+        <div class="bg-white/70 rounded-2xl p-4 flex gap-3 items-start">
+          <span class="flex-none w-9 h-9 rounded-lg bg-[#391F5C] text-cyber-cyan flex items-center justify-center">⚿</span>
+          <span><b class="block font-cyber text-[#160C26] text-sm">{{ 'HOME.CMP_B3_T' | translate }}</b><span class="text-[#160C26]/70 text-xs">{{ 'HOME.CMP_B3_D' | translate }}</span></span>
+        </div>
+        <div class="bg-white/70 rounded-2xl p-4 flex gap-3 items-start">
+          <span class="flex-none w-9 h-9 rounded-lg bg-[#391F5C] text-cyber-cyan flex items-center justify-center">◰</span>
+          <span><b class="block font-cyber text-[#160C26] text-sm">{{ 'HOME.CMP_B4_T' | translate }}</b><span class="text-[#160C26]/70 text-xs">{{ 'HOME.CMP_B4_D' | translate }}</span></span>
         </div>
       </div>
     </div>

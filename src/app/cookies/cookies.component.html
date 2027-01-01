@@ -3,11 +3,11 @@
   <header appScrollReveal class="relative pt-40 pb-16 px-6 overflow-hidden">
     <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[180px] rounded-full pointer-events-none"></div>
     <div class="max-w-4xl mx-auto relative z-10 space-y-5">
-      <nav class="text-[11px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
+      <nav class="text-[13px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
         <a routerLink="/" class="hover:text-cyber-cyan transition-colors">{{ 'NAV.HOME' | translate }}</a>
         <span class="mx-2">›</span>{{ 'COOKIES_PAGE.TITLE' | translate }}
       </nav>
-      <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[10px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
+      <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-white/10 bg-slate-200/60 dark:bg-white/5 text-[12px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan">
         {{ 'COOKIES_PAGE.EYEBROW' | translate }}
       </div>
       <h1 class="text-4xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight text-purple-900 dark:text-white" [innerHTML]="('COOKIES_PAGE.TITLE' | translate) | bicolorize"></h1>
@@ -26,9 +26,9 @@
 
     <!-- actions globales -->
     <div class="flex flex-wrap gap-3">
-      <button type="button" (click)="acceptAll()" class="px-6 py-2.5 rounded-full bg-cyber-cyan text-black font-cyber text-[11px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'COOKIES_PAGE.ACCEPT_ALL' | translate }}</button>
-      <button type="button" (click)="refuseAll()" class="px-6 py-2.5 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[11px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'COOKIES_PAGE.REFUSE_ALL' | translate }}</button>
-      <button type="button" (click)="save()" class="px-6 py-2.5 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[11px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'COOKIES_PAGE.SAVE' | translate }}</button>
+      <button type="button" (click)="acceptAll()" class="px-6 py-2.5 rounded-full bg-cyber-cyan text-black font-cyber text-[13px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'COOKIES_PAGE.ACCEPT_ALL' | translate }}</button>
+      <button type="button" (click)="refuseAll()" class="px-6 py-2.5 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[13px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'COOKIES_PAGE.REFUSE_ALL' | translate }}</button>
+      <button type="button" (click)="save()" class="px-6 py-2.5 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[13px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'COOKIES_PAGE.SAVE' | translate }}</button>
     </div>
 
     <!-- catégories -->
@@ -38,7 +38,7 @@
           <h3 class="font-cyber font-bold text-purple-900 dark:text-white">{{ 'COOKIES_PAGE.NEC_TITLE' | translate }}</h3>
           <p class="text-nav-grey text-sm mt-1">{{ 'COOKIES_PAGE.NEC_DESC' | translate }}</p>
         </div>
-        <span class="shrink-0 text-[11px] font-cyber uppercase tracking-wider text-purple-700 dark:text-cyber-cyan">{{ 'COOKIES_PAGE.NEC_STATE' | translate }}</span>
+        <span class="shrink-0 text-[13px] font-cyber uppercase tracking-wider text-purple-700 dark:text-cyber-cyan">{{ 'COOKIES_PAGE.NEC_STATE' | translate }}</span>
       </div>
 
       <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] px-5 py-5 flex items-start justify-between gap-6">

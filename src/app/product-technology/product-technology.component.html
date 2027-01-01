@@ -4,11 +4,11 @@
   <header appScrollReveal class="relative pt-36 pb-20 px-6 overflow-hidden">
     <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[180px] rounded-full pointer-events-none"></div>
     <div class="max-w-4xl mx-auto relative z-10">
-      <nav class="text-[11px] font-cyber uppercase tracking-[0.3em] text-nav-grey mb-4">
+      <nav class="text-[13px] font-cyber uppercase tracking-[0.3em] text-nav-grey mb-4">
         <a routerLink="/" class="hover:text-cyber-cyan transition-colors">{{ 'NAV.HOME' | translate }}</a>
         <span class="mx-2">›</span>{{ 'NAV.PRODUCT' | translate }}<span class="mx-2">›</span>{{ 'TECH_PAGE.EYEBROW' | translate }}
       </nav>
-      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'TECH_PAGE.EYEBROW' | translate }}</div>
+      <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-3">{{ 'TECH_PAGE.EYEBROW' | translate }}</div>
       <h1 class="text-4xl md:text-6xl font-cyber font-extrabold tracking-tight leading-[1.05] text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.HERO_TITLE' | translate) | bicolorize"></h1>
       <p class="text-nav-grey text-base md:text-lg leading-relaxed mt-5 max-w-2xl">{{ 'TECH_PAGE.HERO_LEAD' | translate }}</p>
     </div>
@@ -18,7 +18,7 @@
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
       <div>
-        <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'TECH_PAGE.EDGE_EYEBROW' | translate }}</div>
+        <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'TECH_PAGE.EDGE_EYEBROW' | translate }}</div>
         <h2 class="text-3xl font-cyber font-bold" [innerHTML]="('TECH_PAGE.EDGE_TITLE' | translate) | bicolorize"></h2>
         <p class="text-purple-100 mt-4 leading-relaxed">{{ 'TECH_PAGE.EDGE_LEAD' | translate }}</p>
         <ul class="mt-6 space-y-2.5">
@@ -33,7 +33,7 @@
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
       <div class="text-center">
-        <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.SEE_EYEBROW' | translate }}</div>
+        <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.SEE_EYEBROW' | translate }}</div>
         <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.SEE_TITLE' | translate) | bicolorize"></h2>
         <p class="text-nav-grey max-w-2xl mx-auto mt-3">{{ 'TECH_PAGE.SEE_LEAD' | translate }}</p>
       </div>
@@ -41,7 +41,7 @@
         <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden">
           <img src="assets/technologie/images/screen-adas.jpg" alt="Vue ADAS — caméra route" class="w-full h-auto">
           <div class="p-6">
-            <div class="text-[11px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan">{{ 'TECH_PAGE.ADAS_KICKER' | translate }}</div>
+            <div class="text-[13px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan">{{ 'TECH_PAGE.ADAS_KICKER' | translate }}</div>
             <h3 class="text-xl font-cyber font-bold text-purple-900 dark:text-white mt-1">{{ 'TECH_PAGE.ADAS_TITLE' | translate }}</h3>
             <p class="text-nav-grey text-sm mt-2">{{ 'TECH_PAGE.ADAS_LEAD' | translate }}</p>
             <ul class="mt-4 space-y-1.5 text-sm text-nav-grey"><li *ngFor="let n of [1,2,3]" class="flex gap-2"><span class="text-cyber-cyan-deep dark:text-cyber-cyan">▸</span>{{ 'TECH_PAGE.ADAS_P'+n | translate }}</li></ul>
@@ -50,7 +50,7 @@
         <div class="rounded-2xl border border-slate-300 dark:border-white/10 bg-white dark:bg-white/[0.03] overflow-hidden">
           <img src="assets/technologie/images/screen-dms.jpg" alt="Vue DMS — caméra conducteur" class="w-full h-auto">
           <div class="p-6">
-            <div class="text-[11px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan">{{ 'TECH_PAGE.DMS_KICKER' | translate }}</div>
+            <div class="text-[13px] font-cyber uppercase tracking-wider text-cyber-cyan-deep dark:text-cyber-cyan">{{ 'TECH_PAGE.DMS_KICKER' | translate }}</div>
             <h3 class="text-xl font-cyber font-bold text-purple-900 dark:text-white mt-1">{{ 'TECH_PAGE.DMS_TITLE' | translate }}</h3>
             <p class="text-nav-grey text-sm mt-2">{{ 'TECH_PAGE.DMS_LEAD' | translate }}</p>
             <ul class="mt-4 space-y-1.5 text-sm text-nav-grey"><li *ngFor="let n of [1,2,3]" class="flex gap-2"><span class="text-cyber-cyan-deep dark:text-cyber-cyan">▸</span>{{ 'TECH_PAGE.DMS_P'+n | translate }}</li></ul>
@@ -65,7 +65,7 @@
     <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
       <img src="assets/technologie/images/camera-3.png" alt="Caméras additionnelles" class="w-full h-auto max-w-sm mx-auto">
       <div>
-        <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.CH_EYEBROW' | translate }}</div>
+        <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.CH_EYEBROW' | translate }}</div>
         <h2 class="text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.CH_TITLE' | translate) | bicolorize"></h2>
         <p class="text-nav-grey mt-4 leading-relaxed">{{ 'TECH_PAGE.CH_LEAD' | translate }}</p>
         <div class="flex gap-3 mt-5">
@@ -79,7 +79,7 @@
   <!-- FLUX DE LA DONNÉE -->
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
-      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.FLOW_EYEBROW' | translate }}</div>
+      <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.FLOW_EYEBROW' | translate }}</div>
       <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.FLOW_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey max-w-2xl mx-auto mt-3">{{ 'TECH_PAGE.FLOW_LEAD' | translate }}</p>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-10 text-left">
@@ -95,7 +95,7 @@
   <!-- SOUVERAINETÉ -->
   <section appScrollReveal class="py-20 px-6 bg-purple-900 text-slate-50">
     <div class="max-w-6xl mx-auto">
-      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'TECH_PAGE.SOV_EYEBROW' | translate }}</div>
+      <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-cyber-cyan mb-2">{{ 'TECH_PAGE.SOV_EYEBROW' | translate }}</div>
       <h2 class="text-3xl md:text-4xl font-cyber font-bold" [innerHTML]="('TECH_PAGE.SOV_TITLE' | translate) | bicolorize"></h2>
       <p class="text-purple-100 max-w-2xl mt-3">{{ 'TECH_PAGE.SOV_LEAD' | translate }}</p>
       <div class="grid md:grid-cols-3 gap-5 mt-10">
@@ -111,7 +111,7 @@
   <!-- R&D REIMS -->
   <section appScrollReveal class="py-20 px-6">
     <div class="max-w-5xl mx-auto">
-      <div class="text-[11px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.RD_EYEBROW' | translate }}</div>
+      <div class="text-[13px] font-cyber uppercase tracking-[0.4em] text-purple-700 dark:text-cyber-cyan mb-2">{{ 'TECH_PAGE.RD_EYEBROW' | translate }}</div>
       <h2 class="text-3xl md:text-4xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.RD_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey mt-4 leading-relaxed max-w-3xl">{{ 'TECH_PAGE.RD_LEAD' | translate }}</p>
       <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mt-8">
@@ -126,8 +126,8 @@
       <h2 class="text-2xl md:text-3xl font-cyber font-bold text-purple-900 dark:text-white" [innerHTML]="('TECH_PAGE.CTA_TITLE' | translate) | bicolorize"></h2>
       <p class="text-nav-grey mt-3">{{ 'TECH_PAGE.CTA_LEAD' | translate }}</p>
       <div class="flex flex-wrap gap-3 justify-center mt-6">
-        <a routerLink="/conformite" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'TECH_PAGE.CTA_COMPLIANCE' | translate }}</a>
-        <a routerLink="/contact" class="px-7 py-3 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[12px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'TECH_PAGE.CTA_DEMO' | translate }}</a>
+        <a routerLink="/conformite" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[14px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'TECH_PAGE.CTA_COMPLIANCE' | translate }}</a>
+        <a routerLink="/contact" class="px-7 py-3 rounded-full border border-slate-400 dark:border-white/20 text-purple-900 dark:text-white font-cyber text-[14px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'TECH_PAGE.CTA_DEMO' | translate }}</a>
       </div>
     </div>
   </section>

@@ -10,7 +10,7 @@
 
     <!-- Left: Texte (carrousel de contenu synchronisé) -->
     <div class="space-y-7 order-1">
-      <div class="text-[10px] font-mono uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.HERO_EYEBROW' | translate }}</div>
+      <div class="text-[12px] font-mono uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.HERO_EYEBROW' | translate }}</div>
       <div class="min-h-[250px] md:min-h-[270px]">
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-cyber font-extrabold leading-[1.05] tracking-tight text-purple-900 dark:text-white">
           {{ currentSlide.t | translate }}<br><span class="text-cyber-cyan">{{ currentSlide.a | translate }}</span>
@@ -22,9 +22,9 @@
         <button routerLink="/solutions" class="px-7 py-3.5 border border-slate-300 dark:border-white/20 text-purple-900 dark:text-white font-bold font-cyber tracking-wide rounded-full hover:border-cyber-cyan hover:text-purple-700 dark:hover:text-cyber-cyan transition-all">{{ 'HOME.HERO_CTA_SOLUTIONS' | translate }}</button>
       </div>
       <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-200 dark:border-white/10 max-w-lg">
-        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_1_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_1_LBL' | translate }}</div></div>
-        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_2_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_2_LBL' | translate }}</div></div>
-        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_3_NUM' | translate }}</div><div class="text-[11px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_3_LBL' | translate }}</div></div>
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_1_NUM' | translate }}</div><div class="text-[13px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_1_LBL' | translate }}</div></div>
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_2_NUM' | translate }}</div><div class="text-[13px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_2_LBL' | translate }}</div></div>
+        <div><div class="font-cyber font-extrabold text-lg text-purple-900 dark:text-white">{{ 'HOME.TRUST_3_NUM' | translate }}</div><div class="text-[13px] text-slate-500 dark:text-nav-grey leading-snug">{{ 'HOME.TRUST_3_LBL' | translate }}</div></div>
       </div>
     </div>
 
@@ -32,14 +32,14 @@
     <div class="relative order-2">
       <div class="relative rounded-3xl border border-cyber-cyan/25 overflow-hidden shadow-2xl cursor-pointer"
            (mouseenter)="pauseCarousel()" (mouseleave)="resumeCarousel()" (click)="nextSlide()">
-        <span class="absolute top-4 left-4 z-10 text-[10px] font-mono uppercase tracking-[0.15em] text-cyber-cyan bg-black/45 backdrop-blur px-2.5 py-1 rounded">MF2 · VISION IA</span>
+        <span class="absolute top-4 left-4 z-10 text-[12px] font-mono uppercase tracking-[0.15em] text-cyber-cyan bg-black/45 backdrop-blur px-2.5 py-1 rounded">MF2 · VISION IA</span>
         <div class="flex transition-transform duration-700 ease-in-out h-[460px]"
              [style.transform]="'translateX(-' + (currentImageIndex * 100) + '%)'">
           <div class="min-w-full h-full" *ngFor="let image of slides">
             <img [src]="image.url" [alt]="image.alt" class="w-full h-full object-cover">
           </div>
         </div>
-        <span class="absolute bottom-4 right-4 z-10 inline-flex items-center gap-2 text-[11px] font-mono text-white bg-black/45 backdrop-blur px-3 py-1.5 rounded-full">
+        <span class="absolute bottom-4 right-4 z-10 inline-flex items-center gap-2 text-[13px] font-mono text-white bg-black/45 backdrop-blur px-3 py-1.5 rounded-full">
           <span class="w-1.5 h-1.5 rounded-full bg-cyber-cyan"></span>{{ 'HOME.HERO_REALTIME' | translate }}
         </span>
       </div>
@@ -61,7 +61,7 @@
     <div class="max-w-7xl mx-auto relative z-10">
 
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.PILLARS_EYEBROW' | translate }}</span>
+        <span class="inline-block text-[12px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.PILLARS_EYEBROW' | translate }}</span>
         <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.PILLARS_TITLE' | translate) | bicolorize"></h2>
       </div>
 
@@ -130,7 +130,7 @@
     <div class="max-w-7xl mx-auto relative z-10">
 
       <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
-        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.SOLUTIONS_SECTOR_EYEBROW' | translate }}</span>
+        <span class="inline-block text-[12px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.SOLUTIONS_SECTOR_EYEBROW' | translate }}</span>
         <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.SOLUTIONS_SECTOR_TITLE' | translate) | bicolorize"></h2>
         <p class="text-slate-600 dark:text-nav-grey text-sm">{{ 'HOME.SOLUTIONS_SECTOR_SUBTITLE' | translate }}</p>
       </div>
@@ -141,7 +141,7 @@
         <div [routerLink]="['/flottes']" class="group cursor-pointer rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all hover:-translate-y-1">
           <div class="h-44 overflow-hidden relative">
             <img src="assets/fleet-truck-longhaul.jpg" [alt]="'SECTORS.FLOTTES.TITLE' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <span class="absolute top-3 left-3 text-[10px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.FLOTTES.KICKER' | translate }}</span>
+            <span class="absolute top-3 left-3 text-[12px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.FLOTTES.KICKER' | translate }}</span>
           </div>
           <div class="p-6 flex flex-col">
             <h3 class="font-cyber font-bold text-xl text-purple-900 dark:text-white mb-2">{{ 'SECTORS.FLOTTES.LABEL' | translate }}</h3>
@@ -153,7 +153,7 @@
         <div [routerLink]="['/auto-ecoles']" class="group cursor-pointer rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all hover:-translate-y-1">
           <div class="h-44 overflow-hidden relative">
             <img src="assets/auto-ecole-street.jpg" [alt]="'SECTORS.AUTO_ECOLES.TITLE' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <span class="absolute top-3 left-3 text-[10px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.AUTO_ECOLES.KICKER' | translate }}</span>
+            <span class="absolute top-3 left-3 text-[12px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.AUTO_ECOLES.KICKER' | translate }}</span>
           </div>
           <div class="p-6 flex flex-col">
             <h3 class="font-cyber font-bold text-xl text-purple-900 dark:text-white mb-2">{{ 'SECTORS.AUTO_ECOLES.LABEL' | translate }}</h3>
@@ -165,7 +165,7 @@
         <div [routerLink]="['/lld-loa']" class="group cursor-pointer rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 hover:border-purple-500 dark:hover:border-cyber-cyan transition-all hover:-translate-y-1">
           <div class="h-44 overflow-hidden relative">
             <img src="assets/lld-keys-closeup.jpg" [alt]="'SECTORS.LLD_LOA.TITLE' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <span class="absolute top-3 left-3 text-[10px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.LLD_LOA.KICKER' | translate }}</span>
+            <span class="absolute top-3 left-3 text-[12px] font-cyber font-bold uppercase tracking-wider bg-cyber-cyan text-black px-2.5 py-1 rounded-full">{{ 'SECTORS.LLD_LOA.KICKER' | translate }}</span>
           </div>
           <div class="p-6 flex flex-col">
             <h3 class="font-cyber font-bold text-xl text-purple-900 dark:text-white mb-2">{{ 'SECTORS.LLD_LOA.LABEL' | translate }}</h3>
@@ -183,7 +183,7 @@
           <div class="h-36 overflow-hidden"><img src="assets/taxi-rank.jpg" [alt]="'SECTORS.TAXIS.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
           <div class="p-5">
             <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.TAXIS.LABEL' | translate }}</h4>
-            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.TAXIS.CARD' | translate }}</p>
+            <p class="text-slate-500 dark:text-nav-grey text-[14px] leading-snug">{{ 'SECTORS.TAXIS.CARD' | translate }}</p>
           </div>
         </div>
 
@@ -191,7 +191,7 @@
           <div class="h-36 overflow-hidden"><img src="assets/transit-bus-city.jpg" [alt]="'SECTORS.TRANSPORT.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
           <div class="p-5">
             <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.TRANSPORT.LABEL' | translate }}</h4>
-            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.TRANSPORT.CARD' | translate }}</p>
+            <p class="text-slate-500 dark:text-nav-grey text-[14px] leading-snug">{{ 'SECTORS.TRANSPORT.CARD' | translate }}</p>
           </div>
         </div>
 
@@ -199,7 +199,7 @@
           <div class="h-36 overflow-hidden"><img src="assets/adr-tanker.jpg" [alt]="'SECTORS.ADR.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
           <div class="p-5">
             <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.ADR.LABEL' | translate }}</h4>
-            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.ADR.CARD' | translate }}</p>
+            <p class="text-slate-500 dark:text-nav-grey text-[14px] leading-snug">{{ 'SECTORS.ADR.CARD' | translate }}</p>
           </div>
         </div>
 
@@ -207,7 +207,7 @@
           <div class="h-36 overflow-hidden"><img src="assets/hero-driver.jpg" [alt]="'SECTORS.PARTICULIERS.LABEL' | translate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
           <div class="p-5">
             <h4 class="font-cyber font-bold text-base text-purple-900 dark:text-white mb-1.5">{{ 'SECTORS.PARTICULIERS.LABEL' | translate }}</h4>
-            <p class="text-slate-500 dark:text-nav-grey text-[12.5px] leading-snug">{{ 'SECTORS.PARTICULIERS.CARD' | translate }}</p>
+            <p class="text-slate-500 dark:text-nav-grey text-[14px] leading-snug">{{ 'SECTORS.PARTICULIERS.CARD' | translate }}</p>
           </div>
         </div>
 
@@ -219,12 +219,12 @@
   <section appScrollReveal class="scroll-section py-28 px-6 lg:px-20 relative overflow-hidden transition-colors" data-surface="content">
     <div class="max-w-7xl mx-auto relative z-10">
       <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
-        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.ATOUTS_EYEBROW' | translate }}</span>
+        <span class="inline-block text-[12px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'HOME.ATOUTS_EYEBROW' | translate }}</span>
         <h2 class="text-4xl md:text-5xl font-cyber font-bold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('HOME.ATOUTS_TITLE' | translate) | bicolorize"></h2>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
         <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
-          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_A_KICKER' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_A_KICKER' | translate }}</div>
           <h3 class="text-2xl font-cyber font-bold text-purple-900 dark:text-white mb-3">{{ 'HOME.ATOUTS_A_TITLE' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed mb-6">{{ 'HOME.ATOUTS_A_INTRO' | translate }}</p>
           <ul class="space-y-3">
@@ -234,7 +234,7 @@
           </ul>
         </div>
         <div class="rounded-3xl border border-slate-200 dark:border-white/10 bg-white/60 dark:bg-white/5 p-8 lg:p-10 backdrop-blur transition-colors">
-          <div class="text-[10px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_B_KICKER' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.2em] text-purple-600 dark:text-cyber-cyan mb-3">{{ 'HOME.ATOUTS_B_KICKER' | translate }}</div>
           <h3 class="text-2xl font-cyber font-bold text-purple-900 dark:text-white mb-3">{{ 'HOME.ATOUTS_B_TITLE' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed mb-6">{{ 'HOME.ATOUTS_B_INTRO' | translate }}</p>
           <ul class="space-y-3">
@@ -263,7 +263,7 @@
       <div class="text-center max-w-3xl mx-auto mb-14">
         <div class="flex items-center justify-center space-x-4 mb-4">
           <div class="h-[1px] w-10 bg-cyber-cyan"></div>
-          <span class="text-[10px] font-cyber text-purple-600 dark:text-cyber-cyan uppercase tracking-[0.4em] font-bold">{{ 'HOME.FUTURE_PROOF_TECH' | translate }}</span>
+          <span class="text-[12px] font-cyber text-purple-600 dark:text-cyber-cyan uppercase tracking-[0.4em] font-bold">{{ 'HOME.FUTURE_PROOF_TECH' | translate }}</span>
           <div class="h-[1px] w-10 bg-cyber-cyan"></div>
         </div>
         <h2 class="text-4xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white">
@@ -277,28 +277,28 @@
 
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
           <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">◉</div>
-          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_01' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_01' | translate }}</div>
           <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.LOCAL_EDGE_PROCESSING' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.LOCAL_EDGE_DESC' | translate }}</p>
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
           <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">⚠</div>
-          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_02' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_02' | translate }}</div>
           <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.OTA_EVOLUTION' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.OTA_EVOLUTION_DESC' | translate }}</p>
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
           <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">◈</div>
-          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_03' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_03' | translate }}</div>
           <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.SENSOR_FUSION' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.SENSOR_FUSION_DESC' | translate }}</p>
         </div>
 
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-6 hover:border-purple-500 dark:hover:border-cyber-cyan transition-colors">
           <div class="w-11 h-11 rounded-xl bg-purple-600/10 dark:bg-cyber-cyan/10 text-purple-700 dark:text-cyber-cyan flex items-center justify-center text-xl mb-4">✓</div>
-          <div class="text-[10px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_04' | translate }}</div>
+          <div class="text-[12px] font-mono uppercase tracking-[0.12em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'HOME.TECH_STACK_04' | translate }}</div>
           <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mt-2 mb-2">{{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY' | translate }}</h3>
           <p class="text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'HOME.COMPLIANCE_TRUST_ACCOUNTABILITY_DESC' | translate }}</p>
         </div>
@@ -320,38 +320,26 @@
 
       <!-- Title & subtitle -->
       <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="inline-block text-[10px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'INSURER.RISK_STRATEGIC_EYEBROW' | translate }}</span>
+        <span class="inline-block text-[12px] font-cyber uppercase tracking-[0.3em] text-purple-600 dark:text-cyber-cyan">{{ 'INSURER.RISK_STRATEGIC_EYEBROW' | translate }}</span>
         <h2 class="text-3xl md:text-4xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('INSURER.RISK_STRATEGIC_TITLE' | translate) | bicolorize"></h2>
         <p class="text-slate-600 dark:text-nav-grey text-sm md:text-base leading-relaxed">
           {{ 'INSURER.HERO_SUBTITLE' | translate }}
         </p>
       </div>
 
-      <!-- Visual indicators -->
-      <div class="flex flex-wrap justify-center gap-4">
-        <div class="flex items-center space-x-3 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 px-4 py-2 rounded-xl">
-          <span class="text-cyber-cyan text-lg">↓</span>
-          <span class="text-[11px] md:text-[12px] font-cyber uppercase tracking-[0.25em]">
-            {{ 'INSURER.METRIC_SINISTRALITE' | translate }}
-          </span>
+      <!-- Indicateurs : 2 blocs (métrique + sous-libellé) comme la maquette -->
+      <div class="flex flex-wrap justify-center gap-6">
+        <div class="rounded-2xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 px-8 py-6 text-center min-w-[280px]">
+          <div class="flex items-center justify-center gap-2 font-cyber font-bold text-xl md:text-2xl text-purple-900 dark:text-white">
+            {{ 'INSURER.METRIC_SINISTRALITE' | translate }} <span class="text-cyber-cyan">↓</span>
+          </div>
+          <div class="mt-2 text-base text-slate-600 dark:text-nav-grey">{{ 'INSURER.METRIC_COUT' | translate }}</div>
         </div>
-        <div class="flex items-center space-x-3 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 px-4 py-2 rounded-xl">
-          <span class="text-cyber-cyan text-lg">↓</span>
-          <span class="text-[11px] md:text-[12px] font-cyber uppercase tracking-[0.25em]">
-            {{ 'INSURER.METRIC_COUT' | translate }}
-          </span>
-        </div>
-        <div class="flex items-center space-x-3 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 px-4 py-2 rounded-xl">
-          <span class="text-cyber-cyan text-lg">↑</span>
-          <span class="text-[11px] md:text-[12px] font-cyber uppercase tracking-[0.25em]">
-            {{ 'INSURER.METRIC_DRIVER_SAFETY' | translate }}
-          </span>
-        </div>
-        <div class="flex items-center space-x-3 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 px-4 py-2 rounded-xl">
-          <span class="text-cyber-cyan text-lg">↑</span>
-          <span class="text-[11px] md:text-[12px] font-cyber uppercase tracking-[0.25em]">
-            {{ 'INSURER.METRIC_MAITRISE' | translate }}
-          </span>
+        <div class="rounded-2xl bg-white dark:bg-white/[0.03] border border-slate-200 dark:border-white/10 px-8 py-6 text-center min-w-[280px]">
+          <div class="flex items-center justify-center gap-2 font-cyber font-bold text-xl md:text-2xl text-purple-900 dark:text-white">
+            {{ 'INSURER.METRIC_DRIVER_SAFETY' | translate }} <span class="text-cyber-cyan">↑</span>
+          </div>
+          <div class="mt-2 text-base text-slate-600 dark:text-nav-grey">{{ 'INSURER.METRIC_MAITRISE' | translate }}</div>
         </div>
       </div>
 
@@ -451,7 +439,7 @@
                  style="background-image: radial-gradient(#D2DB4E 0.7px, transparent 0.7px); background-size: 26px 26px;"></div>
 
             <div class="relative z-10 space-y-8">
-              <div class="flex flex-wrap gap-3 text-[10px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
+              <div class="flex flex-wrap gap-3 text-[12px] font-cyber uppercase tracking-[0.3em] text-nav-grey">
                 <span class="px-3 py-1 rounded-full bg-red-500/10 text-red-400 border border-red-500/40">
                   {{ 'PRODUCTS.PERF_BADGE_HIGH_RISK' | translate }}
                 </span>
@@ -521,7 +509,7 @@
   <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-cyber-cyan" data-surface="lime">
     <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       <div>
-        <div class="text-[10px] font-mono uppercase tracking-[0.3em] text-[#391F5C] mb-3">{{ 'HOME.CMP_EYEBROW' | translate }}</div>
+        <div class="text-[12px] font-mono uppercase tracking-[0.3em] text-[#391F5C] mb-3">{{ 'HOME.CMP_EYEBROW' | translate }}</div>
         <h2 class="text-3xl md:text-4xl font-cyber font-extrabold text-[#160C26] mb-4" [innerHTML]="('HOME.CMP_TITLE' | translate) | bicolorize"></h2>
         <p class="text-[#160C26]/80 text-sm md:text-base leading-relaxed max-w-xl">{{ 'HOME.CMP_TEXT' | translate }}</p>
       </div>

@@ -7,7 +7,7 @@
            [placeholder]="'PILOT.GATE_PLACEHOLDER' | translate"
            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center tracking-[0.3em] focus:outline-none focus:border-purple-700">
     <p *ngIf="error" class="text-red-600 text-[13px] font-semibold mt-2.5">{{ 'PILOT.GATE_ERROR' | translate }}</p>
-    <button type="submit" class="mt-4 w-full px-6 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.GATE_SUBMIT' | translate }}</button>
+    <button type="submit" class="mt-4 w-full px-6 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[14px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.GATE_SUBMIT' | translate }}</button>
   </form>
 </div>
 
@@ -23,7 +23,7 @@
           <div><b class="block text-3xl font-cyber text-cyber-cyan">{{ 'PILOT.HERO_PRICE1' | translate }}</b><span class="text-sm text-purple-200">{{ 'PILOT.HERO_PRICE1_SUB' | translate }}</span></div>
           <div><b class="block text-3xl font-cyber text-cyber-cyan">{{ 'PILOT.HERO_PRICE2' | translate }}</b><span class="text-sm text-purple-200">{{ 'PILOT.HERO_PRICE2_SUB' | translate }}</span></div>
         </div>
-        <a href="#ct" class="inline-flex px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.HERO_CTA' | translate }}</a>
+        <a href="#ct" class="inline-flex px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[14px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.HERO_CTA' | translate }}</a>
         <p class="text-xs text-purple-200/80 mt-3">{{ 'PILOT.HERO_NOTE' | translate }}</p>
       </div>
       <div class="bg-white rounded-t-[18px] p-7 self-end">
@@ -130,7 +130,7 @@
           <span class="text-purple-100">{{ 'PILOT.PIL_R'+n+'_L' | translate }}</span><b class="text-cyber-cyan">{{ 'PILOT.PIL_R'+n+'_V' | translate }}</b>
         </div>
         <p class="text-xs text-purple-200/80 mt-4">{{ 'PILOT.PIL_NOTE' | translate }}</p>
-        <a href="#ct" class="inline-flex mt-5 px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.PIL_CTA' | translate }}</a>
+        <a href="#ct" class="inline-flex mt-5 px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[14px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.PIL_CTA' | translate }}</a>
       </div>
     </div>
   </section>
@@ -181,15 +181,15 @@
         <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_PHONE' | translate }}<input [(ngModel)]="tel" name="tel" type="tel" class="px-3 py-2.5 rounded-lg text-slate-800"></label>
         <label class="grid gap-1.5 text-sm text-purple-100">{{ 'PILOT.FORM_DEPT' | translate }}<input [(ngModel)]="dep" name="dep" class="px-3 py-2.5 rounded-lg text-slate-800"></label>
         <div class="sm:col-span-2">
-          <button type="submit" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[12px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_PREPARE' | translate }}</button>
+          <button type="submit" class="px-7 py-3 rounded-full bg-cyber-cyan text-black font-cyber text-[14px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_PREPARE' | translate }}</button>
         </div>
       </form>
       <div *ngIf="messageReady" class="bg-white text-slate-800 rounded-xl p-5 mt-5">
         <p class="text-sm mb-2">{{ 'PILOT.FORM_READY' | translate }}</p>
         <pre class="whitespace-pre-wrap text-sm bg-slate-100 p-3 rounded-lg">{{ composed }}</pre>
         <div class="flex flex-wrap gap-3 mt-3">
-          <button type="button" (click)="copy()" class="px-5 py-2 rounded-full border border-slate-400 text-purple-900 font-cyber text-[11px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'PILOT.FORM_COPY' | translate }}</button>
-          <a [href]="mailtoHref" class="px-5 py-2 rounded-full bg-cyber-cyan text-black font-cyber text-[11px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_OPEN' | translate }}</a>
+          <button type="button" (click)="copy()" class="px-5 py-2 rounded-full border border-slate-400 text-purple-900 font-cyber text-[13px] uppercase tracking-[0.2em] hover:border-cyber-cyan transition-colors">{{ 'PILOT.FORM_COPY' | translate }}</button>
+          <a [href]="mailtoHref" class="px-5 py-2 rounded-full bg-cyber-cyan text-black font-cyber text-[13px] uppercase tracking-[0.2em] hover:bg-cyber-cyan-deep transition-colors">{{ 'PILOT.FORM_OPEN' | translate }}</a>
         </div>
       </div>
       <p class="text-purple-100 text-sm mt-5">{{ 'PILOT.CT_CONTACT' | translate }}</p>

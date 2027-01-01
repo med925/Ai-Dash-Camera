@@ -11,7 +11,22 @@ module.exports = {
       'cyber-cyan': '#D2DB4E',
       'cyber-cyan-deep': '#B9C22F',
       'cyber-black': '#160C26',
-      'nav-grey': '#94A3B8',
+      // Neutre atténué (texte secondaire en mode sombre) — violacé, pas gris froid
+      'nav-grey': '#B6ABCF',
+      // Neutres de la charte (remplacent le gris froid "slate" de Tailwind) — teintés violet
+      slate: {
+        50:  '#FAF9FC',
+        100: '#F2EFF8',
+        200: '#E5DEF0',
+        300: '#D0C7E0',
+        400: '#A99EC4',
+        500: '#6E6589',
+        600: '#4A4166',
+        700: '#3A3156',
+        800: '#2A2142',
+        900: '#1C1530',
+        950: '#160C26',
+      },
       // Violet de marque (#391F5C) décliné sur l'échelle Tailwind "purple"
       purple: {
         50: '#EDE9F5',

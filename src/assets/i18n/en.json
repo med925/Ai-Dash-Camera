@@ -31,7 +31,8 @@
     "INTEGRATOR": "Integrator",
     "PARTNER": "Partner",
     "COMPLIANCE": "compliance",
-    "CONTACT": "Contact"
+    "CONTACT": "Contact",
+    "CTA_DEMO": "Request a demo"
   },
   "LANG": {
     "FR": "FR",
@@ -148,7 +149,14 @@
     "LEGAL_NOTICE": "Legal notice",
     "COOKIES": "Cookies",
     "TERMS_OF_SERVICE": "Terms of Service",
-    "ALL_RIGHTS_RESERVED": "All Rights Reserved."
+    "ALL_RIGHTS_RESERVED": "All Rights Reserved.",
+    "LOC1": "Reims · Grand Est",
+    "LOC2": "Village by CA — since Nov. 2026",
+    "COL_PRODUCT": "The product",
+    "COL_COMPANY": "Company",
+    "TECH_SHORT": "Technology & AI",
+    "OTHER_SECTORS": "Other sectors",
+    "COPYRIGHT": "© 2027 ACCENT France SAS — 7 Rue Pierre Salmon, 51430 Bezannes (Reims)"
   },
   "SECTORS_COMMON": {
     "CHALLENGES_EYEBROW": "The challenges",

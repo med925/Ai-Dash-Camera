@@ -183,7 +183,9 @@
       "B2_D": "An objective score that lowers fuel consumption and wear.",
       "B3_T": "Evidence & control",
       "B3_D": "Full telematics and black-box video: you decide on facts.",
-      "CTA_TITLE": "Ready to equip your fleet?"
+      "CTA_TITLE": "Ready to equip your fleet?",
+      "CARD": "Claims management, driving scoring, geolocation and video evidence in case of accident. Fewer claims, costs under control.",
+      "CTA": "See the fleets solution"
     },
     "AUTO_ECOLES": {
       "LABEL": "Driving schools",
@@ -204,7 +206,9 @@
       "B2_D": "Video evidence in case of dispute and cabin monitoring.",
       "B3_T": "A school that stands out",
       "B3_D": "A modern image and a differentiator to attract learners.",
-      "CTA_TITLE": "Want to equip your driving school?"
+      "CTA_TITLE": "Want to equip your driving school?",
+      "CARD": "Objective proof of every lesson, teaching support for the learner and protection for the instructor and the vehicle.",
+      "CTA": "See the driving-schools solution"
     },
     "LLD_LOA": {
       "LABEL": "Long-term leasing",
@@ -225,7 +229,9 @@
       "B2_D": "Usage tracking that preserves resale value.",
       "B3_T": "A differentiating service",
       "B3_D": "Structured data, from contract to return.",
-      "CTA_TITLE": "Ready to equip your leasing fleet?"
+      "CTA_TITLE": "Ready to equip your leasing fleet?",
+      "CARD": "Vehicle condition, proof at handover, usage tracking and residual-value protection throughout the contract.",
+      "CTA": "See the LLD & LOA solution"
     },
     "TAXIS": {
       "LABEL": "Taxi / PHV",

@@ -183,7 +183,9 @@
       "B2_D": "Un score objectif qui réduit la consommation de carburant et l'usure.",
       "B3_T": "Preuve & pilotage",
       "B3_D": "Télématique complète et vidéo en boîte noire : vous décidez sur des faits.",
-      "CTA_TITLE": "Prêt à équiper votre flotte ?"
+      "CTA_TITLE": "Prêt à équiper votre flotte ?",
+      "CARD": "Pilotage de la sinistralité, scoring de conduite, géolocalisation et preuve vidéo en cas d'accident. Moins de sinistres, des coûts maîtrisés.",
+      "CTA": "Voir la solution flottes"
     },
     "AUTO_ECOLES": {
       "LABEL": "Auto-écoles",
@@ -204,7 +206,9 @@
       "B2_D": "Preuve vidéo en cas de litige et surveillance de l'habitacle.",
       "B3_T": "Une école qui se distingue",
       "B3_D": "Une image moderne et un argument différenciant pour recruter des élèves.",
-      "CTA_TITLE": "Envie d'équiper votre auto-école ?"
+      "CTA_TITLE": "Envie d'équiper votre auto-école ?",
+      "CARD": "La preuve objective de chaque leçon, un appui pédagogique pour l'élève et une protection pour le moniteur et le véhicule.",
+      "CTA": "Voir la solution auto-écoles"
     },
     "LLD_LOA": {
       "LABEL": "LLD & LOA",
@@ -225,7 +229,9 @@
       "B2_D": "Un suivi d'usage qui préserve la valeur de revente.",
       "B3_T": "Service différenciant",
       "B3_D": "Une donnée cadrée, du contrat à la restitution.",
-      "CTA_TITLE": "Prêt à équiper votre parc en location ?"
+      "CTA_TITLE": "Prêt à équiper votre parc en location ?",
+      "CARD": "État du véhicule, preuve à la restitution, suivi d'usage et protection de la valeur résiduelle sur toute la durée du contrat.",
+      "CTA": "Voir la solution LLD & LOA"
     },
     "TAXIS": {
       "LABEL": "Taxis / VTC",

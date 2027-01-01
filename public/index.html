@@ -109,15 +109,21 @@
   /* ---------- Hero ---------- */
   .hero{background:radial-gradient(120% 90% at 82% -10%,var(--panel-g1) 0%,var(--panel-g2) 45%,var(--panel-g3) 100%);color:var(--on-panel);position:relative;overflow:hidden}
   .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(110% 80% at 70% 0%,#000 30%,transparent 75%);pointer-events:none}
-  .hero-grid{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center;padding:78px 0 84px}
-  @media(min-width:921px){ .hero-grid .shot{order:1} .hero-grid>div:not(.shot){order:2} }
+  .hero-grid{position:relative;display:grid;grid-template-columns:.9fr 1.18fr;gap:52px;align-items:center;padding:78px 0 84px}
+  /* image à DROITE (ordre naturel du DOM), colonne plus large */
   .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(36px,4.8vw,58px);line-height:1.03;letter-spacing:-.02em;margin:18px 0 20px}
   /* Titre hero bicolore dans les deux modes : base blanche (foncé) / bleue (clair), accent toujours JAUNE */
   .hero h1{color:#ffffff}
   html[data-theme="light"] .hero h1{color:var(--violet)}
   @media(prefers-color-scheme:light){:root:not([data-theme]) .hero h1{color:var(--violet)}}
   .hero h1 .hl{color:var(--lime)}
-  .hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--on-panel-soft);max-width:34ch;margin-bottom:28px}
+  .hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--on-panel-soft);max-width:38ch;margin-bottom:28px}
+  /* carrousel de contenu écrit : un seul contenu visible à la fois, synchro avec l'image */
+  .hero-copy{position:relative;min-height:300px}
+  @media(max-width:920px){ .hero-copy{min-height:0} }
+  .hero-copy .hcopy{display:none}
+  .hero-copy .hcopy.active{display:block;animation:hcopyIn .6s ease}
+  @keyframes hcopyIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .hero .eyebrow{color:var(--panel-accent)}
   .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
   .trust{display:flex;flex-wrap:wrap;gap:12px 24px;border-top:1px solid var(--panel-border);padding-top:20px}
@@ -125,7 +131,7 @@
   .trust .num{font-family:var(--display);font-weight:700;font-size:18px;color:var(--on-panel)}
   .trust .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--on-panel-dim);text-transform:uppercase}
   .shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(210,219,78,.25);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
-  .shot .slides{position:relative;height:420px}
+  .shot .slides{position:relative;height:500px}
   .shot .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
   .shot .slide.active{opacity:1}
   .shot .dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:3}
@@ -388,8 +394,28 @@
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow">Flottes &amp; mobilité souveraine · Auto-écoles · LLD &amp; LOA</div>
-      <h1>Voir la route,<br>comprendre la conduite,<br><span class="hl">maîtriser le risque.</span></h1>
-      <p class="lead">La vision embarquée par IA, pensée en France pour les flottes professionnelles, les auto-écoles et les loueurs. Conforme RGPD &amp; AI Act, par conception.</p>
+      <div class="hero-copy" id="heroCopy">
+        <div class="hcopy active">
+          <h1>Voir la route,<br>comprendre la conduite,<br><span class="hl">maîtriser le risque.</span></h1>
+          <p class="lead">La vision embarquée par IA, pensée en France pour les flottes professionnelles, les auto-écoles et les loueurs. Conforme RGPD &amp; AI Act, par conception.</p>
+        </div>
+        <div class="hcopy">
+          <h1>Voir la route,<br><span class="hl">anticiper le danger.</span></h1>
+          <p class="lead">La caméra IA avant analyse la route en temps réel — collisions, piétons, franchissements de ligne — et alerte le conducteur immédiatement. Moins de conduite à risque, moins d'accidents.</p>
+        </div>
+        <div class="hcopy">
+          <h1>Maîtrisez le risque<br><span class="hl">et vos coûts.</span></h1>
+          <p class="lead">La vidéo reste dans le boîtier, chiffrée, en mode boîte noire — conforme RGPD par conception. Vous gardez la preuve en cas de sinistre et réduisez vos coûts d'assurance, de maintenance et d'exploitation.</p>
+        </div>
+        <div class="hcopy">
+          <h1>Des données<br><span class="hl">qui font décider.</span></h1>
+          <p class="lead">Collecte et analyse de données fiables pour les gestionnaires de flottes et les assureurs : scoring de conduite, baisse de la prime d'assurance, diminution du ratio S/P. Des décisions fondées sur des faits.</p>
+        </div>
+        <div class="hcopy">
+          <h1>Une seule IA embarquée,<br><span class="hl">tous vos métiers.</span></h1>
+          <p class="lead">Flottes, auto-écoles, LLD &amp; LOA, taxis, assureurs : la même technologie, déclinée selon vos usages. Installation simple et pilotage à distance.</p>
+        </div>
+      </div>
       <div class="hero-cta">
         <a class="btn btn-lime" href="mf2.html">Découvrir la MF2</a>
         <a class="btn btn-ghost" href="flottes.html">Nos solutions par secteur</a>
@@ -405,10 +431,10 @@
       <span class="tag">MF2 · VISION IA</span>
       <div class="slides" id="heroSlides">
         <img class="slide active" src="images/hero-fleet-cabin.jpg" alt="Vue cabine d'une flotte connectée équipée de la MF2">
-        <img class="slide" src="images/hero-fleet-road.jpg" alt="Flotte de véhicules utilitaires et poids lourd sur autoroute">
         <img class="slide" src="images/hero-adas-night.jpg" alt="Détection ADAS de nuit par la MF2 : tramway, voiture et piétons">
-        <img class="slide" src="images/hero-driver-pro.jpg" alt="Conducteur professionnel équipé de la dashcam MF2">
+        <img class="slide" src="images/hero-fleet-road.jpg" alt="Flotte de véhicules utilitaires et poids lourd sur autoroute">
         <img class="slide" src="images/hero-insurance-dash.jpg" alt="Analyse du risque flotte pour les assureurs">
+        <img class="slide" src="images/hero-driver-pro.jpg" alt="Conducteur professionnel équipé de la dashcam MF2">
       </div>
       <span class="chip"><span class="led"></span>Analyse en temps réel</span>
       <div class="dots" id="heroDots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
@@ -668,14 +694,24 @@
 <script>
 (function(){
   var box=document.getElementById('heroSlides'); if(!box) return;
-  var slides=box.querySelectorAll('.slide'), dots=document.querySelectorAll('#heroDots .dot'), i=0;
-  if(slides.length<2) return;
-  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  setInterval(function(){
-    slides[i].classList.remove('active'); if(dots[i]) dots[i].classList.remove('active');
-    i=(i+1)%slides.length;
-    slides[i].classList.add('active'); if(dots[i]) dots[i].classList.add('active');
-  },5000);
+  var slides=box.querySelectorAll('.slide');
+  var dots=document.querySelectorAll('#heroDots .dot');
+  var copies=document.querySelectorAll('#heroCopy .hcopy');
+  var n=slides.length, i=0, timer=null;
+  if(n<2) return;
+  function show(k){
+    k=((k%n)+n)%n;
+    slides[i].classList.remove('active'); if(dots[i])dots[i].classList.remove('active'); if(copies[i])copies[i].classList.remove('active');
+    i=k;
+    slides[i].classList.add('active'); if(dots[i])dots[i].classList.add('active'); if(copies[i])copies[i].classList.add('active');
+  }
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function stop(){ if(timer){clearInterval(timer);timer=null;} }
+  function start(){ if(reduce)return; stop(); timer=setInterval(function(){show(i+1);},5000); }
+  for(var d=0;d<dots.length;d++){ (function(k){ dots[k].style.cursor='pointer'; dots[k].addEventListener('click',function(){show(k);start();}); })(d); }
+  var shot=document.querySelector('.hero .shot');
+  if(shot){ shot.addEventListener('mouseenter',stop); shot.addEventListener('mouseleave',start); }
+  start();
 })();
 </script>
 <script>

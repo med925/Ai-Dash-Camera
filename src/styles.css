@@ -191,6 +191,10 @@ body.page-section-scroll .scroll-section {
 .evo-dot{fill:#FAF9FC;stroke:#D2DB4E;stroke-width:3}
 .surface-dark .evo-dot{fill:#160C26}
 .surface-light .evo-dot{fill:#FAF9FC}
+/* Version claire : courbe en bleu profond charte (ligne + aire + contour des points) */
+.surface-light .evo-ln{stroke:#160C26}
+.surface-light .evo-area{fill:#160C26}
+.surface-light .evo-dot{stroke:#160C26}
 
 /* Accent du titre sur la bande lime : violet (le lime serait invisible sur fond lime) */
 [data-surface="lime"] .ttl-accent{ color:#391F5C !important; }

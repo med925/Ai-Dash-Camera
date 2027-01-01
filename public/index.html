@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var p=new URLSearchParams(location.search).get('theme');if(!p){try{p=localStorage.getItem('accent-theme');}catch(e){}}if(p==='light'||p==='dark'){document.documentElement.setAttribute('data-theme',p);}try{if(p)localStorage.setItem('accent-theme',p);}catch(e){}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACCENT France — MF2 IA connectée · Flottes, auto-écoles, LLD & LOA</title>
+<meta name="claude:search" content="Page d'accueil du site ACCENT France (aperçu de refonte). Présente la dashcam IA MF2 et les solutions par secteur, avec les flottes, auto-écoles et loueurs LLD/LOA en priorité 2027. Design violet et vert lime, hero avec photo de flotte, cartes secteurs, bande conformité RGPD et AI Act.">
+<meta name="description" content="ACCENT France : la vision embarquée IA souveraine pour les flottes, les auto-écoles et les loueurs (LLD & LOA). RGPD & AI Act native. Conçu et piloté depuis Reims.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root, html[data-theme="dark"]{
+    /* constantes */
+    --violet:#391F5C; --violet-900:#160C26; --violet-800:#1E1133; --violet-700:#2A1845;
+    --lime:#D2DB4E; --lime-deep:#B9C22F;
+    --display:'Bricolage Grotesque',system-ui,sans-serif;
+    --body:'Hanken Grotesk',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
+
+    /* ===== THÈME FONCÉ (par défaut) ===== */
+    /* Surface CONTENU (page + cartes) — claire */
+    --bg:#FAF9FC; --fg:#1C1530; --muted:#6E6589;
+    --card:#ffffff; --line:#E3DEEE; --lavender:#EDE9F5; --kicker:#391F5C;
+    /* Surface PANNEAU (hero, bande produit, piliers, header, footer) — foncée */
+    --panel:#160C26;
+    --panel-g1:#3A2160; --panel-g2:#1E1133; --panel-g3:#160C26;
+    --panel-dev1:#2a1846; --panel-dev2:#160c26;
+    --panel-card:linear-gradient(160deg,rgba(58,33,96,.5),rgba(22,12,38,.2));
+    --on-panel:#ffffff; --on-panel-soft:#C9BEE1; --on-panel-dim:#A99EC4;
+    --panel-border:rgba(255,255,255,.1); --panel-border-lime:rgba(210,219,78,.3);
+    --header-bg:rgba(22,12,38,.9); --chip-bg:rgba(22,12,38,.6); --dot:rgba(255,255,255,.45); --panel-accent:var(--lime);
+  }
+  html[data-theme="light"]{
+    /* ===== THÈME CLAIR (inversé) — violet ↔ blanc, lime stable ===== */
+    --bg:#160C26; --fg:#ffffff; --muted:#B6ABCF;
+    --card:#1E1133; --line:rgba(255,255,255,.12); --lavender:#241638; --kicker:#D2DB4E;
+    --panel:#FAF9FC;
+    --panel-g1:#ffffff; --panel-g2:#F3F0FA; --panel-g3:#EDE9F5;
+    --panel-dev1:#ffffff; --panel-dev2:#EDE9F5;
+    --panel-card:linear-gradient(160deg,rgba(255,255,255,.95),rgba(237,233,245,.6));
+    --on-panel:#1C1530; --on-panel-soft:#4A4166; --on-panel-dim:#6E6589;
+    --panel-border:rgba(22,12,38,.12); --panel-border-lime:rgba(185,194,47,.55);
+    --header-bg:rgba(255,255,255,.96); --chip-bg:rgba(22,12,38,.08); --dot:rgba(22,12,38,.35); --panel-accent:var(--violet);
+  }
+  @media (prefers-color-scheme:light){:root:not([data-theme]){
+    --bg:#160C26; --fg:#ffffff; --muted:#B6ABCF;
+    --card:#1E1133; --line:rgba(255,255,255,.12); --lavender:#241638; --kicker:#D2DB4E;
+    --panel:#FAF9FC;
+    --panel-g1:#ffffff; --panel-g2:#F3F0FA; --panel-g3:#EDE9F5;
+    --panel-dev1:#ffffff; --panel-dev2:#EDE9F5;
+    --panel-card:linear-gradient(160deg,rgba(255,255,255,.95),rgba(237,233,245,.6));
+    --on-panel:#1C1530; --on-panel-soft:#4A4166; --on-panel-dim:#6E6589;
+    --panel-border:rgba(22,12,38,.12); --panel-border-lime:rgba(185,194,47,.55);
+    --header-bg:rgba(255,255,255,.96); --chip-bg:rgba(22,12,38,.08); --dot:rgba(22,12,38,.35); --panel-accent:var(--violet);}}
+  html, body, header, .hero, .prod, .pillars, footer, .card, .mega, .btn-ghost, .feat5 span{transition:background-color .35s ease, color .35s ease, border-color .35s ease}
+  *{box-sizing:border-box;margin:0;padding:0}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--fg);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .mono{font-family:var(--mono)}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+
+  /* ---------- Header ---------- */
+  header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(12px);border-bottom:1px solid rgba(210,219,78,.14)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:8px;color:var(--on-panel)}
+  .brand .b1{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:.01em}
+  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);display:inline-block;transform:translateY(-2px)}
+  .brand .b2{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime)}
+  .brand img{height:36px;width:auto;display:block}
+  .menu{display:flex;align-items:center;gap:26px}
+  .menu>li{list-style:none;position:relative}
+  .menu>li>a{display:flex;align-items:center;gap:6px;color:var(--on-panel-soft);font-size:15px;font-weight:500;transition:color .15s;height:68px}
+  .menu>li>a:hover{color:var(--on-panel)}
+  .menu .caret{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.7}
+  .lock{font-size:12px;opacity:.75}
+
+  /* mega / dropdown */
+  .mega{position:absolute;top:64px;left:50%;transform:translateX(-50%) translateY(8px);background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -28px rgba(22,12,38,.5);padding:16px;opacity:0;visibility:hidden;transition:opacity .16s,transform .16s;min-width:300px}
+  .menu>li:hover .mega{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+  .mega.wide{min-width:560px}
+  .mcol-h{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-deep);padding:6px 10px 8px}
+  .mitem{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:11px;transition:background .14s}
+  .mitem:hover{background:var(--lavender)}
+  .mitem .ic{width:34px;height:34px;border-radius:9px;background:var(--violet);color:var(--lime);display:flex;align-items:center;justify-content:center;flex:none;font-size:16px}
+  .mitem b{font-family:var(--display);font-size:15px;color:var(--fg);display:block}
+  .mitem span{font-size:13px;color:var(--muted);display:block;margin-top:1px}
+  .mega-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+  .mega-sep{grid-column:1/-1;border-top:1px dashed var(--line);margin:8px 2px 2px}
+  .btn{font-family:var(--body);font-weight:600;font-size:15px;border-radius:999px;padding:11px 20px;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,box-shadow .2s,background .2s}
+  .btn-lime{background:var(--lime);color:var(--violet-900)}
+  .btn-lime:hover{transform:translateY(-1px);box-shadow:0 8px 24px -8px rgba(210,219,78,.6)}
+  .btn-ghost{background:transparent;color:var(--on-panel);border:1px solid var(--panel-border)}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+  /* ---------- Bascule de thème + logo adaptatif ---------- */
+  .nav-actions{display:flex;align-items:center;gap:12px}
+  .brand .logo-light{display:block}
+  .brand .logo-dark{display:none}
+  html[data-theme="light"] .brand .logo-light{display:none}
+  html[data-theme="light"] .brand .logo-dark{display:block}
+  .theme-tgl{width:40px;height:40px;border-radius:999px;border:1px solid var(--panel-border-lime);background:transparent;color:var(--on-panel);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:17px;line-height:1;transition:border-color .15s,color .15s,transform .12s;flex:none}
+  .theme-tgl:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-1px)}
+
+  /* ---------- Hero ---------- */
+  .hero{background:radial-gradient(120% 90% at 82% -10%,var(--panel-g1) 0%,var(--panel-g2) 45%,var(--panel-g3) 100%);color:var(--on-panel);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(110% 80% at 70% 0%,#000 30%,transparent 75%);pointer-events:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center;padding:78px 0 84px}
+  @media(min-width:921px){ .hero-grid .shot{order:1} .hero-grid>div:not(.shot){order:2} }
+  .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(36px,4.8vw,58px);line-height:1.03;letter-spacing:-.02em;margin:18px 0 20px}
+  /* Titre hero bicolore dans les deux modes : base blanche (foncé) / bleue (clair), accent toujours JAUNE */
+  .hero h1{color:#ffffff}
+  html[data-theme="light"] .hero h1{color:var(--violet)}
+  @media(prefers-color-scheme:light){:root:not([data-theme]) .hero h1{color:var(--violet)}}
+  .hero h1 .hl{color:var(--lime)}
+  .hero .lead{font-size:clamp(17px,1.6vw,19px);color:var(--on-panel-soft);max-width:34ch;margin-bottom:28px}
+  .hero .eyebrow{color:var(--panel-accent)}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+  .trust{display:flex;flex-wrap:wrap;gap:12px 24px;border-top:1px solid var(--panel-border);padding-top:20px}
+  .trust .t{display:flex;flex-direction:column}
+  .trust .num{font-family:var(--display);font-weight:700;font-size:18px;color:var(--on-panel)}
+  .trust .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--on-panel-dim);text-transform:uppercase}
+  .shot{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(210,219,78,.25);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+  .shot .slides{position:relative;height:420px}
+  .shot .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease}
+  .shot .slide.active{opacity:1}
+  .shot .dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:3}
+  .shot .dots .dot{width:7px;height:7px;border-radius:50%;background:var(--dot);transition:background .2s}
+  .shot .dots .dot.active{background:var(--lime)}
+  .shot .corner{position:absolute;width:22px;height:22px;border:2px solid var(--lime);z-index:2}
+  .shot .c1{top:14px;left:14px;border-right:0;border-bottom:0}
+  .shot .c2{top:14px;right:14px;border-left:0;border-bottom:0}
+  .shot .c3{bottom:14px;left:14px;border-right:0;border-top:0}
+  .shot .c4{bottom:14px;right:14px;border-left:0;border-top:0}
+  .shot .tag{position:absolute;top:16px;left:46px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--lime);background:var(--chip-bg);padding:4px 9px;border-radius:6px;z-index:2}
+  .shot .chip{position:absolute;bottom:16px;right:44px;display:flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;color:var(--on-panel);background:var(--chip-bg);padding:5px 11px;border-radius:999px;z-index:2}
+  .shot .chip .led{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime)}
+
+  /* ---------- Product strip ---------- */
+  .prod{background:var(--panel);color:var(--on-panel);border-top:1px solid rgba(210,219,78,.12);padding:56px 0}
+  .prod-head{max-width:720px;margin:0 auto 32px;text-align:center}
+  .prod-head p{margin-left:auto;margin-right:auto}
+  .prod-figure{background:#fff;border:1px solid var(--panel-border);border-radius:18px;padding:22px;max-width:1040px;margin:0 auto;box-shadow:0 34px 70px -34px rgba(0,0,0,.55)}
+  .prod-figure img{width:100%;height:auto;display:block;border-radius:8px}
+  .prod .pgrid{display:grid;grid-template-columns:1fr minmax(300px,.95fr) 1fr;gap:26px;margin-top:8px;align-items:stretch}
+  .prod .pgrid .pil{display:flex;flex-direction:column}
+  /* image produit : affichée selon le mode (sombre sur section claire, claire sur section sombre) */
+  .prod-mid{border-radius:16px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(0,0,0,.5);max-width:420px;margin:0 auto;width:100%;align-self:center}
+  .prod-mid img{width:100%;height:auto;display:block}
+  .prod-mid .img-dark{display:none}
+  .prod-mid .img-light{display:block}
+  html[data-theme="light"] .prod-mid .img-light{display:none}
+  html[data-theme="light"] .prod-mid .img-dark{display:block}
+  @media(prefers-color-scheme:light){:root:not([data-theme]) .prod-mid .img-light{display:none} :root:not([data-theme]) .prod-mid .img-dark{display:block}}
+
+  /* ===== Inversion de mode d'une section (indépendante du thème global) =====
+     .flip-light : une section normalement "panneau" (sombre) rendue en surface claire.
+     .flip-dark  : une section normalement "contenu" (claire) rendue en surface sombre.
+     On remappe les variables de surface localement — les enfants suivent sans retouche. */
+  html .flip-light{
+    background:var(--bg);color:var(--fg);
+    --on-panel:var(--fg); --on-panel-soft:var(--muted); --on-panel-dim:var(--muted);
+    --panel-accent:var(--kicker); --panel-border:var(--line); --panel-border-lime:var(--line);
+    --panel-card:var(--card); --chip-bg:var(--lavender);
+  }
+  html .flip-dark{
+    background:var(--panel);color:var(--on-panel);
+    --fg:var(--on-panel); --muted:var(--on-panel-soft);
+    --card:var(--panel-card); --line:var(--panel-border); --kicker:var(--panel-accent); --lavender:var(--chip-bg);
+  }
+  .prod .pil .plist{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:15px}
+  .prod .pil .plist li{display:block;position:relative;padding-left:32px;font-size:inherit;color:inherit}
+  .prod .pil .plist li::before{content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;margin:0;border-radius:7px;background:rgba(210,219,78,.16);color:var(--lime);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .prod .pil .plist b{font-family:var(--display);font-weight:700;font-size:15.5px;color:var(--on-panel);display:block;line-height:1.3}
+  .prod .pil .plist span{font-size:14px;color:var(--on-panel-soft);display:block;margin-top:2px}
+  @media(max-width:920px){
+    .prod .pgrid{grid-template-columns:1fr}
+    .prod .pgrid .prod-mid{order:0;max-width:360px}
+    .prod .pgrid .pil:first-of-type{order:1}
+    .prod .pgrid .pil:last-of-type{order:2}
+  }
+  .prod h2{font-family:var(--display);font-weight:700;font-size:clamp(25px,3vw,34px);letter-spacing:-.02em;line-height:1.08;margin-bottom:12px}
+  .prod p{color:var(--on-panel-soft);font-size:16px;max-width:52ch;margin-bottom:22px}
+  .feat5{display:flex;flex-wrap:wrap;gap:10px}
+  .feat5 span{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--on-panel);border:1px solid var(--panel-border-lime);border-radius:999px;padding:7px 14px}
+
+  /* ---------- Sections ---------- */
+  section{padding:76px 0}
+  .sec-head .eyebrow{color:var(--lime-deep)}
+  .sec-head h2{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.4vw,40px);line-height:1.06;letter-spacing:-.02em;margin:12px 0 14px}
+  .sec-head p{color:var(--muted);font-size:17px;max-width:64ch}
+
+  /* priority cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+  .card{position:relative;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden;transition:transform .16s,border-color .18s,box-shadow .25s;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-3px);border-color:var(--violet);box-shadow:0 22px 48px -26px rgba(57,31,92,.45)}
+  .card .media{height:168px;overflow:hidden;position:relative}
+  .card .media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .media img{transform:scale(1.05)}
+  .card .prio{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--violet-900);background:var(--lime);padding:4px 10px;border-radius:999px}
+  .card .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+  .card .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--kicker);font-weight:600}
+  .card h3{font-family:var(--display);font-weight:700;font-size:23px;letter-spacing:-.01em;margin:10px 0 8px}
+  .card p{color:var(--muted);font-size:15px;margin-bottom:18px;flex:1}
+  .go{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--kicker);font-size:15px}
+  .go::after{content:"→";transition:transform .15s}
+  .card:hover .go::after{transform:translateX(4px)}
+
+  /* secondary tiles */
+  .sub{margin-top:52px}
+  .sub-h{display:flex;align-items:baseline;gap:12px;margin-bottom:20px}
+  .sub-h h3{font-family:var(--display);font-size:20px;font-weight:700}
+  .sub-h span{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .tile{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .tile:hover img{transform:scale(1.06)}
+  .tile .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(22,12,38,.85) 10%,rgba(22,12,38,.08) 70%)}
+  .tile b{position:absolute;left:14px;right:14px;bottom:12px;color:#fff;font-family:var(--display);font-size:16px;z-index:2;line-height:1.15}
+  .tile small{display:block;font-family:var(--mono);font-size:10px;color:var(--lime);letter-spacing:.06em;text-transform:uppercase;margin-top:3px}
+  .install{margin-top:26px;border:1px dashed var(--line);border-radius:14px;padding:18px 22px;background:var(--card);font-size:15px;color:var(--muted)}
+  .install b{color:var(--fg)}
+
+  /* pillars */
+  .pillars{background:var(--panel);color:var(--on-panel)}
+  .pillars .sec-head .eyebrow{color:var(--panel-accent)}
+  .pillars .sec-head h2{color:var(--on-panel)}
+  .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+  .pil{border:1px solid var(--panel-border);border-radius:18px;padding:34px 32px;background:var(--panel-card)}
+  .pil .pk{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--panel-accent)}
+  .pil h3{font-family:var(--display);font-weight:700;font-size:25px;margin:14px 0 10px}
+  .pil p{color:var(--on-panel-soft);font-size:15.5px}
+  .pil ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:9px}
+  .pil li{display:flex;gap:10px;font-size:14.5px;color:var(--on-panel-soft)}
+  .pil li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);margin-top:7px;flex:none}
+
+  /* compliance */
+  .compliance{background:var(--lime)}
+  .comp-in{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .comp-in h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,3.2vw,36px);color:var(--violet-900);letter-spacing:-.02em;line-height:1.1}
+  .comp-in p{color:#3a2d12;font-size:16px;margin-top:14px;max-width:46ch}
+  .badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .badge{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.55);border-radius:12px;padding:14px 16px}
+  .badge .ic{width:34px;height:34px;border-radius:8px;background:var(--violet);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:600;font-size:12px;flex:none}
+  .badge b{font-family:var(--display);font-size:15px;color:var(--violet-900)}
+  .badge small{display:block;color:#4a3d22;font-size:12.5px}
+
+  /* footer */
+  footer{background:var(--panel);color:var(--on-panel-soft);padding:60px 0 36px}
+  .fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;gap:30px}
+  footer h5{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
+  footer a{color:var(--on-panel-soft);font-size:14.5px;display:block;margin-bottom:10px;transition:color .14s}
+  footer a:hover{color:var(--on-panel)}
+  .fbrand .b1{font-family:var(--display);font-weight:800;font-size:20px;color:var(--on-panel)}
+  .fbrand .flogo{height:34px;width:auto;display:block;margin-bottom:4px}
+  .fbrand .logo-light{display:block}
+  .fbrand .logo-dark{display:none}
+  html[data-theme="light"] .fbrand .logo-light{display:none}
+  html[data-theme="light"] .fbrand .logo-dark{display:block}
+  @media(prefers-color-scheme:light){
+    :root:not([data-theme]) .fbrand .logo-light{display:none}
+    :root:not([data-theme]) .fbrand .logo-dark{display:block}
+  }
+  .fbrand p{font-size:14px;margin:14px 0;max-width:34ch;color:var(--on-panel-dim)}
+  .fbrand .fslogan{font-family:var(--mono);font-weight:600;font-size:13px;letter-spacing:.04em;color:var(--lime);margin:14px 0}
+  .fbot{border-top:1px solid var(--panel-border);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--on-panel-dim)}
+
+  @media(max-width:920px){
+    .menu{display:none}
+    .hero-grid,.prod-in,.comp-in,.pgrid{grid-template-columns:1fr;gap:32px}
+    .cards{grid-template-columns:1fr}
+    .tiles{grid-template-columns:1fr 1fr}
+    .fgrid{grid-template-columns:1fr 1fr}
+  }
+
+  /* ===== Sections vision (Cœur Innovation / Risque / Évolution) ===== */
+  .inno-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+  .inno{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:26px 24px}
+  .inno .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--kicker);font-weight:600}
+  .inno h3{font-family:var(--display);font-weight:700;font-size:17px;margin:10px 0 8px;color:var(--fg)}
+  .inno p{font-size:14px;color:var(--muted)}
+  .inno-stat{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:center;align-items:center;margin-top:28px;font-family:var(--mono);font-size:13px;color:var(--muted);text-align:center}
+  .inno-stat b{color:var(--lime);font-size:20px;font-family:var(--display)}
+  .risk-stats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:34px}
+  .risk-chip{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px 22px;min-width:240px;text-align:center}
+  .risk-chip .t{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--kicker);font-weight:600}
+  .risk-chip .v{font-family:var(--display);font-weight:700;font-size:16px;color:var(--fg);margin-top:4px}
+  .risk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  .risk-col{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:26px 24px}
+  .risk-col h3{font-family:var(--display);font-weight:700;font-size:16px;margin-bottom:14px;color:var(--fg)}
+  .risk-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .risk-col li{position:relative;padding-left:24px;font-size:14px;color:var(--muted)}
+  .risk-col li::before{content:"✓";position:absolute;left:0;top:0;color:var(--lime);font-weight:700}
+  .evo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .evo{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:28px 26px}
+  .evo .ph{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--kicker);font-weight:600}
+  .evo h3{font-family:var(--display);font-weight:700;font-size:18px;margin:8px 0 10px;color:var(--fg)}
+  .evo p{font-size:14px;color:var(--muted)}
+  .evo .score{margin-top:14px;font-family:var(--display);font-weight:800;font-size:21px;color:var(--lime)}
+  .evo .enote{margin-top:6px;font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:var(--muted)}
+  .inno .ic,.risk-col .ic{width:42px;height:42px;border-radius:11px;background:var(--lavender);color:var(--kicker);display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+  /* mini-graphe de progression */
+  .evo-cap{text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--kicker);margin-top:30px}
+  .evo-chart{max-width:760px;margin:14px auto 0}
+  .evo-chart svg{width:100%;height:auto;display:block;overflow:visible}
+  .evo-chart .axis{stroke:var(--line);stroke-width:1;stroke-dasharray:4 5}
+  .evo-chart .ln{fill:none;stroke:var(--lime);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+  .evo-chart .area{fill:var(--lime);opacity:.12}
+  .evo-chart .dot{fill:var(--card);stroke:var(--lime);stroke-width:3}
+  .evo-xlabels{display:grid;grid-template-columns:repeat(3,1fr);max-width:760px;margin:10px auto 0;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+  @media(max-width:920px){.inno-grid,.risk-grid,.evo-grid{grid-template-columns:1fr}}
+
+  /* ===== En-tête fixe à contraste automatique =====
+     La bande supérieure s'inverse selon la section derrière elle :
+     - section CLAIRE dessous  -> en-tête SOMBRE  (.hdr-dark)
+     - section SOMBRE dessous  -> en-tête CLAIR   (.hdr-light)
+     Piloté en JS (classe sur <header>), indépendant du thème global. */
+  header.hdr-dark{  --hbg:rgba(22,12,38,.92);  --htext:#ffffff; --hsoft:#C9BEE1; --hborder:rgba(210,219,78,.20); }
+  header.hdr-light{ --hbg:rgba(250,249,252,.97); --htext:#1C1530; --hsoft:#5A5176; --hborder:rgba(22,12,38,.10); }
+  header{background:var(--hbg,var(--header-bg));border-bottom:1px solid var(--hborder,rgba(210,219,78,.14))}
+  header .brand{color:var(--htext,var(--on-panel))}
+  header .menu>li>a{color:var(--hsoft,var(--on-panel-soft))}
+  header .menu>li>a:hover{color:var(--htext,var(--on-panel))}
+  header .theme-tgl{color:var(--htext,var(--on-panel));border-color:var(--hborder,var(--panel-border-lime))}
+  header .theme-tgl:hover{color:var(--lime);border-color:var(--lime)}
+  /* logo adaptatif : piloté par la couleur de l'en-tête, pas par le thème global */
+  header.hdr-dark  .brand .logo-light{display:block}
+  header.hdr-dark  .brand .logo-dark{display:none}
+  header.hdr-light .brand .logo-light{display:none}
+  header.hdr-light .brand .logo-dark{display:block}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="logo-light" src="images/logo-white.png" alt="ACCENT France"><img class="logo-dark" src="images/logo.png" alt="ACCENT France"></a>
+    <ul class="menu">
+      <li>
+        <a href="#">Le produit <i class="caret"></i></a>
+        <div class="mega wide">
+          <div class="mega-grid">
+            <a class="mitem" href="mf2.html"><span class="ic">▣</span><span><b>MF2 IA connectée</b><span>Le boîtier 5-en-1 — double caméra</span></span></a>
+            <a class="mitem" href="fonctionnalites.html"><span class="ic">⚙</span><span><b>Fonctionnalités</b><span>V1 Essentiel · V2 Pack+ · MF2 Poids</span></span></a>
+            <a class="mitem" href="technologie.html"><span class="ic">◎</span><span><b>Technologie &amp; IA souveraine</b><span>Edge, vision nocturne, détection</span></span></a>
+            <a class="mitem" href="conformite.html"><span class="ic">✓</span><span><b>Conformité RGPD &amp; AI Act</b><span>Traitement local, anonymisation</span></span></a>
+          </div>
+        </div>
+      </li>
+      <li>
+        <a href="#">Nos solutions <i class="caret"></i></a>
+        <div class="mega wide">
+          <div class="mcol-h">Cibles prioritaires</div>
+          <div class="mega-grid">
+            <a class="mitem" href="flottes.html"><span class="ic">🚚</span><span><b>Flottes (VUL &amp; PL)</b><span>Pilotage, sinistralité, scoring</span></span></a>
+            <a class="mitem" href="auto-ecoles.html"><span class="ic">🎓</span><span><b>Auto-écoles</b><span>Preuve, pédagogie, protection</span></span></a>
+            <a class="mitem" href="lld-loa.html"><span class="ic">🔑</span><span><b>LLD &amp; LOA</b><span>Restitution, état, valeur résiduelle</span></span></a>
+            <span></span>
+            <div class="mega-sep"></div>
+          </div>
+          <div class="mcol-h">Autres secteurs</div>
+          <div class="mega-grid">
+            <a class="mitem" href="transport.html"><span class="ic">🚌</span><span><b>Transport en commun</b><span>Bus · autocar · scolaire</span></span></a>
+            <a class="mitem" href="adr.html"><span class="ic">⚠</span><span><b>Marchandises dangereuses</b><span>Transport ADR</span></span></a>
+            <a class="mitem" href="particuliers.html"><span class="ic">🚗</span><span><b>Particuliers</b><span>Novices &amp; malussés</span></span></a>
+            <a class="mitem" href="taxis.html"><span class="ic">🚕</span><span><b>Taxis / VTC</b><span>Preuve &amp; sécurité</span></span></a>
+          </div>
+        </div>
+      </li>
+      <li><a href="assurance.html">Assurance</a></li>
+      <li><a href="investisseurs.html">Investisseurs <span class="lock">🔒</span></a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-tgl" id="themeTgl" type="button" aria-label="Basculer le thème clair ou foncé" title="Thème clair / foncé">◐</button>
+      <a class="btn btn-lime" href="contact.html">Demander une démo</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" data-surface="panel">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Flottes &amp; mobilité souveraine · Auto-écoles · LLD &amp; LOA</div>
+      <h1>Voir la route,<br>comprendre la conduite,<br><span class="hl">maîtriser le risque.</span></h1>
+      <p class="lead">La vision embarquée par IA, pensée en France pour les flottes professionnelles, les auto-écoles et les loueurs. Conforme RGPD &amp; AI Act, par conception.</p>
+      <div class="hero-cta">
+        <a class="btn btn-lime" href="mf2.html">Découvrir la MF2</a>
+        <a class="btn btn-ghost" href="flottes.html">Nos solutions par secteur</a>
+      </div>
+      <div class="trust">
+        <div class="t"><span class="num">5-en-1</span><span class="lbl">ADAS · DMS · Vision nocturne · Géoloc · Scoring</span></div>
+        <div class="t"><span class="num">Edge IA</span><span class="lbl">Traitement à bord</span></div>
+        <div class="t"><span class="num">Reims</span><span class="lbl">Village by CA · Grand Est</span></div>
+      </div>
+    </div>
+    <div class="shot">
+      <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+      <span class="tag">MF2 · VISION IA</span>
+      <div class="slides" id="heroSlides">
+        <img class="slide active" src="images/hero-fleet-cabin.jpg" alt="Vue cabine d'une flotte connectée équipée de la MF2">
+        <img class="slide" src="images/hero-fleet-road.jpg" alt="Flotte de véhicules utilitaires et poids lourd sur autoroute">
+        <img class="slide" src="images/hero-adas-night.jpg" alt="Détection ADAS de nuit par la MF2 : tramway, voiture et piétons">
+        <img class="slide" src="images/hero-driver-pro.jpg" alt="Conducteur professionnel équipé de la dashcam MF2">
+        <img class="slide" src="images/hero-insurance-dash.jpg" alt="Analyse du risque flotte pour les assureurs">
+      </div>
+      <span class="chip"><span class="led"></span>Analyse en temps réel</span>
+      <div class="dots" id="heroDots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCT STRIP -->
+<div class="prod flip-light" data-surface="content">
+  <div class="wrap">
+    <div class="prod-head">
+      <div class="eyebrow" style="color:var(--panel-accent)">Ce que fait la Dashcam MF2 IA</div>
+      <h2>Un hardware, deux missions</h2>
+    </div>
+    <div class="pgrid">
+      <div class="pil">
+        <div class="pk">Mission 1 · Sécurité</div>
+        <h3>Sécurité &amp; qualité de conduite</h3>
+        <p>La caméra route et la caméra conducteur réunies, pour un coaching en temps réel et un score de conduite objectif.</p>
+        <ul class="plist">
+          <li><b>ADAS — sécurité route</b><span>Anti-collision, piétons, franchissement de ligne, distance de sécurité.</span></li>
+          <li><b>DMS — surveillance conducteur</b><span>Fatigue, distraction, téléphone, ceinture.</span></li>
+          <li><b>Coaching en cabine</b><span>Alertes et conseils au bon moment, en temps réel.</span></li>
+          <li><b>Score de conduite</b><span>Une note objective pour suivre et améliorer la conduite.</span></li>
+        </ul>
+      </div>
+      <figure class="prod-mid">
+        <img class="img-dark" src="images/mf2-features-dark.png" alt="Boîtier MF2 et ses fonctions — vision charte sombre">
+        <img class="img-light" src="images/mf2-features.jpg" alt="Boîtier MF2 et ses fonctions — vision claire">
+      </figure>
+      <div class="pil">
+        <div class="pk">Mission 2 · Télématique</div>
+        <h3>Télématique de mobilité</h3>
+        <p>Au-delà de la sécurité, la Dashcam MF2 IA pilote toute l'activité de la flotte.</p>
+        <ul class="plist">
+          <li><b>Trajets &amp; arrêts</b><span>Suivi des trajets et des arrêts en temps réel.</span></li>
+          <li><b>Conducteurs &amp; missions</b><span>Gestion des conducteurs et suivi des missions.</span></li>
+          <li><b>Maintenance &amp; administratif</b><span>Entretien, réparations et paperasse centralisés.</span></li>
+          <li><b>Suivi d'exploitation</b><span>Carburant, température des cabines réfrigérées, pression des pneus.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOLUTIONS -->
+<section id="solutions" class="flip-dark" data-surface="panel">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Nos solutions par secteur</div>
+      <p>Nous concentrons d'abord la MF2 là où elle crée le plus de valeur : les flottes, les auto-écoles et les loueurs.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="media"><span class="prio">Priorité 2027</span><img src="images/fleet-truck-longhaul.jpg" alt="Flotte poids lourds"></div>
+        <div class="body">
+          <div class="kicker">Flottes · VUL &amp; PL</div>
+          <h3>Flottes</h3>
+          <p>Pilotage de la sinistralité, scoring de conduite, géolocalisation et preuve vidéo en cas d'accident. Moins de sinistres, des coûts maîtrisés.</p>
+          <a class="go" href="flottes.html">Voir la solution flottes</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><span class="prio">Priorité 2027</span><img src="images/auto-ecole-street.jpg" alt="Voiture auto-école équipée de la MF2"></div>
+        <div class="body">
+          <div class="kicker">Auto-écoles</div>
+          <h3>Auto-écoles</h3>
+          <p>La preuve objective de chaque leçon, un appui pédagogique pour l'élève et une protection pour le moniteur et le véhicule.</p>
+          <a class="go" href="auto-ecoles.html">Voir la solution auto-écoles</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="media"><span class="prio">Priorité 2027</span><img src="images/lld-keys-closeup.jpg" alt="Remise de clés LLD LOA"></div>
+        <div class="body">
+          <div class="kicker">LLD &amp; LOA</div>
+          <h3>LLD &amp; LOA</h3>
+          <p>État du véhicule, preuve à la restitution, suivi d'usage et protection de la valeur résiduelle sur toute la durée du contrat.</p>
+          <a class="go" href="lld-loa.html">Voir la solution LLD &amp; LOA</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="sub">
+      <div class="sub-h"><h3>Autres secteurs</h3><span>— nous pouvons aussi les équiper</span></div>
+      <div class="tiles">
+        <a class="tile" href="transport.html"><img src="images/transit-bus-city.jpg" alt="Transport en commun"><div class="ov"></div><b>Transport en commun<small>Bus · autocar · scolaire</small></b></a>
+        <a class="tile" href="adr.html"><img src="images/adr-tanker.jpg" alt="Transport ADR"><div class="ov"></div><b>Marchandises dangereuses<small>Transport ADR</small></b></a>
+        <a class="tile" href="particuliers.html"><img src="images/lld-keys-red.jpg" alt="Particuliers"><div class="ov"></div><b>Particuliers<small>Novices &amp; malussés</small></b></a>
+        <a class="tile" href="taxis.html"><img src="images/taxi-rank.jpg" alt="Taxis et VTC"><div class="ov"></div><b>Taxis / VTC<small>Preuve &amp; sécurité</small></b></a>
+      </div>
+      <div class="install"><b>Réseaux, intégrateurs, loueurs, particuliers :</b> nous pouvons aussi installer la MF2 pour vous, quel que soit votre véhicule.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<div class="pillars flip-light" data-surface="content">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Deux atouts, une plateforme</div>
+        <h2>De la vision embarquée à la donnée qui compte</h2>
+      </div>
+      <div class="pgrid">
+        <div class="pil">
+          <div class="pk">MobilityTech · flottes</div>
+          <h3>Piloter la flotte au quotidien</h3>
+          <p>La MF2 équipe le véhicule et fait remonter ce qui aide vraiment l'exploitant à décider.</p>
+          <ul>
+            <li>Scoring de conduite et prévention des risques</li>
+            <li>Géolocalisation et gestion de flotte intégrées</li>
+            <li>Preuve vidéo horodatée en cas d'accident</li>
+          </ul>
+        </div>
+        <div class="pil">
+          <div class="pk">InsurTech · assurance</div>
+          <h3>La donnée qui aide l'assureur à suivre ses flottes</h3>
+          <p>Pour les assureurs et MGA qui veulent accompagner les flottes qu'ils couvrent.</p>
+          <ul>
+            <li>Une sinistralité documentée, pas déclarative</li>
+            <li>Des indicateurs de risque fiables et partageables</li>
+            <li>Un dialogue assureur–flotte fondé sur des faits</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CŒUR INNOVATION -->
+<div class="flip-dark" data-surface="panel">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Technologie pérenne</div>
+        <h2>Cœur innovation</h2>
+        <p>Nous n'enregistrons pas seulement des vidéos : la MF2 comprend l'environnement et interprète les situations de conduite en temps réel — une IA avancée alliée à un matériel de qualité industrielle.</p>
+      </div>
+      <div class="inno-grid">
+        <div class="inno"><div class="ic">◉</div><div class="k">Prévention</div><h3>Coaching du conducteur</h3><p>Notifications vocales claires pour diminuer les infractions et améliorer le scoring.</p></div>
+        <div class="inno"><div class="ic">⚠</div><div class="k">Sécurité active</div><h3>Alertes en temps réel</h3><p>Détection rapide des situations à risque et alerte du conducteur au bon moment.</p></div>
+        <div class="inno"><div class="ic">◈</div><div class="k">Réactivité</div><h3>Intervention plus rapide</h3><p>Accès rapide aux preuves, immobilisation réduite, continuité des opérations.</p></div>
+        <div class="inno"><div class="ic">✓</div><div class="k">Conformité</div><h3>Confiance &amp; responsabilité</h3><p>Rapports réguliers et séquences vidéo faciles à auditer, sans alourdir le quotidien.</p></div>
+      </div>
+      <div class="inno-stat"><span>Fiabilité système <b>99 %</b></span><span>Qualité de conduite — <b>scoring + coaching</b></span></div>
+    </div>
+  </section>
+</div>
+
+<!-- RISQUE -> AVANTAGE STRATÉGIQUE -->
+<div class="flip-light" data-surface="content">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Avantage stratégique</div>
+        <h2>Transformer le risque routier en avantage stratégique</h2>
+        <p>Une plateforme d'intelligence embarquée conforme RGPD, conçue pour les flottes critiques, les opérateurs publics et les assureurs européens.</p>
+      </div>
+      <div class="risk-stats">
+        <div class="risk-chip"><div class="t">Sinistralité ↓</div><div class="v">Coût moyen par sinistre</div></div>
+        <div class="risk-chip"><div class="t">Sécurité conducteur ↑</div><div class="v">Maîtrise actuarielle du risque</div></div>
+      </div>
+      <div class="risk-grid">
+        <div class="risk-col"><div class="ic">▤</div><h3>Gouvernance du risque</h3><ul><li>Données exploitables pour direction risques &amp; compliance</li><li>Tableaux de bord exécutifs</li><li>KPI sécurité normalisés</li></ul></div>
+        <div class="risk-col"><div class="ic">⚿</div><h3>Conformité européenne intégrée</h3><ul><li>RGPD – Privacy by Design – CNIL</li><li>Adaptable aux législations locales UE</li><li>Documentation juridique fournie</li></ul></div>
+        <div class="risk-col"><div class="ic">◍</div><h3>Impact ESG</h3><ul><li>Réduction des accidents = impact sociétal</li><li>Réduction CO₂ via conduite optimisée</li><li>Contribution à la sécurité publique</li></ul></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ÉVOLUTION DE LA SÉCURITÉ -->
+<div class="flip-dark" data-surface="panel">
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Analytique de performance</div>
+        <h2>L'évolution de la sécurité</h2>
+        <p>La transition d'une conduite réactive vers une protection proactive propulsée par l'IA, pour les conducteurs comme pour les passagers.</p>
+      </div>
+      <div class="evo-cap">Indice de performance sécurité</div>
+      <div class="evo-chart">
+        <svg viewBox="0 0 720 180" role="img" aria-label="Progression de l'indice de sécurité sur les trois phases">
+          <line class="axis" x1="0" y1="150" x2="720" y2="150"/>
+          <path class="area" d="M120,138 L360,92 L600,42 L600,150 L120,150 Z"/>
+          <polyline class="ln" points="120,138 360,92 600,42"/>
+          <circle class="dot" cx="120" cy="138" r="7"/>
+          <circle class="dot" cx="360" cy="92" r="7"/>
+          <circle class="dot" cx="600" cy="42" r="7"/>
+        </svg>
+        <div class="evo-xlabels"><span>Réactive</span><span>Proactive (ADAS)</span><span>Optimisée (DMS+VSS)</span></div>
+      </div>
+      <div class="evo-grid">
+        <div class="evo"><div class="ph">Phase 01 · Réactive</div><h3>Surveillance conventionnelle</h3><p>Forte dépendance aux réflexes du conducteur. Taux d'incident : référence.</p><div class="score">Baseline</div></div>
+        <div class="evo"><div class="ph">Phase 02 · Proactive (ADAS+DMS)</div><h3>Alertes actives</h3><p>ADAS : alertes de collision et de franchissement de ligne. DMS : fatigue, distraction, somnolence.</p><div class="score">−70 % de conduite à risque</div><div class="enote">−20 à −40 % d'accidents · objectif pilote (vs groupe témoin)</div></div>
+        <div class="evo"><div class="ph">Phase 03 · Optimisée (DMS+VSS)</div><h3>Synergie totale</h3><p>Analyse cabine par IA et synchronisation cloud 24/7, conducteur &amp; passagers.</p><div class="score">99,8 % de risque atténué</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- COMPLIANCE -->
+<div class="compliance" data-surface="lime">
+  <section>
+    <div class="wrap comp-in">
+      <div>
+        <div class="eyebrow" style="color:var(--violet)">Souveraineté &amp; conformité</div>
+        <h2>RGPD &amp; AI Act, par conception.</h2>
+        <p>Le traitement se fait à bord, les tiers sont floutés, et aucune image ne part sans déclencheur ni consentement. La donnée reste au service de la sécurité — jamais de la sanction.</p>
+      </div>
+      <div class="badges">
+        <div class="badge"><span class="ic">▣</span><span><b>Traitement edge</b><small>À bord, pas de serveur distant</small></span></div>
+        <div class="badge"><span class="ic">◍</span><span><b>Anonymisation</b><small>Tiers floutés automatiquement</small></span></div>
+        <div class="badge"><span class="ic">⚿</span><span><b>Chiffrement</b><small>Carte SD chiffrée AES</small></span></div>
+        <div class="badge"><span class="ic">◰</span><span><b>Mode vie privée</b><small>Mode mandat dédié</small></span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer data-surface="panel">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <img class="flogo logo-light" src="images/logo-white.png" alt="ACCENT France">
+        <img class="flogo logo-dark" src="images/logo.png" alt="ACCENT France">
+        <p>Nous vous apportons l'avenir du numérique avec des solutions innovantes en IA et IoT qui orientent l'économie mondiale vers un horizon plus sûr et plus durable.</p>
+        <p class="fslogan">Think smart, Drivers Do Right</p>
+        <div class="mono" style="font-size:13px;color:var(--on-panel-dim)">Reims · Grand Est<br>Village by CA — depuis nov. 2026</div>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <a href="index.html">Accueil</a><a href="mf2.html">Le produit</a><a href="#solutions">Nos solutions</a><a href="#">Offre pilote 🔒</a><a href="investisseurs.html">Investisseurs 🔒</a>
+      </div>
+      <div>
+        <h5>Le produit</h5>
+        <a href="mf2.html">MF2 IA connectée</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="technologie.html">Technologie &amp; IA</a><a href="conformite.html">Conformité</a>
+      </div>
+      <div>
+        <h5>Nos solutions</h5>
+        <a href="flottes.html">Flottes</a><a href="auto-ecoles.html">Auto-écoles</a><a href="lld-loa.html">LLD &amp; LOA</a><a href="assurance.html">Assurance</a><a href="#">Autres secteurs</a>
+      </div>
+      <div>
+        <h5>Société</h5>
+        <a href="apropos.html">À propos</a><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2027 ACCENT France SAS — 7 Rue Pierre Salmon, 51430 Bezannes (Reims)</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="politique-confidentialite.html">Politique de confidentialité</a> · <a href="cookies.html">Gérer les cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var box=document.getElementById('heroSlides'); if(!box) return;
+  var slides=box.querySelectorAll('.slide'), dots=document.querySelectorAll('#heroDots .dot'), i=0;
+  if(slides.length<2) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  setInterval(function(){
+    slides[i].classList.remove('active'); if(dots[i]) dots[i].classList.remove('active');
+    i=(i+1)%slides.length;
+    slides[i].classList.add('active'); if(dots[i]) dots[i].classList.add('active');
+  },5000);
+})();
+</script>
+<script>
+/* theme : automatique (suit le systeme) + bouton pour forcer, propage via l'URL */
+(function(){
+  var btn=document.getElementById('themeTgl');
+  function eff(){var d=document.documentElement.getAttribute('data-theme');if(d==='light'||d==='dark')return d;try{return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}catch(e){return 'dark';}}
+  function sync(){if(!btn)return;var l=eff()==='light';btn.textContent=l?'☾':'◐';btn.setAttribute('aria-pressed',l?'true':'false');}
+  function links(){
+    var d=document.documentElement.getAttribute('data-theme');var forced=(d==='light'||d==='dark');
+    var as=document.querySelectorAll('a[href]');
+    for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(!h||!/\.html($|[?#])/.test(h))continue;
+      var hash='';var hi=h.indexOf('#');if(hi>=0){hash=h.slice(hi);h=h.slice(0,hi);}
+      h=h.replace(/[?&]theme=(light|dark)/,'').replace(/\?$/,'');
+      if(forced){h+=(h.indexOf('?')>=0?'&':'?')+'theme='+d;}
+      as[i].setAttribute('href',h+hash);}
+    try{var u=new URL(location.href);if(forced)u.searchParams.set('theme',d);else u.searchParams.delete('theme');history.replaceState(null,'',u.pathname.split('/').pop()+(u.search||'')+(u.hash||''));}catch(e){}
+  }
+  sync();links();
+  if(btn)btn.addEventListener('click',function(){var next=(eff()==='light')?'dark':'light';document.documentElement.setAttribute('data-theme',next);try{localStorage.setItem('accent-theme',next);}catch(e){}sync();links();if(window.__updateHeaderContrast)window.__updateHeaderContrast();});
+  try{var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');if(mq&&mq.addEventListener)mq.addEventListener('change',function(){if(!document.documentElement.getAttribute('data-theme')){sync();links();if(window.__updateHeaderContrast)window.__updateHeaderContrast();}});}catch(e){}
+})();
+</script>
+<script>
+/* En-tête à contraste automatique : inverse la bande supérieure selon la section derrière elle. */
+(function(){
+  var header=document.querySelector('header');
+  if(!header) return;
+  var surfaces=[].slice.call(document.querySelectorAll('[data-surface]'));
+  function themeLight(){
+    var d=document.documentElement.getAttribute('data-theme');
+    if(d==='light') return true;
+    if(d==='dark')  return false;
+    try{ return !(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches); }catch(e){ return false; }
+  }
+  /* une surface est-elle CLAIRE dans le thème courant ?  lime toujours ; content claire en foncé ; panel claire en clair */
+  function surfIsLight(surf,tl){ if(surf==='lime')return true; if(surf==='content')return !tl; return tl; }
+  function update(){
+    var probeY=header.offsetHeight+2, tl=themeLight(), cur=null;
+    for(var i=0;i<surfaces.length;i++){
+      var r=surfaces[i].getBoundingClientRect();
+      if(r.top<=probeY && r.bottom>probeY){ cur=surfaces[i]; break; }
+    }
+    if(!cur) cur=surfaces[0];
+    var light=surfIsLight(cur.getAttribute('data-surface'),tl);
+    header.classList.toggle('hdr-dark',  light);   /* section claire -> en-tête sombre */
+    header.classList.toggle('hdr-light', !light);  /* section sombre -> en-tête clair  */
+  }
+  update();
+  window.__updateHeaderContrast=update;
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update);
+})();
+</script>
+</body>
+</html>

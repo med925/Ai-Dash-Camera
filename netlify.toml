@@ -1,5 +1,14 @@
-# Déploiement statique : Netlify sert directement nos pages HTML validées (dossier public/).
-# Pas de build Angular — les fichiers sont servis tels quels.
+# Déploiement de l'application Angular (accent-website).
+# Netlify installe les dépendances, construit en production et publie dist/accent-website.
 [build]
-  publish = "public"
-  command = "echo 'Static HTML site — no build step'"
+  publish = "dist/accent-website"
+  command = "npm ci && npx ng build --configuration production"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+# Routing SPA : toutes les routes (/produit, /assurance, ...) servent index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

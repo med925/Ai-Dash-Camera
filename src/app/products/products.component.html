@@ -28,530 +28,272 @@
     </div>
   </section>
 
-  <section appScrollReveal class="scroll-section relative min-h-screen flex flex-col justify-center pt-20 pb-10 overflow-hidden px-6 lg:px-20">
-  
-  <div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-cyber-cyan/10 blur-[150px] rounded-full pointer-events-none animate-pulse"></div>
-  <div class="absolute bottom-[10%] left-[-5%] w-[400px] h-[400px] bg-cyber-cyan/5 blur-[120px] rounded-full pointer-events-none"></div>
-
-  <div class="max-w-7xl mx-auto w-full z-10 flex flex-col gap-12 lg:gap-16">
-    <!-- Three aligned divs above the dashcam -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end lg:items-center text-center lg:text-left">
-      <div class="space-y-0 lg:space-y-0 lg:col-span-7">
-        <h1 class="text-3xl md:text-5xl font-cyber font-extrabold uppercase tracking-tighter leading-none text-purple-900 dark:text-white">
-          {{ 'PRODUCTS.HERO_DRIVE' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.HERO_SMARTER' | translate }}</span><br>
-          {{ 'PRODUCTS.HERO_DRIVE' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.HERO_SAFER' | translate }}</span>
-        </h1>
-      </div>
-      <div class="w-full flex flex-col items-center text-center lg:items-start lg:text-left lg:col-span-5">
-        <p class="text-slate-700 dark:text-nav-grey text-lg md:text-base leading-relaxed font-normal tracking-widest [text-shadow:0_0_1px_rgba(0,0,0,0.08)] border-l-2 border-cyber-cyan pl-6 mx-auto lg:mx-0 max-w-md w-full lg:w-auto">
-          {{ 'PRODUCTS.HERO_SUBTITLE_LINE1' | translate }}<br>
-          {{ 'PRODUCTS.HERO_SUBTITLE_LINE2' | translate }}
-        </p>
-        <div class="mt-6 flex justify-center lg:justify-start w-full">
-          <button [routerLink]="['/contact']" 
-                  class="group px-8 py-3 bg-cyber-cyan text-black font-cyber font-bold uppercase tracking-[0.2em] rounded-xl shadow-[0_0_30px_rgba(217,227,63,0.4)] hover:shadow-[0_0_50px_rgba(217,227,63,0.6)] hover:scale-105 transition-all duration-300">
-            {{ 'PRODUCTS.HERO_REQUEST_DEMO' | translate }}
-            <span class="inline-block ml-2 group-hover:translate-x-2 transition-transform">→</span>
-          </button>
-        </div>
+  <!-- 1. HERO INTRO (panel) -->
+  <section appScrollReveal class="scroll-section py-20 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="panel">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-4">{{ 'PRODUCTS.P_HERO_EYEBROW' | translate }}</div>
+      <h1 class="text-4xl md:text-6xl font-cyber font-extrabold uppercase tracking-tighter leading-none text-purple-900 dark:text-white">
+        {{ 'PRODUCTS.P_HERO_TITLE_1' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.P_HERO_TITLE_2' | translate }}</span>
+      </h1>
+      <p class="mt-6 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed max-w-3xl mx-auto">{{ 'PRODUCTS.P_HERO_LEAD' | translate }}</p>
+      <div class="mt-8 flex flex-wrap gap-4 justify-center">
+        <button [routerLink]="['/contact']" fragment="contact-form" class="px-8 py-4 bg-cyber-cyan text-[#160C26] font-cyber font-black uppercase tracking-widest rounded-xl hover:-translate-y-1 transition-transform">{{ 'NAV.CTA_DEMO' | translate }}</button>
+        <a [routerLink]="['/fonctionnalites']" class="px-8 py-4 border border-purple-300 dark:border-white/20 text-purple-900 dark:text-white font-cyber font-bold uppercase tracking-widest rounded-xl hover:border-cyber-cyan transition-colors">{{ 'PRODUCTS.P_HERO_CTA_FEATURES' | translate }}</a>
       </div>
     </div>
+  </section>
 
-    <!-- Dashcam + orbit on separate line -->
-    <div class="relative flex justify-center items-center w-full">
-      <div class="absolute w-[120%] h-[120%] bg-cyber-cyan/10 blur-[100px] rounded-full opacity-10"></div>
-      
-      <div class="relative product-orbit">
-        <img src="assets/doubledash.png" 
-             alt="AI Dashcam foreground" 
-             class="product-orbit-image relative z-10 w-full max-w-[540px] drop-shadow-[0_35px_35px_rgba(217,227,63,0.25)] grayscale-[10%] hover:grayscale-0 transition-all duration-700 hover:scale-[1.02]">
-
-        <!-- Advantage Orbit Cards (Mobile, stacked below dashcam image) -->
-        <div class="mt-8 grid grid-cols-1 gap-4 lg:hidden">
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_DUAL_FHD_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_DUAL_FHD_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_EDGE_AI_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_EDGE_AI_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_LTE_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_LTE_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_CLOUD_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_CLOUD_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_COACHING_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_COACHING_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_NIGHT_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_NIGHT_TEXT' | translate }}
-            </p>
-          </div>
-          <div class="bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 rounded-2xl p-4 shadow-sm">
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_EVENTS_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_EVENTS_TEXT' | translate }}
-            </p>
-          </div>
-        </div>
-
-        <!-- Advantage Orbit Cards (Desktop) -->
-        <div class="hidden lg:block">
-          <!-- Top Left -->
-          <div class="product-orbit-card orbit-1 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_DUAL_FHD_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_DUAL_FHD_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Top Right -->
-          <div class="product-orbit-card orbit-2 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_EDGE_AI_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_EDGE_AI_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Mid Left Upper -->
-          <div class="product-orbit-card orbit-3 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_LTE_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_LTE_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Mid Right Upper -->
-          <div class="product-orbit-card orbit-4 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_CLOUD_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_CLOUD_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Mid Left Lower -->
-          <div class="product-orbit-card orbit-5 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_COACHING_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_COACHING_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Mid Right Lower -->
-          <div class="product-orbit-card orbit-6 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_NIGHT_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_NIGHT_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Bottom Left -->
-          <div class="product-orbit-card orbit-7 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_TAMPER_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_TAMPER_TEXT' | translate }}
-            </p>
-          </div>
-
-          <!-- Bottom Right -->
-          <div class="product-orbit-card orbit-8 bg-slate-300 dark:bg-white/[0.03] border border-slate-400 dark:border-white/10 shadow-sm dark:shadow-[0_0_35px_rgba(0,0,0,0.7)]">
-            <div class="product-orbit-connector"></div>
-            <h4 class="text-[13px] font-cyber font-bold uppercase tracking-[0.25em] mb-1 text-purple-900 dark:text-white">
-              {{ 'PRODUCTS.ORBIT_FLEET_TITLE' | translate }}
-            </h4>
-            <p class="text-[13px] text-nav-grey leading-relaxed">
-              {{ 'PRODUCTS.ORBIT_FLEET_TEXT' | translate }}
-            </p>
-          </div>
-        </div>
+  <!-- 2. LE BOÎTIER (content) -->
+  <section id="boitier" appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="content">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_BOX_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_BOX_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_BOX_LEAD' | translate }}</p>
       </div>
-    </div>
-  </div>
-</section>
-
-  <section appScrollReveal class="scroll-section py-32 px-6">
-    <div class="max-w-7xl mx-auto">
-      <div class="text-center mb-20">
-        <h2 class="text-center text-4xl font-cyber font-bold mb-20 uppercase tracking-[0.2em] text-purple-900 dark:text-white">
-          {{ 'PRODUCTS.CORE_FEATURES_TITLE' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.CORE_FEATURES_HIGHLIGHT' | translate }}</span>
-        </h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- 1. ADAS -->
-        <div class="p-8 rounded-3xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 flex flex-col group hover:bg-slate-400 dark:hover:bg-white/[0.04] transition-all shadow-sm">
-          <h3 class="text-lg font-cyber font-bold uppercase mb-3 text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.MODULE1_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-xs leading-relaxed mb-6 flex-grow">
-            {{ 'PRODUCTS.MODULE1_TEXT' | translate }}
-          </p>
-          <ul class="space-y-2 mt-auto">
-            <li *ngFor="let i of [1,2,3,4,5]; let idx = index" class="flex items-center gap-2 text-nav-grey text-xs">
-              <i class="fa-solid text-cyber-cyan flex-shrink-0 w-4 text-center" [ngClass]="module1Icons[idx]"></i>
-              <span>{{ 'PRODUCTS.MODULE1_ITEM_' + i | translate }}</span>
-            </li>
-          </ul>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">◉</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_1_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_1_D' | translate }}</p>
         </div>
-        <!-- 2. DMS -->
-        <div class="p-8 rounded-3xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 flex flex-col group hover:bg-slate-400 dark:hover:bg-white/[0.04] transition-all shadow-sm">
-          <h3 class="text-lg font-cyber font-bold uppercase mb-3 text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.MODULE2_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-xs leading-relaxed mb-6 flex-grow">
-            {{ 'PRODUCTS.MODULE2_TEXT' | translate }}
-          </p>
-          <ul class="space-y-2 mt-auto">
-            <li *ngFor="let i of [1,2,3,4,5]; let idx = index" class="flex items-center gap-2 text-nav-grey text-xs">
-              <i class="fa-solid text-cyber-cyan flex-shrink-0 w-4 text-center" [ngClass]="module2Icons[idx]"></i>
-              <span>{{ 'PRODUCTS.MODULE2_ITEM_' + i | translate }}</span>
-            </li>
-          </ul>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">▣</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_2_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_2_D' | translate }}</p>
         </div>
-        <!-- 3. Fleet Management Dashboard -->
-        <div class="p-8 rounded-3xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 flex flex-col group hover:bg-slate-400 dark:hover:bg-white/[0.04] transition-all shadow-sm">
-          <h3 class="text-lg font-cyber font-bold uppercase mb-3 text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.CORE_GEO_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-xs leading-relaxed mb-6 flex-grow">
-            {{ 'PRODUCTS.CORE_GEO_TEXT' | translate }}
-          </p>
-          <ul class="space-y-2 mt-auto">
-            <li *ngFor="let i of [1,2,3,4,5,6,7]; let idx = index" class="flex items-center gap-2 text-nav-grey text-xs">
-              <i class="fa-solid text-cyber-cyan flex-shrink-0 w-4 text-center" [ngClass]="coreGeoIcons[idx]"></i>
-              <span>{{ 'PRODUCTS.CORE_GEO_ITEM_' + i | translate }}</span>
-            </li>
-          </ul>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">◐</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_3_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_3_D' | translate }}</p>
         </div>
-        <!-- 4. Driving Quality Score -->
-        <div class="p-8 rounded-3xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 flex flex-col group hover:bg-slate-400 dark:hover:bg-white/[0.04] transition-all shadow-sm">
-          <h3 class="text-lg font-cyber font-bold uppercase mb-3 text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.CORE_SCORING_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-xs leading-relaxed mb-6 flex-grow">
-            {{ 'PRODUCTS.CORE_SCORING_TEXT' | translate }}
-          </p>
-          <ul class="space-y-2 mt-auto">
-            <li *ngFor="let i of [1,2,3,4]; let idx = index" class="flex items-center gap-2 text-nav-grey text-xs">
-              <i class="fa-solid text-cyber-cyan flex-shrink-0 w-4 text-center" [ngClass]="coreScoringIcons[idx]"></i>
-              <span>{{ 'PRODUCTS.CORE_SCORING_ITEM_' + i | translate }}</span>
-            </li>
-          </ul>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">◍</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_4_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_4_D' | translate }}</p>
         </div>
-        <!-- 6. Cabin Monitoring Camera -->
-        <div class="p-8 rounded-3xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 flex flex-col group hover:bg-slate-400 dark:hover:bg-white/[0.04] transition-all shadow-sm">
-          <h3 class="text-lg font-cyber font-bold uppercase mb-3 text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.CORE_CABIN_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-xs leading-relaxed mb-6 flex-grow">
-            {{ 'PRODUCTS.CORE_CABIN_TEXT' | translate }}
-          </p>
-          <ul class="space-y-2 mt-auto">
-            <li *ngFor="let i of [1,2,3,4]; let idx = index" class="flex items-center gap-2 text-nav-grey text-xs">
-              <i class="fa-solid text-cyber-cyan flex-shrink-0 w-4 text-center" [ngClass]="coreCabinIcons[idx]"></i>
-              <span>{{ 'PRODUCTS.CORE_CABIN_ITEM_' + i | translate }}</span>
-            </li>
-          </ul>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">⚿</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_5_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_5_D' | translate }}</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">◈</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_BOX_6_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_BOX_6_D' | translate }}</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section appScrollReveal class="scroll-section py-32 px-6">
-    <div class="max-w-7xl mx-auto">
-      <h2 class="text-center text-4xl font-cyber font-bold mb-20 uppercase tracking-[0.2em] text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.ADVANTAGES_TITLE' | translate) | bicolorize"></h2>
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="p-8 rounded-2xl bg-slate-300 dark:bg-transparent border border-slate-400 dark:border-white/10 shadow-sm hover:border-cyber-cyan/50 transition-all">
-          <h4 class="text-cyber-cyan font-cyber font-bold uppercase mb-4 tracking-widest">
-            {{ 'PRODUCTS.ADV_SECURITY_TITLE' | translate }}
-          </h4>
-          <p class="text-nav-grey text-xs leading-relaxed">
-            {{ 'PRODUCTS.ADV_SECURITY_TEXT' | translate }}
-          </p>
+  <!-- 3. LE 5-EN-1 (panel) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="panel">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_FIVE_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_FIVE_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_FIVE_LEAD' | translate }}</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">⚠</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIVE_1_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_FIVE_1_S' | translate }}</span>
         </div>
-        <div class="p-8 rounded-2xl bg-slate-300 dark:bg-transparent border border-slate-400 dark:border-white/10 shadow-sm hover:border-cyber-cyan/50 transition-all">
-          <h4 class="text-cyber-cyan font-cyber font-bold uppercase mb-4 tracking-widest">
-            {{ 'PRODUCTS.ADV_FLEXIBILITY_TITLE' | translate }}
-          </h4>
-          <p class="text-nav-grey text-xs leading-relaxed">
-            {{ 'PRODUCTS.ADV_FLEXIBILITY_TEXT' | translate }}
-          </p>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">◉</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIVE_2_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_FIVE_2_S' | translate }}</span>
         </div>
-        <div class="p-8 rounded-2xl bg-slate-300 dark:bg-transparent border border-slate-400 dark:border-white/10 shadow-sm hover:border-cyber-cyan/50 transition-all">
-          <h4 class="text-cyber-cyan font-cyber font-bold uppercase mb-4 tracking-widest">
-            {{ 'PRODUCTS.ADV_COMPLIANCE_TITLE' | translate }}
-          </h4>
-          <p class="text-nav-grey text-xs leading-relaxed">
-            {{ 'PRODUCTS.ADV_COMPLIANCE_TEXT' | translate }}
-          </p>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">◐</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIVE_3_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_FIVE_3_S' | translate }}</span>
         </div>
-        <div class="p-8 rounded-2xl bg-slate-300 dark:bg-transparent border border-slate-400 dark:border-white/10 shadow-sm hover:border-cyber-cyan/50 transition-all">
-          <h4 class="text-cyber-cyan font-cyber font-bold uppercase mb-4 tracking-widest">
-            {{ 'PRODUCTS.ADV_INSURANCE_TITLE' | translate }}
-          </h4>
-          <p class="text-nav-grey text-xs leading-relaxed">
-            {{ 'PRODUCTS.ADV_INSURANCE_TEXT' | translate }}
-          </p>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">◍</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIVE_4_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_FIVE_4_S' | translate }}</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">★</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIVE_5_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_FIVE_5_S' | translate }}</span>
+        </div>
+      </div>
+      <div class="text-center mt-8 text-sm text-slate-600 dark:text-nav-grey">+ <b class="text-purple-900 dark:text-white">Bouton SOS</b> &nbsp;·&nbsp; <b class="text-purple-900 dark:text-white">FMS</b> &nbsp;·&nbsp; <b class="text-purple-900 dark:text-white">3ᵉ caméra</b> (option)</div>
+    </div>
+  </section>
+
+  <!-- 4. S'INSTALLE PARTOUT (content) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="content">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_FIT_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_FIT_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_FIT_LEAD' | translate }}</p>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5">
+          <img src="assets/fleet-truck-longhaul.jpg" alt="MF2 poids lourd" class="w-full h-44 object-cover">
+          <div class="px-5 py-3 font-cyber font-bold text-sm text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_TRUCK' | translate }}</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5">
+          <img src="assets/transit-bus-city.jpg" alt="MF2 autocar / bus" class="w-full h-44 object-cover">
+          <div class="px-5 py-3 font-cyber font-bold text-sm text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_BUS' | translate }}</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5">
+          <img src="assets/school-bus1.jpg" alt="MF2 bus scolaire" class="w-full h-44 object-cover">
+          <div class="px-5 py-3 font-cyber font-bold text-sm text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_SCHOOL' | translate }}</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5">
+          <img src="assets/adr-tanker.jpg" alt="MF2 citerne / ADR" class="w-full h-44 object-cover">
+          <div class="px-5 py-3 font-cyber font-bold text-sm text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_TANKER' | translate }}</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5">
+          <img src="assets/taxi1.jpg" alt="MF2 taxi / VTC" class="w-full h-44 object-cover">
+          <div class="px-5 py-3 font-cyber font-bold text-sm text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_TAXI' | translate }}</div>
+        </div>
+        <div class="rounded-2xl border border-dashed border-cyber-cyan/50 bg-cyber-cyan/5 flex items-center justify-center text-center p-6">
+          <div>
+            <div class="font-cyber font-bold text-lg text-purple-900 dark:text-white">{{ 'PRODUCTS.P_FIT_YOURS_T' | translate }}</div>
+            <div class="text-sm text-slate-600 dark:text-nav-grey mt-1.5">{{ 'PRODUCTS.P_FIT_YOURS_D' | translate }}</div>
+          </div>
         </div>
       </div>
     </div>
   </section>
- 
-  <section appScrollReveal class="scroll-section py-32 px-6 lg:px-20 space-y-64">
-    <div class="max-w-7xl mx-auto">
-      
-      <div class="text-center mb-32">
-        <h2 class="text-center text-4xl font-cyber font-bold mb-20 uppercase tracking-[0.2em] text-purple-900 dark:text-white">
-          {{ 'PRODUCTS.SMART_FEATURES_TITLE' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.SMART_FEATURES_SUBTITLE' | translate }}</span>
-        </h2>
-      </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-center">
-        <div class="space-y-6">
-          <div class="text-[12px] font-cyber text-cyber-cyan tracking-[0.4em] uppercase">
-            {{ 'PRODUCTS.MODULE_01' | translate }}
-          </div>
-          <h3 class="text-3xl font-cyber font-bold uppercase">
-            {{ 'PRODUCTS.MODULE1_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-sm md:text-base leading-relaxed border-l-2 border-cyber-cyan pl-6">
-            {{ 'PRODUCTS.MODULE1_TEXT' | translate }}
-          </p>
-        </div>
-        <div class="relative h-[300px] md:h-[450px] w-full group">
-          <div class="absolute -inset-4 bg-cyber-cyan/5 blur-2xl group-hover:bg-cyber-cyan/10 transition-all"></div>
-          <img src="assets/dash-camera7.jpg" class="h-full w-full object-cover rounded-3xl border border-white/10 shadow-2xl grayscale hover:grayscale-0 transition duration-700" alt="ADAS">
-        </div>
+  <!-- 5. PLATEFORME (panel) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="panel">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_PLAT_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_PLAT_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_PLAT_LEAD' | translate }}</p>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-center">
-        <div class="relative h-[300px] md:h-[450px] w-full group order-2 lg:order-1">
-          <div class="absolute -inset-4 bg-blue-500/5 blur-2xl group-hover:bg-blue-500/10 transition-all"></div>
-          <img src="assets/dms-module-02.png" class="h-full w-full object-cover rounded-3xl border border-white/10 shadow-2xl grayscale hover:grayscale-0 transition duration-700" alt="DMS">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">▣</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_PLAT_1_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_PLAT_1_S' | translate }}</span>
         </div>
-        <div class="space-y-6 order-1 lg:order-2">
-          <div class="text-[12px] font-cyber text-cyber-cyan tracking-[0.4em] uppercase">
-            {{ 'PRODUCTS.MODULE_02' | translate }}
-          </div>
-          <h3 class="text-3xl font-cyber font-bold uppercase text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.MODULE2_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-sm md:text-base leading-relaxed border-l-2 border-white/20 pl-6">
-            {{ 'PRODUCTS.MODULE2_TEXT' | translate }}
-          </p>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">◍</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_PLAT_2_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_PLAT_2_S' | translate }}</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">▤</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_PLAT_3_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_PLAT_3_S' | translate }}</span>
+        </div>
+        <div class="p-6 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-center">
+          <div class="text-cyber-cyan text-2xl mb-3">◈</div>
+          <b class="block font-cyber font-bold text-purple-900 dark:text-white">{{ 'PRODUCTS.P_PLAT_4_T' | translate }}</b>
+          <span class="text-xs text-slate-600 dark:text-nav-grey">{{ 'PRODUCTS.P_PLAT_4_S' | translate }}</span>
         </div>
       </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-center">
-        <div class="space-y-6">
-          <div class="text-[12px] font-cyber text-cyber-cyan tracking-[0.4em] uppercase">
-            {{ 'PRODUCTS.MODULE_03' | translate }}
-          </div>
-          <h3 class="text-3xl font-cyber font-bold uppercase">
-            {{ 'PRODUCTS.MODULE3_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-sm md:text-base leading-relaxed border-l-2 border-cyber-cyan pl-6">
-            {{ 'PRODUCTS.MODULE3_TEXT' | translate }}
-          </p>
-        </div>
-        <div class="relative h-[300px] md:h-[450px] w-full group">
-          <div class="absolute -inset-4 bg-cyber-cyan/5 blur-2xl group-hover:bg-cyber-cyan/10 transition-all"></div>
-          <img src="assets/module-03-human-detection.png" class="h-full w-full object-cover rounded-3xl border border-white/10 shadow-2xl grayscale hover:grayscale-0 transition duration-700" alt="Human Detection">
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-32 items-center">
-        <div class="relative h-[300px] md:h-[450px] w-full group order-2 lg:order-1">
-          <div class="absolute -inset-4 bg-blue-500/5 blur-2xl group-hover:bg-blue-500/10 transition-all"></div>
-          <img src="assets/module-04-gps-tracking.png" class="h-full w-full object-cover rounded-3xl border border-white/10 shadow-2xl grayscale hover:grayscale-0 transition duration-700" alt="GPS">
-        </div>
-        <div class="space-y-6 order-1 lg:order-2">
-          <div class="text-[12px] font-cyber text-cyber-cyan tracking-[0.4em] uppercase">
-            {{ 'PRODUCTS.MODULE_04' | translate }}
-          </div>
-          <h3 class="text-3xl font-cyber font-bold uppercase text-purple-900 dark:text-white">
-            {{ 'PRODUCTS.MODULE4_TITLE' | translate }}
-          </h3>
-          <p class="text-nav-grey text-sm md:text-base leading-relaxed border-l-2 border-white/20 pl-6">
-            {{ 'PRODUCTS.MODULE4_TEXT' | translate }}
-          </p>
-        </div>
-      </div>
-
-
+      <div class="text-center mt-8 text-sm text-slate-600 dark:text-nav-grey max-w-2xl mx-auto">{{ 'PRODUCTS.P_PLAT_PLUS' | translate }}</div>
     </div>
   </section>
 
-
-  <section appScrollReveal class="scroll-section py-32 px-6 lg:px-20 bg-slate-200 dark:bg-white/[0.01] border-y border-slate-300 dark:border-white/5">
-  <div class="max-w-7xl mx-auto">
-    
-    <div class="mb-20">
-      <h2 class="text-center text-4xl font-cyber font-bold mb-20 uppercase tracking-[0.2em] text-purple-900 dark:text-white">
-        {{ 'PRODUCTS.TECH_SPEC_TITLE' | translate }} <span class="text-cyber-cyan">{{ 'PRODUCTS.TECH_SPEC_HIGHLIGHT' | translate }}</span>
-      </h2>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-20 gap-y-2">
-      
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4 rounded-t">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_STORAGE' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal max-w-[250px] [text-shadow:0_0_1px_rgba(0,0,0,0.1)]" [innerHTML]="'PRODUCTS.TECH_STORAGE_TEXT' | translate"></span>
+  <!-- 6. LA GAMME (content) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="content">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_RANGE_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_RANGE_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_RANGE_LEAD' | translate }}</p>
       </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_CONNECTIVITY' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal max-w-[250px] [text-shadow:0_0_1px_rgba(0,0,0,0.1)] leading-relaxed" [innerHTML]="'PRODUCTS.TECH_CONNECTIVITY_TEXT' | translate"></span>
+      <div class="grid md:grid-cols-3 gap-5 items-start">
+        <div class="p-8 rounded-3xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="text-[11px] font-mono uppercase tracking-[0.3em] text-cyber-cyan mb-2">{{ 'PRODUCTS.P_RANGE_V1_LVL' | translate }}</div>
+          <h3 class="font-cyber font-extrabold text-2xl text-purple-900 dark:text-white">{{ 'PRODUCTS.P_RANGE_V1_NAME' | translate }}</h3>
+          <div class="inline-block mt-2 mb-5 text-xs font-bold px-3 py-1 rounded-full bg-cyber-cyan/15 text-cyber-cyan">{{ 'PRODUCTS.P_RANGE_V1_AV' | translate }}</div>
+          <ul class="space-y-2.5 text-sm text-slate-600 dark:text-nav-grey">
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V1_B1' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V1_B2' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V1_B3' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V1_B4' | translate }}</li>
+          </ul>
+        </div>
+        <div class="p-8 rounded-3xl bg-white dark:bg-white/5 border-2 border-cyber-cyan relative shadow-lg">
+          <span class="absolute -top-3 left-1/2 -translate-x-1/2 text-[11px] font-cyber font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-cyber-cyan text-[#160C26]">{{ 'PRODUCTS.P_RANGE_V2_TAG' | translate }}</span>
+          <div class="text-[11px] font-mono uppercase tracking-[0.3em] text-cyber-cyan mb-2">{{ 'PRODUCTS.P_RANGE_V2_LVL' | translate }}</div>
+          <h3 class="font-cyber font-extrabold text-2xl text-purple-900 dark:text-white">{{ 'PRODUCTS.P_RANGE_V2_NAME' | translate }}</h3>
+          <div class="inline-block mt-2 mb-5 text-xs font-bold px-3 py-1 rounded-full bg-cyber-cyan/15 text-cyber-cyan">{{ 'PRODUCTS.P_RANGE_V2_AV' | translate }}</div>
+          <ul class="space-y-2.5 text-sm text-slate-600 dark:text-nav-grey">
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V2_B1' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V2_B2' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V2_B3' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_V2_B4' | translate }}</li>
+          </ul>
+        </div>
+        <div class="p-8 rounded-3xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="text-[11px] font-mono uppercase tracking-[0.3em] text-cyber-cyan mb-2">{{ 'PRODUCTS.P_RANGE_PL_LVL' | translate }}</div>
+          <h3 class="font-cyber font-extrabold text-2xl text-purple-900 dark:text-white">{{ 'PRODUCTS.P_RANGE_PL_NAME' | translate }}</h3>
+          <div class="inline-block mt-2 mb-5 text-xs font-bold px-3 py-1 rounded-full bg-purple-600/15 text-purple-700 dark:text-nav-grey">{{ 'PRODUCTS.P_RANGE_PL_AV' | translate }}</div>
+          <ul class="space-y-2.5 text-sm text-slate-600 dark:text-nav-grey">
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_PL_B1' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_PL_B2' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_PL_B3' | translate }}</li>
+            <li class="flex gap-2"><span class="text-cyber-cyan">✓</span>{{ 'PRODUCTS.P_RANGE_PL_B4' | translate }}</li>
+          </ul>
+        </div>
       </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_OPTICS' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal max-w-[250px] [text-shadow:0_0_1px_rgba(0,0,0,0.1)] leading-relaxed" [innerHTML]="'PRODUCTS.TECH_OPTICS_TEXT' | translate"></span>
-      </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_POWER' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal max-w-[250px] [text-shadow:0_0_1px_rgba(0,0,0,0.1)] leading-relaxed" [innerHTML]="'PRODUCTS.TECH_POWER_TEXT' | translate"></span>
-      </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_BATTERY' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal [text-shadow:0_0_1px_rgba(0,0,0,0.1)]">
-          {{ 'PRODUCTS.TECH_BATTERY_TEXT' | translate }}
-        </span>
-      </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_GPS' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal [text-shadow:0_0_1px_rgba(0,0,0,0.1)]">
-          {{ 'PRODUCTS.TECH_GPS_TEXT' | translate }}
-        </span>
-      </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_AUDIO' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal [text-shadow:0_0_1px_rgba(0,0,0,0.1)]">
-          {{ 'PRODUCTS.TECH_AUDIO_TEXT' | translate }}
-        </span>
-      </div>
-
-      <div class="flex justify-between py-6 border-b border-slate-300 dark:border-white/5 group hover:bg-slate-300 dark:hover:bg-white/[0.02] transition-all px-4">
-        <span class="text-cyber-cyan font-cyber text-xs uppercase tracking-widest self-center">
-          {{ 'PRODUCTS.TECH_TEMPERATURE' | translate }}
-        </span>
-        <span class="text-slate-800 dark:text-white text-sm text-right font-normal [text-shadow:0_0_1px_rgba(0,0,0,0.1)]">
-          {{ 'PRODUCTS.TECH_TEMPERATURE_TEXT' | translate }}
-        </span>
-      </div>
-
-    </div>
-
-    <div class="mt-8 p-8 rounded-2xl bg-slate-300 dark:bg-white/[0.02] border border-slate-400 dark:border-white/5 shadow-sm">
-        <h4 class="text-cyber-cyan font-cyber text-xs uppercase tracking-[0.3em] mb-4">
-          {{ 'PRODUCTS.TECH_PACKAGE_TITLE' | translate }}
-        </h4>
-        <p class="text-slate-800 dark:text-white/70 text-sm leading-relaxed font-normal [text-shadow:0_0_1px_rgba(0,0,0,0.08)]">
-          {{ 'PRODUCTS.TECH_PACKAGE_TEXT' | translate }}
-        </p>
-    </div>
-  </div>
-</section>
-
-<section appScrollReveal class="scroll-section py-40 px-6">
-  <div class="max-w-6xl mx-auto relative group">
-    
-    <div class="absolute -inset-1 bg-gradient-to-r from-cyber-cyan/25 to-cyber-cyan/10 rounded-[40px] blur-3xl opacity-50"></div>
-
-    <div class="relative bg-[#391F5C] border border-white/10 rounded-[40px] p-12 md:p-20 text-center overflow-hidden">
-
-      <div class="absolute top-8 right-8 w-4 h-4 border-t-2 border-r-2 border-cyber-cyan/60"></div>
-      <div class="absolute bottom-8 left-8 w-4 h-4 border-b-2 border-l-2 border-cyber-cyan/60"></div>
-
-      <h2 class="text-3xl md:text-3xl font-cyber font-extrabold uppercase tracking-tighter mb-8 leading-tight text-white">
-        {{ 'PRODUCTS.ROI_TITLE_LINE1' | translate }} <br>
-        <span class="text-[#D2DB4E]">
-          {{ 'PRODUCTS.ROI_TITLE_LINE2' | translate }}
-        </span>
-      </h2>
-
-      <p class="text-white/75 text-base md:text-sm max-w-3xl mx-auto leading-relaxed mb-12 font-normal">
-        {{ 'PRODUCTS.ROI_TEXT' | translate }}
-      </p>
-
-      <div class="flex justify-center">
-        <button [routerLink]="['/contact']" fragment="contact-form"
-                class="px-8 py-4 bg-cyber-cyan text-[#160C26] font-cyber font-black uppercase tracking-[0.2em] rounded-2xl hover:scale-105 transition-transform duration-300">
-          {{ 'PRODUCTS.HERO_REQUEST_DEMO' | translate }}
-        </button>
+      <div class="text-center mt-10">
+        <a [routerLink]="['/fonctionnalites']" class="inline-block px-8 py-4 bg-[#391F5C] text-[#FFFFFF] font-cyber font-bold uppercase tracking-widest rounded-xl hover:-translate-y-1 transition-transform">{{ 'PRODUCTS.P_RANGE_CTA' | translate }}</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- 7. CONFORMITÉ (panel) -->
+  <section appScrollReveal class="scroll-section py-24 px-6 lg:px-20 bg-slate-50 dark:bg-[#160C26] transition-colors" data-surface="panel">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-[12px] font-mono uppercase tracking-[0.35em] text-cyber-cyan mb-3">{{ 'PRODUCTS.P_COMP_EYEBROW' | translate }}</div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold tracking-tight text-purple-900 dark:text-white" [innerHTML]="('PRODUCTS.P_COMP_TITLE' | translate) | bicolorize"></h2>
+        <p class="mt-5 text-slate-600 dark:text-nav-grey text-base md:text-lg leading-relaxed">{{ 'PRODUCTS.P_COMP_LEAD' | translate }}</p>
+      </div>
+      <div class="grid sm:grid-cols-3 gap-5">
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">⚿</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_COMP_1_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_COMP_1_D' | translate }}</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">✓</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_COMP_2_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_COMP_2_D' | translate }}</p>
+        </div>
+        <div class="p-7 rounded-2xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <div class="w-12 h-12 rounded-xl bg-purple-600/10 dark:bg-white/5 flex items-center justify-center text-cyber-cyan text-xl mb-4">◉</div>
+          <h3 class="font-cyber font-bold text-lg text-purple-900 dark:text-white mb-2">{{ 'PRODUCTS.P_COMP_3_T' | translate }}</h3>
+          <p class="text-sm text-slate-600 dark:text-nav-grey leading-relaxed">{{ 'PRODUCTS.P_COMP_3_D' | translate }}</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a [routerLink]="['/conformite']" class="inline-block px-8 py-4 bg-[#391F5C] text-[#FFFFFF] font-cyber font-bold uppercase tracking-widest rounded-xl hover:-translate-y-1 transition-transform">{{ 'PRODUCTS.P_COMP_CTA' | translate }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA BAND (violet) -->
+  <section appScrollReveal class="scroll-section py-28 px-6">
+    <div class="max-w-6xl mx-auto relative">
+      <div class="absolute -inset-1 bg-gradient-to-r from-cyber-cyan/25 to-cyber-cyan/10 rounded-[40px] blur-3xl opacity-50"></div>
+      <div class="relative bg-[#391F5C] border border-white/10 rounded-[40px] p-12 md:p-20 text-center overflow-hidden">
+        <div class="absolute top-8 right-8 w-4 h-4 border-t-2 border-r-2 border-cyber-cyan/60"></div>
+        <div class="absolute bottom-8 left-8 w-4 h-4 border-b-2 border-l-2 border-cyber-cyan/60"></div>
+        <h2 class="text-3xl md:text-5xl font-cyber font-extrabold uppercase tracking-tight mb-6 leading-tight text-[#FFFFFF]" [innerHTML]="('PRODUCTS.P_CTA_TITLE' | translate) | bicolorize"></h2>
+        <p class="text-[#FFFFFF]/80 text-base max-w-2xl mx-auto leading-relaxed mb-10">{{ 'PRODUCTS.P_CTA_LEAD' | translate }}</p>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <button [routerLink]="['/contact']" fragment="contact-form" class="px-8 py-4 bg-cyber-cyan text-[#160C26] font-cyber font-black uppercase tracking-widest rounded-xl hover:scale-105 transition-transform">{{ 'NAV.CTA_DEMO' | translate }}</button>
+          <a [routerLink]="['/contact']" class="px-8 py-4 border border-white/25 text-[#FFFFFF] font-cyber font-bold uppercase tracking-widest rounded-xl hover:border-cyber-cyan transition-colors">{{ 'PRODUCTS.P_CTA_CONTACT' | translate }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </div>

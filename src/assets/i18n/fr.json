@@ -798,12 +798,12 @@
     "PERF_ANALYTICS_BADGE": "Analytique de performance",
     "PERF_ANALYTICS_TITLE": "L’évolution de la sécurité",
     "PERF_ANALYTICS_TEXT": "Visualiser la transition d’une conduite réactive vers une protection proactive propulsée par l’IA pour les conducteurs et les passagers.",
-    "PERF_PHASE1_TITLE": "Phase 01 : Réactive",
+    "PERF_PHASE1_TITLE": "Phase 01 · Réactive",
     "PERF_PHASE1_TEXT": "Surveillance de flotte conventionnelle. Forte dépendance aux réflexes du conducteur.",
-    "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS)",
+    "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS+DMS)",
     "PERF_PHASE2_TEXT": "ADAS : alertes de collision et de franchissement de ligne.",
-    "PERF_PHASE3_TITLE": "Phase 03 : Optimisée (DMS+VSS)",
-    "PERF_PHASE3_TEXT": "Analyse cabine par IA et synchronisation cloud 24/7. DMS : détection de fatigue, distraction et somnolence.",
+    "PERF_PHASE3_TITLE": "Phase 03 · Optimisée (DMS+VSS)",
+    "PERF_PHASE3_TEXT": "Analyse cabine par IA et synchronisation cloud 24/7. DMS : détection fatigue, distraction et somnolence du conducteur.",
     "PERF_BADGE_HIGH_RISK": "Risque élevé",
     "PERF_BADGE_ADAS_SYNC": "Sync ADAS",
     "PERF_BADGE_MAX_SAFETY": "Sécurité maximale",
@@ -967,7 +967,10 @@
     "P_COMP_CTA": "Voir le dossier de conformité",
     "P_CTA_TITLE": "Voir la MF2 en action",
     "P_CTA_LEAD": "Une démo vaut mille spécifications. Montrons-vous ce que le boîtier change à bord.",
-    "P_CTA_CONTACT": "Nous contacter"
+    "P_CTA_CONTACT": "Nous contacter",
+    "PERF_PHASE1_SUB": "Vigilance humaine",
+    "PERF_PHASE2_SUB": "Alertes actives",
+    "PERF_PHASE3_SUB": "Synergie totale"
   },
   "RESELLER": {
     "HERO_BADGE": "Ecosystème d'intégration",

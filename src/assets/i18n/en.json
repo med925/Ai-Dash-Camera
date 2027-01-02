@@ -833,12 +833,12 @@
     "PERF_ANALYTICS_BADGE": "Performance Analytics",
     "PERF_ANALYTICS_TITLE": "The Safety Evolution",
     "PERF_ANALYTICS_TEXT": "Visualizing the transition from reactive driving to AI-powered proactive protection for drivers and passengers.",
-    "PERF_PHASE1_TITLE": "Phase 01: Reactive",
+    "PERF_PHASE1_TITLE": "Phase 01 · Reactive",
     "PERF_PHASE1_TEXT": "Conventional fleet monitoring. Heavy reliance on the driver's reflexes.",
-    "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS)",
+    "PERF_PHASE2_TITLE": "Phase 02 · Proactive (ADAS+DMS)",
     "PERF_PHASE2_TEXT": "ADAS: collision and lane-departure alerts.",
-    "PERF_PHASE3_TITLE": "Phase 03: Optimized (DMS+VSS)",
-    "PERF_PHASE3_TEXT": "AI cabin analysis and 24/7 cloud sync. DMS: fatigue, distraction and drowsiness detection.",
+    "PERF_PHASE3_TITLE": "Phase 03 · Optimised (DMS+VSS)",
+    "PERF_PHASE3_TEXT": "AI cabin analysis and 24/7 cloud sync. DMS: driver fatigue, distraction and drowsiness detection.",
     "PERF_BADGE_HIGH_RISK": "High Risk",
     "PERF_BADGE_ADAS_SYNC": "ADAS Sync",
     "PERF_BADGE_MAX_SAFETY": "Max Safety",
@@ -967,7 +967,10 @@
     "P_COMP_CTA": "See the compliance file",
     "P_CTA_TITLE": "See the MF2 in action",
     "P_CTA_LEAD": "A demo is worth a thousand specs. Let us show you what the device changes on board.",
-    "P_CTA_CONTACT": "Contact us"
+    "P_CTA_CONTACT": "Contact us",
+    "PERF_PHASE1_SUB": "Human vigilance",
+    "PERF_PHASE2_SUB": "Active alerts",
+    "PERF_PHASE3_SUB": "Full synergy"
   },
   "RESELLER": {
     "HERO_BADGE": "integration ecosystem",

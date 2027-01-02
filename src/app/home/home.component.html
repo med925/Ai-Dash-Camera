@@ -91,9 +91,10 @@
           </ul>
         </div>
 
-        <!-- Image produit 2x2 (centre) -->
+        <!-- Image produit 2x2 (centre) — claire (image 27) / foncée (image 28) selon le thème -->
         <figure class="order-first lg:order-none mx-auto w-full max-w-[340px] lg:max-w-none">
-          <img src="assets/mf2-fonctions-2x2-light.jpg" alt="Boîtier MF2 IA et ses 8 fonctions clés" class="w-full rounded-2xl shadow-xl">
+          <img src="assets/mf2-2x2-dark.jpg" alt="Boîtier MF2 IA — double caméra route et habitacle" class="w-full rounded-2xl shadow-xl block dark:hidden">
+          <img src="assets/mf2-2x2-light.png" alt="Boîtier MF2 IA — double caméra route et habitacle" class="w-full rounded-2xl shadow-xl hidden dark:block">
         </figure>
 
         <!-- Pilier B -->
@@ -416,18 +417,21 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-7">
           <div class="text-[12px] font-mono uppercase tracking-[0.1em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'PRODUCTS.PERF_PHASE1_TITLE' | translate }}</div>
-          <p class="mt-3 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE1_TEXT' | translate }}</p>
+          <div class="mt-1.5 font-cyber font-bold text-lg text-purple-900 dark:text-white">{{ 'PRODUCTS.PERF_PHASE1_SUB' | translate }}</div>
+          <p class="mt-2 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE1_TEXT' | translate }}</p>
           <div class="mt-4 font-cyber font-extrabold text-xl text-cyber-cyan">{{ 'PRODUCTS.PERF_PHASE1_SCORE' | translate }}</div>
         </div>
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-7">
           <div class="text-[12px] font-mono uppercase tracking-[0.1em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'PRODUCTS.PERF_PHASE2_TITLE' | translate }}</div>
-          <p class="mt-3 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE2_TEXT' | translate }}</p>
+          <div class="mt-1.5 font-cyber font-bold text-lg text-purple-900 dark:text-white">{{ 'PRODUCTS.PERF_PHASE2_SUB' | translate }}</div>
+          <p class="mt-2 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE2_TEXT' | translate }}</p>
           <div class="mt-4 font-cyber font-extrabold text-xl text-cyber-cyan">{{ 'PRODUCTS.PERF_PHASE2_SCORE' | translate }}</div>
           <div class="mt-1 text-[12px] font-mono text-slate-500 dark:text-nav-grey">{{ 'PRODUCTS.PERF_PHASE2_NOTE' | translate }}</div>
         </div>
         <div class="rounded-2xl border border-slate-200 dark:border-white/10 bg-white dark:bg-white/5 p-7">
           <div class="text-[12px] font-mono uppercase tracking-[0.1em] text-purple-600 dark:text-cyber-cyan font-semibold">{{ 'PRODUCTS.PERF_PHASE3_TITLE' | translate }}</div>
-          <p class="mt-3 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE3_TEXT' | translate }}</p>
+          <div class="mt-1.5 font-cyber font-bold text-lg text-purple-900 dark:text-white">{{ 'PRODUCTS.PERF_PHASE3_SUB' | translate }}</div>
+          <p class="mt-2 text-slate-600 dark:text-nav-grey text-sm leading-relaxed">{{ 'PRODUCTS.PERF_PHASE3_TEXT' | translate }}</p>
           <div class="mt-4 font-cyber font-extrabold text-xl text-cyber-cyan">{{ 'PRODUCTS.PERF_PHASE3_SCORE' | translate }}</div>
         </div>
       </div>
